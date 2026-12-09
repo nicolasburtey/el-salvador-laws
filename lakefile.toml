@@ -1,0 +1,8 @@
+name = "EsLaw"
+defaultTargets = ["EsLaw", "EsLawNational"]
+
+[[lean_lib]]
+name = "EsLaw"
+
+[[lean_lib]]
+name = "EsLawNational"
