@@ -1,0 +1,257 @@
+DECRETO No. 674
+
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.
+
+Que el artículo 101 de la Constitución de la República establece que el orden económico debe
+responder esencialmente a principios de justicia social, con el fin de garantizar que todos los habitantes
+del país gocen de una existencia humana digna. Asimismo, establece que el Estado promoverá el
+desarrollo económico y social mediante el aumento de la producción, la productividad y el uso racional
+de los recursos.
+
+II.
+
+Que mediante Decreto Legislativo No. 234, de fecha 26 de febrero de 2025, publicado en el Diario
+Oficial No. 43, Tomo No. 446, del 3 de marzo del mismo año, se emitió la Ley de Fomento a Inteligencia
+Artificial y Tecnologías, con la finalidad de promover el avance tecnológico y el crecimiento económico
+mediante el desarrollo, investigación y aplicación de la inteligencia artificial y tecnologías similares,
+creando para tales efectos a la Agencia Nacional de Inteligencia Artificial, en adelante “ANIA”, como
+autoridad rectora en la materia, dotada de las competencias necesarias para impulsar y coordinar las
+acciones correspondientes.
+
+III. Que el desarrollo de la inteligencia artificial, robótica y otras tecnologías similares, constituyen una
+materia estratégica, de alta prioridad nacional y utilidad pública, cuya ejecución requiere del desarrollo
+de infraestructura soberana, investigación, formación de talento, cooperación, divulgación y aplicación
+de estas tecnologías, en beneficio del desarrollo económico, la soberanía tecnológica, la seguridad y
+la modernización del Estado.
+IV. Que, en atención a la especialización, complejidad tecnológica y condiciones particulares de ejecución
+de los proyectos nacionales relacionados con la inteligencia artificial, robótica y otras tecnologías
+similares, así como a la necesidad de asegurar la compatibilidad, interoperabilidad, seguridad,
+continuidad tecnológica y oportunidad en sus adquisiciones y contrataciones, resulta necesario
+establecer un marco regulatorio especial para que dichas operaciones permitan la ejecución adecuada,
+oportuna y eficaz de dichos proyectos.
+
+POR TANTO
+en uso de sus facultades constitucionales, a iniciativa del presidente de la República, por medio de la
+ministra de Economía,
+
+DECRETA, las siguientes:
+
+DISPOSICIONES ESPECIALES PARA LA EJECUCIÓN DE LOS PROYECTOS NACIONALES DE
+INTELIGENCIA ARTIFICIAL, ROBÓTICA Y OTRAS TECNOLOGÍAS SIMILARES
+
+Objeto
+Art. 1.- La presente ley tiene por objeto establecer un marco regulatorio especial de adquisiciones y
+contrataciones para la ejecución de los Proyectos Nacionales de Inteligencia Artificial, Robótica y otras
+tecnologías similares, impulsados o coordinados por la Agencia Nacional de Inteligencia Artificial, en adelante
+“la ANIA”, dentro del ámbito de sus atribuciones legales.
+
+Dichos proyectos estarán orientados al fortalecimiento de las capacidades tecnológicas, científicas,
+productivas e institucionales del país, en materia de inteligencia artificial, robótica y demás tecnologías similares.
+
+De los Proyectos Nacionales de Inteligencia Artificial, Robótica y otras tecnologías similares
+Art. 2.- Para los efectos de esta ley, se entenderán por Proyectos Nacionales de Inteligencia Artificial,
+Robótica y otras tecnologías similares, aquellas iniciativas impulsadas o coordinadas por la ANIA que tengan
+por objeto la investigación, desarrollo, entrenamiento, evaluación, adopción, implementación, transferencia o
+aplicación de sistemas, modelos, plataformas o soluciones de inteligencia artificial, robótica y demás tecnologías
+similares.
+Estos proyectos podrán comprender, además, el desarrollo, adquisición, construcción, implementación,
+operación, mantenimiento, actualización o ampliación de la infraestructura tecnológica necesaria para su
+ejecución, incluyendo infraestructura de cómputo, centros de datos, laboratorios, sistemas de energía,
+refrigeración, interconexión y demás bienes, servicios o capacidades vinculados con su funcionamiento.
+Los referidos proyectos deberán responder al interés público y contribuir al fortalecimiento de las
+capacidades tecnológicas, científicas, productivas o institucionales del país, al desarrollo económico, la
+soberanía tecnológica, la seguridad o la modernización del Estado.
+
+Declaratoria de utilidad pública y prioridad
+Art. 3.- Declárase de utilidad pública y prioridad la ejecución de los Proyectos Nacionales de Inteligencia
+Artificial, Robótica y otras tecnologías similares, así como las adquisiciones y contrataciones que resulten
+necesarias para su planificación, desarrollo, implementación, ejecución, operación, mantenimiento,
+actualización o ampliación.
+En consecuencia, las adquisiciones y contrataciones de obras, bienes, servicios, consultorías, licencias,
+plataformas, datos, modelos, capacidad de cómputo, infraestructura y demás prestaciones necesarias para la
+ejecución integral de dichos proyectos, así como para el desarrollo de las actividades propias de la ANIA como
+institución, se realizarán conforme al procedimiento establecido en la presente ley, quedando excluidas de la
+aplicación de la Ley de Compras Públicas, su Reglamento y demás disposiciones que se deriven de la misma.
+En relación a los Proyectos Nacionales de Inteligencia Artificial, Robótica y otras tecnologías similares,
+dicha exclusión comprenderá las adquisiciones y contrataciones que formen parte o resulten necesarias para
+el cumplimiento del objeto, alcance y componentes del respectivo proyecto, cuando concurra alguna de las
+circunstancias siguientes:
+a)
+
+Que se trate de servicios altamente especializados, tecnologías, plataformas o programas de
+formación que no se presten o no estén disponibles en el país;
+
+b)
+
+Que exista proveedor único o que, por razones de compatibilidad, estandarización, interoperabilidad,
+seguridad, soporte o integración con los sistemas, modelos, datos, plataformas o infraestructura del
+proyecto, resulte necesario contratar con un proveedor, marca o ecosistema tecnológico determinado;
+
+c)
+
+Que se trate de insumos, equipos, licencias o servicios especializados destinados a la investigación
+científica, innovación o desarrollo tecnológico;
+
+d)
+
+Que se trate de servicios profesionales de expertos, asesores, investigadores, evaluadores, jurados,
+mentores, conferencistas u otros especialistas, nacionales o extranjeros, en los que la especialización,
+experiencia, confianza o confidencialidad constituyan elementos relevantes para la ejecución del
+proyecto; o,
+
+e)
+
+Que la disponibilidad limitada de proveedores calificados o la vinculación del bien o servicio con un
+proveedor tecnológico determinado haga impracticable la competencia o la torne inconveniente por
+razones técnicas, operativas o económicas concretas vinculadas con la ejecución del proyecto.
+
+Para efectos de dar cumplimiento a los objetivos de la presente ley, la ANIA, también podrá invocar, de
+manera especial y supletoria, las demás causales establecidas en el artículo 41 de la Ley de Compras Públicas.
+
+Declaratoria de los Proyectos Nacionales de Inteligencia Artificial, Robótica y otras tecnologías
+similares
+Art. 4.- El director ejecutivo de la ANIA, o en su defecto el director suplente, cuando corresponda,
+determinará, mediante resolución motivada, las iniciativas u obras que constituyan Proyectos Nacionales de
+Inteligencia Artificial, Robótica y otras tecnologías similares, conforme al artículo 2 de esta ley.
+La resolución establecerá el objeto, alcance, componentes y etapas del respectivo proyecto y delimitará las
+adquisiciones y contrataciones comprendidas en su ejecución, para los efectos establecidos en el artículo
+anterior.
+Se entenderán comprendidas en dicha determinación las revisiones, actualizaciones, ampliaciones, obras,
+bienes, servicios y demás prestaciones que mantengan vinculación directa con el objeto, alcance o
+componentes del proyecto, las cuales deberán incorporarse al expediente administrativo correspondiente sin
+necesidad de emitir una nueva resolución.
+Cuando las modificaciones alteren sustancialmente el objeto, alcance o componentes originalmente
+determinados, deberá emitirse una resolución motivada que actualice el proyecto.
+
+Procedimiento de contratación
+Art. 5.- Las adquisiciones y contrataciones comprendidas en esta ley, se efectuarán mediante el
+procedimiento establecido en el presente artículo al que para tales efectos se denominará Contratación Directa,
+debiendo documentarse en el expediente administrativo de la contratación, que podrá formar parte del
+expediente del proyecto, y garantizar, según la naturaleza de la contratación, la verificación de la capacidad e
+idoneidad del proveedor, la determinación de las condiciones técnicas y económicas, la razonabilidad del precio
+y el cumplimiento de las disposiciones aplicables en competencia, medio ambiente y demás materias
+pertinentes.
+La selección del proveedor y las condiciones esenciales de la contratación serán aprobadas mediante
+resolución motivada del director ejecutivo de la ANIA, o en su defecto el director suplente, cuando corresponda.
+La contratación podrá formalizarse mediante contrato, orden de compra, aceptación de oferta, aceptación
+electrónica u otro instrumento que resulte adecuado a la naturaleza de las obligaciones, siempre que quede
+constancia de su objeto, precio, condiciones y aceptación de las partes.
+
+Financiamiento externo
+Art. 6.- Las adquisiciones y contrataciones correspondientes a Proyectos Nacionales de Inteligencia
+Artificial, Robótica y otras tecnologías similares que cuenten total o parcialmente con financiamiento externo,
+provenientes de préstamos, créditos, garantías u otros instrumentos de financiamiento otorgados por Estados,
+agencias oficiales u organismos internacionales, se sujetarán, en lo pertinente, a las condiciones y requisitos
+establecidos por la contraparte internacional
+Para estos efectos podrán considerarse, entre otros, los requisitos relativos a la elegibilidad del proveedor,
+origen o contenido nacional de los bienes y servicios, selección de proveedores o exportadores determinados,
+capacidad técnica, experiencia, compatibilidad, interoperabilidad, continuidad tecnológica y demás condiciones
+necesarias para la adecuada integración y ejecución del proyecto.
+Cuando el proyecto contemple recursos de contrapartida del Estado o de la ANIA, las contrataciones
+financiadas con dichos recursos podrán sujetarse a las mismas condiciones y procedimientos aplicables al
+financiamiento externo, cuando ello resulte necesario para preservar la unidad técnica, operativa o contractual
+del proyecto.
+
+Las condiciones establecidas continuarán siendo aplicables a las reposiciones actualizaciones,
+ampliaciones, mantenimiento y demás prestaciones vinculadas con el proyecto durante el plazo en que sean
+exigibles conforme al respectivo instrumento de financiamiento.
+
+Contrataciones de personal
+Art. 7.- La contratación de personas naturales que genere vínculo laboral con la ANIA, incluidos expertos
+nacionales o extranjeros, se regirá por el régimen de personal de la institución y demás normativa aplicable.
+Cuando no exista vínculo laboral y los servicios sean requeridos para la ejecución de los Proyectos
+Nacionales de Inteligencia Artificial, Robótica y otras tecnologías similares, la contratación de expertos,
+asesores, investigadores, conferencistas, panelistas, instructores, jurados, mentores y demás especialistas
+nacionales o extranjeros se regirá por las disposiciones especiales de contratación establecidas en esta ley.
+
+Personal Extranjero
+Art. 8.- En caso de que la ANIA contrate personal extranjero, éste laborará de forma exclusiva para dicha
+institución.
+Los profesionales extranjeros que cuenten con título acreditado en su país de origen y presenten la
+documentación que demuestre que cuentan con la autorización o registro para el ejercicio de la profesión en
+dicho país, debidamente autenticados o apostillados, según corresponda, estarán exentos de realizar el trámite
+de homologación de su título académico y obtención de credenciales establecidas en las leyes salvadoreñas,
+siempre y cuando posean contrato vigente con la ANIA, en el que conste que su profesión, servicios y
+especialidad podrán ejercerla en El Salvador exclusivamente para ésta; en tal sentido, estarán habilitados para
+ejercer su oficio o profesión, sin otro requisito más que la suscripción del contrato con la ANIA y el inicio de sus
+labores con la institución.
+La ANIA llevará el registro de los profesionales extranjeros que laboren para la institución de acuerdo con
+las condiciones antes expuestas, el cual deberá compartir con la Dirección General de Migración y Extranjería,
+para los efectos indicados en el presente artículo.
+La ANIA podrá requerir la colaboración interinstitucional y la cooperación internacional que sea necesaria
+para la verificación de las competencias académicas, autorizaciones y registro profesional del personal
+contratado, según sea necesario.
+
+Residencia Temporal
+Art. 9.- Los trabajadores extranjeros que posean contrato vigente con la ANIA, podrán residir en El
+Salvador, por medio de la obtención de su residencia temporal, para sí y su grupo familiar.
+La residencia temporal que solicite el personal extranjero contratado por la ANIA, será extendida por la
+Dirección General de Migración y Extranjería de forma expedita por el plazo de hasta dos años prorrogables.
+Asimismo, dicho personal podrá solicitar la residencia definitiva conforme a lo regulado en la Ley Especial de
+Migración y Extranjería.
+
+Trámites simplificados
+Art. 10.- Quedan facultados la Dirección de Ordenamiento Territorial y Construcción, el Centro Nacional de
+Registros, la Dirección General de Aduanas, la Dirección General de Energía, Hidrocarburos y Minas, las
+municipalidades y demás entidades públicas competentes para emitir lineamientos especiales que faciliten la
+emisión de documentos y el otorgamiento expedito de permisos de construcción, ambientales, de interconexión
+y de funcionamiento de los Proyectos Nacionales de Inteligencia Artificial, Robótica y otras tecnologías similares.
+
+Regímenes fiscales aplicables
+Art. 11.- En atención a la naturaleza, características y actividades comprendidas en cada Proyecto Nacional
+de Inteligencia Artificial, Robótica y otras tecnologías similares, los desarrolladores, proveedores, operadores,
+inversionistas y demás sujetos que participen en su ejecución podrán acogerse a los regímenes fiscales,
+aduaneros o de incentivos establecidos en la legislación vigente, siempre que cumplan los requisitos y
+condiciones previstos en la normativa correspondiente.
+La aplicación de dichos regímenes no implicará la acumulación de beneficios fiscales sobre un mismo
+hecho generador cuando esto se encuentre prohibido por la legislación aplicable.
+
+Proyectos en ejecución
+Art. 12.- Los proyectos iniciados con anterioridad a la entrada en vigencia de esta ley, incluyendo los actos
+preparatorios, podrán ser declarados Proyectos Nacionales de Inteligencia Artificial, Robótica y otras
+tecnologías similares, mediante resolución motivada del director ejecutivo de la ANIA, o el director suplente,
+según corresponda, cuando se encuentren dentro de los fines y características previstos en esta ley.
+Dicha declaratoria deberá ser emitida dentro del plazo de cuarenta y cinco días hábiles contados a partir
+de la vigencia de la presente ley.
+
+Supletoriedad y prevalencia
+Art. 13.- En lo no previsto en esta ley, las adquisiciones y contrataciones de la ANIA se regirán por las
+estipulaciones contractuales, las condiciones del financiamiento externo cuando exista y, supletoriamente, por
+lo establecido en el derecho común y la Ley de Procedimientos Administrativos.
+La presente ley, por su carácter especial, prevalecerá sobre cualquier otra disposición legal que la contrarié.
+
+Fiscalización
+Art. 14.- La Corte de Cuentas de la República, dentro de sus facultades legales, podrá practicar auditoría
+externa, financiera y operacional o de gestión de todas las operaciones realizadas al amparo de esta ley.
+
+Vigencia
+Art. 15.- El presente decreto entrará en vigencia ocho días después de su publicación en el Diario Oficial.
+
+DADO EN EL SALÓN AZUL DEL PALACIO LEGISLATIVO: San Salvador, a los veintitrés días del mes
+de septiembre del año dos mil veintiséis.
+ERNESTO ALFREDO CASTRO ALDANA,
+PRESIDENTE.
+SUECY BEVERLEY CALLEJAS ESTRADA,
+PRIMERA VICEPRESIDENTA.
+KATHERYN ALEXIA RIVAS GONZÁLEZ,
+SEGUNDA VICEPRESIDENTA.
+ELISA MARCELA ROSALES RAMÍREZ,
+PRIMERA SECRETARIA.
+
+JOSÉ SERAFÍN ORANTES RODRÍGUEZ,
+SEGUNDO SECRETARIO.
+REINALDO ALCIDES CARBALLO CARBALLO,
+TERCER SECRETARIO.
+
+CASA PRESIDENCIAL: San Salvador, a los veinticuatro días del mes de septiembre de dos mil
+veintiséis.
+PUBLÍQUESE,
+NAYIB ARMANDO BUKELE ORTEZ,
+Presidente de la República.
+MARÍA LUISA HAYEM BREVÉ,
+Ministra de Economía.
+
+

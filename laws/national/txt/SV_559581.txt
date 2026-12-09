@@ -1,0 +1,554 @@
+DECRETO Nº 79.
+
+LA ASAMBLEA LEGISLATIVA DE LA REPUBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.-
+
+Que para lograr los objetivos primordiales que persigue la Administración Tributaria, es indispensable
+adoptar los procedimientos mecánicos que garanticen, con mayor eficacia, el control de los
+contribuyentes, mediante el procesamiento de datos empleando equipos electrónicos;
+
+II.- Que para el funcionamiento de un sistema de tal naturaleza, es necesario armonizar la información
+tributaria asignándose un número permanente a cada uno de los contribuyentes al Fisco y facilitar asi
+su identificación y el registro único de todas las personas naturales o jurídicas obligadas a tributar;
+
+POR TANTO:
+
+en uso de sus facultades constitucionales y a iniciativa del Presidente de la República por medio del Ministro de
+Hacienda,
+
+DECRETA la siguiente
+
+LEY DEL REGISTRO Y CONTROL ESPECIAL DE CONTRIBUYENTES AL FISCO
+
+Del Sistema de Registro y obligados a inscribirse
+Art. 1.- Se establece el Sistema de Registro y Control Especial de Contribuyentes al Fisco, en el cual
+deberán inscribirse todas las personas naturales o jurídicas, los fideicomisos, las sucesiones, uniones de
+personas, sociedades de hecho y demás entidades sin personalidad jurídica, que están obligados a: (2)
+a)
+
+El pago de impuestos en calidad de sujetos pasivos o contribuyentes, tales como: el Impuesto Sobre
+la Renta, Impuesto a la Transferencia de Bienes Muebles y a la Prestación de Servicios; (2)
+
+b)
+
+El pago de tasas o derechos, tales como: matrícula de comercio, matrícula de vehículos automotores;
+(2)
+
+c)
+
+El pago de contribuciones fiscales, en calidad de agentes retenedores, recaudadores o perceptores,
+tales como las contenidas en: la Ley de Turismo, la Ley del Fondo de Conservación Vial. (2)
+
+d)
+
+Cumplir obligaciones de carácter sustantivo o formal, por disposición de las leyes tributarias, tales
+como: los agentes o sujetos de retención o percepción, auditores nombrados para emitir dictamen e
+informe fiscal, o dictamen de cumplimiento de obligaciones contenidas en la Ley de Servicios
+Internacionales, agentes aduanales, notarios, representantes legales, apoderados, los que gocen de
+franquicias e incentivos u otros beneficios fiscales. (2)
+
+e)
+
+Efectuar dicho acto por disposición de ley. (2)
+
+f)
+
+Todo sujeto que realice operaciones con los contribuyentes del Impuesto sobre la Renta o del Impuesto
+a la Transferencia de Bienes Muebles y a la Prestación de Servicios. (2)
+
+En el Sistema de Registro y Control Especial de Contribuyentes al Fisco, se registrará y conservará en
+forma centralizada, permanente y actualizada la información referente a la identificación de los contribuyentes,
+
+responsables tributarios, importadores, exportadores y demás obligados formales, así como los sujetos que
+disponga la ley. (2)
+Cuando en esta ley se utilice la denominación “Sistema de Registro”, se comprenderá que se hace
+referencia al Sistema de Registro y Control Especial de Contribuyentes al Fisco. (2)
+La información del Sistema de Registro está sujeta a reserva de acuerdo a lo establecido en el artículo 28
+del Código Tributario. (2)
+
+Autoridad del Sistema de Registro (2)
+Art. 2.- El Sistema de Registro que por este decreto se establece estará bajo la dirección del Ministerio de
+Hacienda, por medio de la Dirección General de Impuestos Internos, facultándose a ésta para su organización
+y funcionamiento de acuerdo a lo dispuesto en su ley orgánica. (2)
+La Dirección General de Impuestos Internos podrá establecer las disposiciones correspondientes, para
+garantizar la seguridad y eficiencia del Sistema de Registro, incluyendo medidas como fotografía del rostro de
+los obligados a inscribirse o de sus representantes legales o apoderados; así como la configuración de una
+plataforma para la emisión del Número de Identificación Tributaria por medios electrónicos con acceso desde
+cualquier parte del mundo. (2) (4)
+
+Obligación de información (2)
+Art. 3.- Todas las personas naturales o jurídicas, entidades administrativas y judiciales, inclusive del
+Registro Nacional de las Personas Naturales, las Municipalidades y el Centro Nacional de Registros, están
+obligadas a proporcionar los datos e informes, a través de constancias o certificaciones, que sean requerida por
+la autoridad del Sistema de Registro. El incumplimiento de esta obligación será sancionado de acuerdo a lo que
+dispone el Código Tributario. (2)
+
+Número de Identificación Tributaria (2)
+Art. 4.- A los sujetos o entidades inscritas en el Sistema de Registro, se les asignará un Número de
+Identificación Tributaria (NIT), el cual será emitido universalmente de forma gratuita y digital. Estará constituido
+como un número único y permanente, que una vez expedido, en ningún caso podrá modificarse ni reasignarse
+a otro sujeto, salvo lo dispuesto en el artículo 4-C de la presente ley. (2) (3) (4)
+El número de identificación tributaria a que alude el inciso anterior, para el caso de las personas naturales
+salvadoreñas mayores de edad, será el número de documento único de identidad otorgado por el registro
+correspondiente, quien al momento de emitir el DUI, se enlazará con la autoridad del sistema de registro de la
+administración tributaria, a fin que dicho número y los datos a que hace referencia el Art. 87 del Código Tributario
+y el presente artículo, queden incorporados en el sistema de registro y control especial de contribuyentes al
+fisco. (2) (3)
+Respecto de las personas jurídicas, se les asignará un NIT, siendo este un número único y permanente,
+que una vez expedido no podrá modificarse ni asignarse a otro sujeto, salvo lo dispuesto en el Art. 4-C de la
+presente ley, el cual será asignado por medios tecnológicos, al momento de la solicitud de inscripción en el
+respectivo registro en que se perfecciona la personalidad jurídica de dichos entes; para tal efecto, la autoridad
+competente de dicho registro, se enlazará con la autoridad del sistema de registro de la administración tributaria,
+a fin que esta asigne el citado número y a su vez, capture los datos a que alude el Art. 87 del Código Tributario
+y el presente artículo, queden incorporados en el sistema de registro y control especial de contribuyentes al
+fisco. (2) (3)
+En el caso de las instituciones del Estado, organismos internacionales, personas naturales extranjeras y
+niños, niñas y adolescentes; así como los entes sin personalidad jurídica, la asignación del NIT se efectuará,
+
+previa solicitud ante la autoridad del sistema de registro de la administración tributaria o mediante los medios
+tecnológicos que esta determine. (2) (3)
+El NIT se hará de conocimiento a los sujetos o entidades que hayan cumplido el proceso de inscripción en
+el Sistema de Registro, por medio de una representación gráfica digital, misma que surtirá los efectos legales
+correspondientes y deberá contener: (3) (4)
+a)
+
+Los datos necesarios para la identificación del sujeto o entidad. (3)
+
+b)
+
+Firma electrónica, nombre y cargo de la autoridad del Sistema de Registro, del funcionario delegado,
+o en su caso, del funcionario consular o de la Oficina Nacional de Inversiones. (3)
+
+c)
+
+Lugar y fecha de expedición. (3)
+
+d)
+
+Las demás medidas de seguridad que disponga la autoridad del Sistema de Registro. (3)
+
+La autoridad del Sistema de Registro, para emitir el Número de Identificación Tributaria y administrar el
+Sistema de Registro, contará con la cooperación de: (3)
+a)
+
+El Ministerio de Relaciones Exteriores, a través de las Representaciones Diplomáticas y Consulares,
+en los casos de emisión en el exterior. (3)
+
+b)
+
+El Ministerio de Economía, a través de la Oficina Nacional de Inversiones, para la facilitación de
+trámites, en los casos de emisión para inversionistas. (3)
+
+c)
+
+Las oficinas estatales competentes en materia de registro de personas naturales y jurídicas. (3)
+
+La autoridad del Sistema de Registro, en coordinación con las entidades citadas en los literales anteriores
+establecerá los plazos, términos y condiciones que sean necesarios para el registro, emisión y entrega de la
+representación gráfica que contiene el Número de Identificación Tributaria. (3)
+
+Proceso de solicitud, verificación, emisión y expedición del NIT (2)
+Art. 4-A.- En la etapa de solicitud del NIT, todo sujeto o entidad que solicite la inscripción al Sistema de
+Registro, deberá: (2) (3)
+a)
+
+Presentar los formularios respectivos en los medios físicos o tecnológicos que disponga la autoridad
+del Sistema de Registro, debidamente cumplimentados con la información requerida. (2) (3)
+
+b)
+
+Firmar, en caso de ser requerido. (2) (3)
+
+c)
+
+DEROGADO. (2) (3) (4)
+
+d)
+
+Presentar los documentos que establezcan la autoridad del Sistema de Registro, previa constatación.
+(2) (3)
+
+Todo sujeto o entidad que solicite modificación o renovación del NIT, debe cumplir con lo anterior y los
+requisitos y medidas de seguridad que disponga la autoridad del Sistema de Registro. (2) (3)
+En la etapa de verificación del NIT, se procederá a comprobar los datos del solicitante y a asegurar que se
+extienda al sujeto correspondiente. Como resultado de esta etapa, se asignará un número único. (2) (3)
+Verificada la información proporcionada por el solicitante, se incorporará al Sistema de Registro y se
+procederá a la emisión del NIT, debiendo ser expedida al sujeto o entidad a quien corresponda. (2) (3)
+En los casos de personas naturales que tengan problemas físicos, tales como ceguera, falta de miembros,
+que imposibiliten la firma o la obtención de huellas dactilares, se procederá de acuerdo a lo que establezca la
+autoridad del Sistema de Registro, circunstancia que deberá documentarse. (2) (3)
+La autoridad del registro, utilizará tecnologías de la información y comunicación para realizar la emisión del
+NIT, que garanticen la autenticidad, confidencialidad, integridad, eficacia, disponibilidad y conservación de la
+información, en los plazos, términos y condiciones que establezca la referida autoridad. (2) (3)
+
+Los funcionarios delegados y empleados del Ministerio de Hacienda, del Ministerio de Relaciones
+Exteriores, Ministerio de Economía y de las oficinas estatales competentes en materia de registro de personas
+naturales y jurídicas, que participen en el proceso de emisión del NIT, deberán realizar con diligencia dichas
+etapas, teniendo responsabilidad civil, administrativa y penal de sus actos y datos que suministren. (3)
+
+Datos Básicos del Sistema de Registro (2)
+Art. 4-B.- Son datos básicos del Sistema de Registro: (2)
+a)
+
+Los contenidos en los literales a), b), d), e) y g) del artículo 87 del Código Tributario. (2)
+
+b)
+
+El nombre y número de identificación tributaria del representante legal. (2)
+
+c)
+
+Nombre y número de identificación tributaria del apoderado. (2)
+
+d)
+
+Los demás requisitos que disponga la autoridad del Sistema de Registro. (2)
+
+Rectificación, Reposición, Modificación y Eliminación del NIT (2)
+Art. 4-C.- En el caso de expedirse un NÍT digital que no sea acorde con los datos proporcionados y
+obtenidos, o haya algún error u omisión material en la tarjeta de NIT digital, y sean detectados en el momento
+de la expedición, se procederá a expedirla nuevamente, debiendo rectificarse los errores u omisiones en que
+se había incurrido. (2) (4)
+En caso de requerir la reposición de la tarjeta de NIT digital, el interesado deberá ingresar nuevamente a
+la plataforma en línea, previa constatación de su identidad o personería; el cual podrá generarlo nuevamente
+conservando su mismo número. (2) (4)
+Cuando se modificaren los datos proporcionados al Sistema de Registro, éstos se actualizarán, ya sea que
+tales modificaciones impliquen o no la actualización de la información contenida en el NIT digital. (2) (4)
+La autoridad del Sistema de Registro tendrá las facultades de inactivar definitivamente el NIT, en aquellos
+casos que se detectaren la existencia de falsedades y emisión de más de un NIT para un mismo sujeto. (2)
+En el caso detallado precedentemente, la declaratoria de inactividad definitiva deberá sustentarse en una
+resolución emitida al efecto, previo el proceso y derecho de audiencia correspondiente. (2)
+La autoridad del Sistema de Registro deberá mantener un control actualizado de las rectificaciones,
+expediciones por modificaciones realizadas y declaratorias de inactivaciones definitivas del NIT. (2) (4)
+
+Derechos Fiscales (2)
+Art. 4-D.- DEROGADO. (2) (3) (4)
+
+Art. 5.- Los sujetos que se encuentran comprendidos en el Art. 1 de esta ley, deberán consignar el NIT en
+todos los escritos que presenten para realizar gestiones y actuaciones en las dependencias de los Órganos del
+Estado, Instituciones Autónomas, Municipalidades, así como a exhibirlo a otros sujetos pasivos cuando éstos
+lo requieran. El incumplimiento a esta obligación se sancionará con multa de cuatro salarios mínimos
+mensuales. (2)
+
+Art. 6.- Los funcionarios y empleados de las dependencias de los Órganos del Estado, Instituciones
+Autónomas y Municipalidades en razón de sus funciones están obligados por esta ley a exigir el número de
+identificación tributaria en los escritos que presente para realizar gestiones o actuaciones, estando obligados a
+incorporar en sus propios registros y archivos dicho número y los demás datos para la completa identificación
+del contribuyente, usuario o gestor. Igual obligación tendrán los sujetos pasivos de los tributos internos, quienes
+
+además, deberán consignar dicho número en los convenios o contratos que suscriban, así como en los
+documentos que soporten deducciones tributarias o beneficios fiscales. (2)
+El incumplimiento a las obligaciones establecidas en este artículo, se sancionará con multa de cuatro
+salarios mínimos mensuales por cada escrito, convenio, contrato y registro que no contenga el citado número o
+los datos de identificación del sujeto pasivo. (2)
+
+Casos en los cuales no se expedirá el NIT (2)
+Art. 7.- La autoridad del Sistema de Registro no expedirá el NIT, cuando: (2)
+a)
+
+En cualquiera de las etapas del proceso, se descubriera o existieren fuertes indicios de falsedad de la
+documentación presentada o de la información proporcionada. (2)
+
+b)
+
+En cualquiera de las etapas del proceso, se determinare que al solicitante ya se le ha proporcionado
+el NIT. Lo anterior no aplica para los casos de modificaciones o reposiciones. (2)
+
+c)
+
+El solicitante no cumpla con lo establecido en el Art. 4-A de la presente ley. (2)
+
+El empleado o funcionario delegado deberá tomar los datos de los sujetos o entidades a quienes no les
+expidió el NIT e informar a la autoridad del Sistema de Registro, quien de evaluar la posibilidad de indicios de
+infracciones penales dará cuenta a la Fiscalía General de la República para el respectivo proceso. (2)
+En los casos referidos en los literales a) y b), la actuación del funcionario o empleado deberá estar
+sustentada en una resolución razonada y motivada, en la que deberá justificarse la denegatoria para expedir la
+tarjeta de NIT solicitada, y dicha actuación, será la base instrumental para que la Autoridad del Sistema de
+Registro, pueda iniciar cualquier acción ulterior ante las instancias correspondientes. (2)
+
+Facultades de la autoridad del Sistema de Registro (2)
+Art. 8.-.La Dirección General de Impuestos Internos con el fin de mantener la seguridad y eficiencia del
+Sistema de Registro, tendrá las facultades de inspección, investigación y control, y en el ejercicio de dichas
+facultades podrá: (2)
+a)
+
+Requerir datos e informes a todas las autoridades administrativas y judiciales, personas naturales o
+jurídicas. (2)
+
+b)
+
+Requerir del Registro Nacional de las Personas Naturales, las Alcaldías Municipales y Centro Nacional
+de Registros, los datos e informes necesarios para mantener la integridad del Sistema de Registro. (2)
+
+c)
+
+Suspender o cancelar el Número de Identificación Tributaria del Sistema de Registro de oficio o a
+solicitud de los sujetos o entidades o sus representantes, en los casos de fallecimiento de persona
+natural, liquidación o fusión de personas jurídicas, aceptación de herencia para el caso de sucesiones,
+término del contrato de fideicomiso, o de finalización de las uniones de personas, sociedades de hecho
+o demás entidades sin personalidad jurídica. (2)
+
+Las actas que en el desempeño de sus funciones levanten los encargados, empleados y auditores de la
+Dirección General de Impuestos Internos en las que consten hechos verificados por ellos, podrán servir de
+prueba, para mantener la seguridad y eficiencia del Sistema de Registro. Las actas, datos e informes que recabe
+el Sistema de Registro, servirán de prueba en los diversos procedimientos y procesos que la Dirección General
+de Impuestos Internos realice, de acuerdo a las facultades establecidas en su ley orgánica y el Código Tributario.
+(2)
+En ningún caso el Número de Identificación Tributaria será reasignado a otros sujetos, cuando éste sea
+suspendido o cancelado por la autoridad del Sistema de Registro. (2)
+
+Art. 8-A.- La autoridad del Sistema de Registro, podrá suspender el Número de Identificación Tributaria,
+cuando en el ejercicio de sus facultades de fiscalización, inspección, investigación, verificación y control
+detectare o constatare que la obtención del referido Número se hizo con el ánimo de defraudar al Fisco, y que
+por lo tanto acontezcan las siguientes situaciones: (2)
+i.
+
+Se haya informado lugar para recibir notificaciones inexistente o de forma incompleta. (2)
+
+ii.
+
+No se hayan presentado declaraciones tributarias durante seis o más períodos tributarios, o en su caso
+dos o más ejercicios o períodos de imposición, y se constate que en los referidos períodos tributarios
+o ejercicios o períodos de imposición, se emitieron documentos legales para el control del Impuesto a
+la Transferencia de Bienes Muebles y a la Prestación de Servicios, simulando operaciones con ánimos
+de defraudar al Fisco. (2)
+
+iii.
+
+Existan declaraciones tributarias presentadas durante seis o más períodos tributarios, o en su caso
+dos o más ejercicios o períodos de imposición, y éstas hubieren sido presentadas con cero valores,
+con operaciones calzadas o con excedentes o remanentes de impuestos y se constate que en los
+referidos períodos tributarios o ejercicios o períodos de imposición, se emitieron documentos legales
+para el control del Impuesto a la Transferencia de Bienes Muebles y a la Prestación de Servicios
+simulando operaciones con ánimos de defraudar al Fisco. (2)
+
+iv.
+
+Se hubiese constatado la emisión de documentos legales para el control del Impuesto a la
+Transferencia de Bienes Muebles y a la Prestación de Servicios, y éstos hubieren sido utilizados por
+otros sujetos para sustentar operaciones inexistentes, deducciones o créditos fiscales con valores
+superiores a las que consten en los registros de control del Impuesto referido o en su caso en los libros
+contables legales. (2)
+
+Para efectos de la presente disposición será aplicable lo establecido en el artículo 260 del Código Tributario.
+(2)
+En los casos señalados, se habilitará el NIT una vez las causas por las cuales fue suspendido hubiesen
+sido subsanadas. (2)
+
+Aplicación del Código Tributario (2)
+Art. 9.- Para los efectos de aplicar las sanciones establecidas en la presente ley por infracciones cometidas
+a las obligaciones contenidas en la misma, se estará a lo dispuesto en el artículo 260 del Código Tributario. (2)
+
+Art. 10.- Se faculta al Ministerio de Hacienda para dictar las medidas de carácter administrativo sobre el
+sistema del Registro y Control Especial de los Contribuyentes al Fisco, así como también emitir los instructivos
+para la correcta aplicación del mismo.
+
+Art. 11.- TRANSITORIO.- La etapa inicial que establece esta Ley, las disposiciones contenidas en sus
+artículos 5, 6 y 8, serán exigidas gradualmente conforme el Ministerio de Hacienda indique, por medio de
+acuerdo que deberá ser publicado en el Diario Oficial y demás periódicos de mayor circulación en la República.
+
+Art. 12.- La presente Ley entrará en vigencia ocho días después de su publicación er el Diario Oficial.
+
+DADO EN EL SALON DE SESIONES DE LA ASAMBLEA LEGISLATIVA: PALACIO NACIONAL: San
+Salvador, a los veintidós días del mes de agosto de mil novecientos setenta y dos.
+Julio Francisco Flores Menéndez,
+Presidente en Funciones.
+
+Alfredo Morales Rodríguez,
+Vice-Presidente.
+Jorge Escobar Santamaría,
+Primer Secretario.
+Roberto Escobar García,
+Primer Secretario.
+Luis Neftalí Cardoza López,
+Segundo Secretario.
+Pablo Mateu Llort,
+Segundo Secretario.
+
+Casa Presidencial: San Salvador, a los veintinueve días del mes de agosto de mil novecientos setenta y dos.
+PUBLIQUESE.
+ARTURO ARMANDO MOLINA,
+Presidente de la República.
+VICENTE AMADO GAVIDIA HIDALGO,
+Ministro de Hacienda.
+
+REFORMAS:
+(1) Decreto Legislativo No. 59 de fecha 07 de septiembre de 1982, publicado en el Diario Oficial No. 171, Tomo
+276, del 17 de fecha septiembre de 1982.
+(2) Decreto Legislativo No. 227 de fecha 12 de diciembre de 2009, publicado en el Diario Oficial No. 237, Tomo
+385 de fecha 17 de diciembre de 2009.
+(3) Decreto Legislativo No. 203 de fecha 09 de noviembre de 2021, publicado en el Diario Oficial No. 235, Tomo
+433 de fecha 09 de diciembre de 2021. NOTA*
+*INICIO DE NOTA: El presente Decreto Legislativo contiene disposiciones generales y transitorias aplicables a
+este cuerpo normativo, por lo cual se transcriben literalmente a continuación:
+
+DECRETO No. 203
+
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.
+
+Que mediante Decreto Legislativo No. 79, de fecha 22 de agosto de 1972, publicado en el Diario Oficial
+No. 165, Tomo No. 236, del 6 de septiembre del mismo año, se emitió la Ley del Registro y Control
+Especial de Contribuyentes al Fisco.
+
+II.
+
+Que mediante Decreto Legislativo No. 227, de fecha 12 de diciembre de 2009, publicado en el Diario
+Oficial No. 237, Tomo No. 385, del 17 del mismo mes y año, se introdujeron reformas a la Ley del
+Registro y Control Especial de Contribuyentes al Fisco, las que fueron encaminadas a lograr la
+identificación de los sujetos pasivos y los demás obligados formales para soportar actos u operaciones
+de trascendencia tributaria, estableciendo medidas de seguridad que garantizaran los propósitos del
+sistema, ante los avances tecnológicos que facilitan la falsificación de documentos.
+
+III. Que tal finalidad posee limitantes en el texto mismo de la Ley, tales como la falta de adopción de un
+registro que incorpore datos de forma electrónica de contribuyentes o la expedición del NIT por medios
+digitales, cuya implementación es posible lograr debido a la tecnología disponible.
+IV. Que para el cumplimiento de tal finalidad, resulta necesario incorporar disposiciones que respondan a
+los nuevos avances tecnológicos y permitan, además, el adecuado funcionamiento del sistema de
+Registro de Contribuyentes, no solo como herramienta eficaz de control tributario, sino también, para
+facilitar y simplificar los trámites de aquellos.
+V.
+
+Que las buenas prácticas internacionales establecen la unificación hacia un número único de
+identificación de las personas naturales; por lo que se considera oportuno adoptar el número de
+Documento Único de Identidad para efectos tributarios, debiendo introducirse reformas en ese sentido
+a la ley a que se refiere el primer considerando.
+
+POR TANTO,
+en uso de sus facultades constitucionales y a iniciativa del Presidente de la República, por medio del
+Ministro de Hacienda,
+
+DECRETA las siguientes:
+
+REFORMAS A LA LEY DEL REGISTRO Y CONTROL ESPECIAL DE CONTRIBUYENTES AL FISCO
+
+DISPOSICIÓN GENERAL
+Art. 4. Cuando las disposiciones de esta Ley hagan referencia a emisión de tarjeta, se entenderá que se
+hace referencia a la representación gráfica del NIT.
+
+DISPOSICIONES TRANSITORIAS
+Art. 5. Para el caso de las personas naturales salvadoreñas que a la fecha de entrada en vigencia del
+presente decreto cuenten con NIT asignado, deberán realizar el trámite de reemplazo por el número del
+Documento Único de Identidad, conforme a los plazos, términos y condiciones que la Administración Tributaria
+disponga.
+En el caso de los niños, niñas y adolescentes a quienes se les haya asignado NIT, el mismo seguirá
+surtiendo efectos legales, hasta que cumplan la mayoría de edad, momento en el cual será sustituido por el
+número de DUI, de conformidad a lo establecido en el Art. 1 del presente decreto.
+
+Art. 6. Mientras la administración tributaria no establezca las condiciones para la firma electrónica
+certificada, podrán utilizar la firma electrónica simple, para efectos del Art. 4 de la presente ley.
+La Administración Tributaria suscribirá convenios con las autoridades competentes de registros
+correspondientes o con las que fuere necesario, a fin de establecer la forma, plazo y condiciones en los cuales
+
+estos deberán remitir la información para la asignación del NIT; así como para el resguardo de la información
+de carácter reservada a que alude el Art. 28 del Código Tributario.
+
+Art. 7. El presente decreto entrará en vigencia ocho días después de su publicación en el Diario Oficial.
+
+DADO EN EL SALÓN AZUL DEL PALACIO LEGISLATIVO: San Salvador, a los nueve días del mes de
+noviembre de dos mil veintiuno.
+ERNESTO ALFREDO CASTRO ALDANA,
+PRESIDENTE.
+SUECY BEVERLEY CALLEJAS ESTRADA,
+PRIMERA VICEPRESIDENTA.
+RODRIGO JAVIER AYALA CLAROS,
+SEGUNDO VICEPRESIDENTE.
+GUILLERMO ANTONIO GALLEGOS NAVARRETE,
+TERCER VICEPRESIDENTE.
+ELISA MARCELA ROSALES RAMÍREZ,
+PRIMERA SECRETARIA.
+NUMAN POMPILIO SALGADO GARCÍA,
+SEGUNDO SECRETARIO.
+JOSÉ SERAFÍN ORANTES RODRÍGUEZ,
+TERCER SECRETARIO.
+REINALDO ALCIDES CARBALLO CARBALLO,
+CUARTO SECRETARIO.
+
+CASA PRESIDENCIAL: San Salvador, a los diez días del mes de noviembre de dos mil veintiuno.
+PUBLÍQUESE,
+NAYIB ARMANDO BUKELE ORTEZ,
+Presidente de la República.
+JUAN NEFTALÍ MURILLO RUIZ,
+Viceministro de Ingresos, Encargado del Despacho del
+Ministerio de Hacienda.
+
+FIN DE NOTA*
+(4) Decreto Legislativo No. 486 de fecha 18 de diciembre de 2025, publicado en el Diario Oficial No. 242, Tomo
+449 de fecha 22 de diciembre de 2025. NOTA*
+*INICIO DE NOTA: El presente Decreto Legislativo contiene disposiciones generales aplicables a este cuerpo
+normativo, por lo cual se transcriben literalmente a continuación:
+
+DECRETO No. 486
+
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.
+
+Que mediante Decreto Legislativo No. 79, de fecha 22 de agosto de 1972, publicado en el Diario Oficial
+No. 165, Tomo No. 236, del 6 de septiembre de ese mismo año, se emitió la Ley del Registro y Control
+Especial de Contribuyentes al Fisco, misma que en su artículo 4-D contiene las Tasas relativas a los
+derechos fiscales relacionados con el Sistema de Registro y Control Especial de Contribuyentes al
+Fisco, la emisión del NIT por primera vez; así como la modificación o su certificación impresa.
+
+II.
+
+Que dentro de los objetivos primordiales perseguidos por la Administración Tributaria, en la
+implementación de la Ley del Registro y Control Especial de Contribuyentes al Fisco, está la de adoptar
+los procedimientos mecánicos que garanticen, con mayor eficacia, el control de los contribuyentes,
+mediante el procesamiento de datos empleando equipos electrónicos, lo que en los últimos años ha
+tenido un avance significativo, gracias al desarrollo de la tecnología aplicable.
+
+III. Que en la práctica, resulta necesario la introducción de reformas a la Ley del Registro y Control
+Especial de Contribuyentes al Fisco, que permitan que la Administración Tributaria utilice las nuevas
+tecnologías para el registro y emisión del Número de Identificación Tributaria, sin necesidad de emitir
+documentos en forma física, y facultarla para que pueda emitirlos por medios telemáticos y de forma
+gratuita.
+
+POR TANTO,
+en uso de sus facultades constitucionales y a iniciativa del Presidente de la República, por medio del
+Ministro de Hacienda,
+
+DECRETA las siguientes:
+
+REFORMAS A LA LEY DEL REGISTRO Y CONTROL ESPECIAL DE CONTRIBUYENTES AL FISCO
+
+Art. 6. Los NIT que hubieren sido emitidos en forma física antes de la entrada en vigencia de la presente
+reforma, mantendrán su validez cuando se trate de conservar el mismo número que hubiere sido asignado; no
+obstante, queda a potestad de los contribuyentes el que puedan generarlo electrónicamente. Estarán obligados
+a generarlo electrónicamente aquellas personas naturales que hubieren llegado a su mayoría de edad, y que
+hubieren obtenido su NIT cuando aún eran menores.
+
+Art. 7. El presente decreto entrará en vigencia ocho días después de su publicación en el Diario Oficial.
+
+DADO EN EL SALÓN AZUL DEL PALACIO LEGISLATIVO. San Salvador, a los dieciocho días del mes
+de diciembre del año dos mil veinticinco.
+ERNESTO ALFREDO CASTRO ALDANA,
+PRESIDENTE.
+
+SUECY BEVERLEY CALLEJAS ESTRADA,
+PRIMERA VICEPRESIDENTA.
+KATHERYN ALEXIA RIVAS GONZÁLEZ,
+SEGUNDA VICEPRESIDENTA.
+ELISA MARCELA ROSALES RAMÍREZ,
+PRIMERA SECRETARIA.
+JOSÉ SERAFÍN ORANTES RODRÍGUEZ,
+SEGUNDO SECRETARIO.
+REINALDO ALCIDES CARBALLO CARBALLO,
+TERCER SECRETARIO.
+
+CASA PRESIDENCIAL: San Salvador, a los veintidós días del mes de diciembre de dos mil
+veinticinco.
+PUBLÍQUESE,
+NAYIB ARMANDO BUKELE ORTEZ,
+Presidente de la República.
+JERSON ROGELIO POSADA MOLINA,
+Ministro de Hacienda.
+
+FIN DE NOTA*
+
+

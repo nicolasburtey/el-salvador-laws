@@ -1,0 +1,1295 @@
+DECRETO No. 695
+
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.
+
+Que el Artículo 2, inciso segundo de la Constitución señala que "Se garantiza el derecho al honor, a la
+intimidad personal y familiar y a la propia imagen".
+
+II.
+
+Que existe una manifestación del derecho a la intimidad, que es precisamente el derecho a la
+protección de los datos y consiste en que el individuo pueda controlar el uso o tratamiento de los
+mismos, a fin de impedir una lesión a su esfera jurídica.
+
+III. Que en nuestro país funcionan empresas que a través del tratamiento automatizado de datos hacen
+referencia exclusiva al comportamiento crediticio de las personas y en muchas ocasiones, dichas
+empresas manejan de forma indebida los datos de las personas generando perjuicios para las mismas
+por razones de falsedad o discriminación respecto de la información o por la falta de actualización de
+dicha información.
+IV. Que es fundamental proteger el derecho de los ciudadanos respecto a la información de sus créditos
+para que ésta sea correcta y veraz y evitar lesionar su Derecho Constitucional al Honor y a la Intimidad.
+V.
+
+Que por las razones expuestas es de vital importancia el establecimiento de una ley general que regule
+los servicios de información sobre el historial de crédito de las personas.
+
+POR TANTO,
+En uso de sus facultades constitucionales y a iniciativa del Diputado Douglas Leonardo Mejía Avilés y con
+el Apoyo de los Diputados Antonio Echeverría Véliz, Blanca Noemí Coto Estrada, Misael Mejía Mejía, Rafael
+Eduardo Paz Velis, Inmar Rolando Reyes, Francisco José Zablah Safie, Othon Sigfrido Reyes Morales,
+Guillermo Antonio Gallegos Navarrete, Francisco Roberto Lorenzana Durán, Lorena Guadalupe Peña Mendoza,
+César Humberto García Aguilera, Irma Lourdes Palacios Vásquez, Mario Alberto Tenorio Guerrero, Yohalmo
+Edmundo Cabrera Chacón, José Álvaro Cornejo Mena, Norma Cristina Cornejo Amaya, Carlos Cortez
+Hernández, Luis Alberto Corvera Rivas, Darío Alejandro Chicas Argueta, Nery Arely Díaz de Rivera, Emma Julia
+Fabián Hernández, Santiago Flores Alfaro, José Rinaldo Garzona Villeda, Gloria Elizabeth Gómez de Salgado,
+Medardo González Trejo, Ricardo Bladimir González, José Nelson Guardado Menjívar, Norma Fidelia Guevara
+de Ramirios, Jorge Schafik Handal Vega Silva, Benito Antonio Lara Fernández, Hortensia Margarita López
+Quintana, Guillermo Francisco Mata Bennett, Erik Mira Bonilla, Guillermo Antonio Olivo Méndez, Orestes
+Fredesman Ortez Andrade, Zoila Beatriz Quijada Solís, Dolores Alberto Rivas Echeverría, Jackeline Noemí
+Rivera Ávalos, Abilio Orestes Rodríguez Menjívar, Sonia Margarita Rodríguez Sigüenza, Luis Enrique
+Salamanca Martínez, Rodrigo Samayoa Rivas, Karina Ivette Sosa de Lara, Jaime Gilberto Valdez Hernández,
+Ramón Arístides Valencia Arana, María Margarita Velado Puentes y Ana Daysi Villalobos de Cruz.
+
+DECRETA la siguiente:
+
+LEY DE REGULACIÓN DE LOS SERVICIOS DE INFORMACIÓN SOBRE EL HISTORIAL DE CRÉDITO DE
+LAS PERSONAS
+
+Capítulo I
+Disposiciones Generales
+
+Objeto
+Artículo 1.- La presente Ley tiene por objeto garantizar el derecho al honor, a la intimidad personal y familiar
+y a la propia imagen en el tema de la confiabilidad, la veracidad, la actualización y el buen manejo de los datos
+de consumidores o clientes, relativos a su historial de crédito, incorporados o susceptibles de ser incorporados
+a una agencia de información de datos administrada por una persona jurídica, debidamente autorizada conforme
+a la presente Ley.
+Asimismo, tiene por objeto regular la actividad de las personas jurídicas públicas o privadas, que tengan
+autorización para operar como agencias de información de datos y a los agentes económicos que mantengan
+o manejen datos sobre el historial de crédito de los consumidores o clientes.
+
+Ámbito de aplicación
+Artículo 2.- La presente Ley será aplicable a los agentes económicos, personas naturales o jurídicas,
+públicas o privadas, exceptuando a la Superintendencia del Sistema Financiero, que realicen cualquier actividad
+económica, financiera, bancaria, comercial, industrial o de servicios, que manejen o tengan acceso a datos
+sobre el historial de crédito de los consumidores o clientes, por sí mismo, por medio de intermediarios o por un
+servicio arrendado.
+También será aplicable a las agencias de información de datos, personas jurídicas, públicas o privadas,
+exceptuando a la Superintendencia del Sistema Financiero, que tengan autorización para brindar el servicio de
+almacenamiento, transmisión e información, por cualquier medio tecnológico o manual, de los datos sobre el
+historial de crédito de los consumidores o clientes.
+
+Artículo. 2-A.- Los agentes económicos integrantes del sistema financiero, podrán consultar los datos
+negativos de los consumidores o clientes del sistema de información de créditos que maneja la Central de
+Riesgos de la Superintendencia del Sistema Financiero, correspondiente a los últimos tres años, contados a
+partir de la fecha de la consulta. (3)
+
+Definiciones
+Artículo 3.- Para los efectos de esta Ley, se entenderá por:
+Agencia de información de datos: Toda persona jurídica, pública o privada, exceptuando a la
+Superintendencia del Sistema Financiero, que se dedica a recopilar, almacenar, conservar, organizar,
+comunicar, transferir o transmitir los datos sobre el historial de crédito de los consumidores o clientes, a través
+de procedimientos técnicos, automatizados o no.
+Agentes económicos: Son las personas naturales o jurídicas, proveedoras de bienes y servicios, que
+registran, suministran y obtienen información de una base de datos.
+Base de datos: Conjunto organizado de datos sobre el historial de créditos vigentes o activos, cancelados
+o inactivos que el consumidor o cliente tenga o haya tenido, cualquiera que fuera la forma o modalidad de su
+creación, almacenamiento, organización y acceso.
+Consumidor o cliente: Toda persona natural o jurídica que adquiera, utilice o disfrute de un agente
+económico bienes o servicios, cualquiera que sea el carácter público o privado, individual o colectivo de quienes
+los producen, comercialicen, faciliten, suministren o expidan.
+Dato: Información sobre el historial de crédito de los consumidores o clientes, que es propiedad de éstos y
+que conste en una base de datos. (1)
+Historial de crédito: Datos de los consumidores o clientes, debidamente incorporados en una base de
+datos, que reflejen las transacciones económicas, mercantiles, financieras o bancarias pagaderas a plazo.
+
+Tratamiento de datos: Cualquier operación o conjunto de operaciones o procedimientos técnicos
+automatizados o no que, dentro de una base de datos, permiten recopilar, almacenar, organizar, elaborar,
+seleccionar, extraer, confrontar, compartir, comunicar, transmitir o cancelar datos de consumidores o clientes,
+relativos a su historial de crédito.
+g)
+
+Puntos de consulta: Pequeños kioscos u oficinas que se habilitarán en los sitios escogidos por las
+agencias de información de datos, los cuales deberán cumplir con los requerimientos que determine
+la Normativa Técnica del Banco Central de Reserva, y que tendrán como objeto la consulta de datos
+del historial crediticio por parte de los ciudadanos interesados en ello. (3)
+
+h)
+
+Centros de resolución de quejas: Oficinas administrativas habilitadas por las agencias de
+información de datos, los cuales deberán cumplir con los requerimientos que determine la Normativa
+Técnica del Banco Central de Reserva, en las cuales se les dará solución a las inquietudes, quejas y
+demás procedimientos previstos en esta Ley al ciudadano sobre su historial crediticio. (3)
+
+Principios generales
+Artículo 4.- Lo regulado en la presente Ley se regirá con arreglo a los siguientes principios:
+a)
+
+Acceso de la Persona Interesada: Todo consumidor o cliente que demuestre su identidad tiene
+derecho a saber si se está procesando información sobre su historial crediticio, obtener una copia, en
+el momento que el consumidor o cliente lo solicite.
+Y también tiene derecho a obtener las rectificaciones o supresiones de acuerdo a esta Ley, cuando los
+registros sean ilícitos, erróneos, injustificados o inexactos.
+
+b)
+
+Calidad de datos: Los datos sobre historial de crédito brindados por los consumidores o clientes o por
+los agentes económicos, los manejados por las agencias de información de datos y los generados por
+transacciones de carácter crediticio, financiero, bancario, comercial o industrial, deberán ser exactos y
+actualizados de forma periódica, cada quince días, para que respondan con veracidad a la situación
+real del consumidor o cliente. (3)
+
+c)
+
+Reserva: Todas las personas naturales o jurídicas, públicas o privadas, que tengan acceso a cualquier
+información relacionada con el historial de crédito de conformidad con esta Ley, deberán guardar la
+debida reserva sobre dicha información y, en consecuencia, no podrán revelarla a terceras personas,
+salvo que se trate de autoridad competente o información comprendida en las operaciones ordinarias
+dentro del giro de las agencias de información.
+Las autoridades competentes para solicitar la información a que se refiere el párrafo anterior son, la
+Superintendencia del Sistema Financiero, Defensoría del Consumidor, Fiscalía General de la
+República y los tribunales judiciales.
+Los funcionarios públicos o privados que, con motivo de los cargos que desempeñen, tengan acceso
+a la información de que trata esta Ley, quedarán obligados a guardar la debida reserva, aun cuando
+cesen en sus funciones.
+
+d)
+
+Seguridad de los datos: Los agentes económicos y las agencias de información de datos sobre
+historial de crédito, deberán adoptar las medidas o controles técnicos necesarios para evitar la
+alteración, pérdida, tratamiento o acceso no autorizado de los datos sobre historial de crédito que
+manejen o mantengan en sus respectivas bases datos.
+
+Autoridad competente
+Artículo 5.- La Superintendencia del Sistema Financiero será la encargada de autorizar y revocar la
+autorización a las personas jurídicas, para ejercer la actividad de agencia de información de datos sobre historial
+de crédito, y mantener un registro de éstas.
+
+La Superintendencia del Sistema Financiero tendrá facultad para fiscalizar que las agencias de información
+de datos cumplan con los requisitos de seguridad, confiabilidad y actualización de los datos de los consumidores
+y clientes, así como cualquier otra que le establezca la presente Ley. Para estos efectos, se faculta a la
+Superintendencia del Sistema Financiero para realizar visitas a las agencias de información de datos al menos
+trimestralmente, quedando a opción del supervisor cuando lo estime pertinente, dichas visitas deberán ser
+realizadas sin aviso previo. (3)
+El Banco Central de Reserva deberá dictar las normas técnicas para la organización, funcionamiento,
+control y demás aspectos relacionados con las agencias de información de datos sobre historial de crédito; así
+como determinar el tiempo concreto de permanencia de los datos sobre historial de crédito en las bases de
+datos de las referidas agencias de información, y establecer clara y detalladamente cuáles son aquellos datos
+personales que deberán ser proporcionados por los consumidores a los agentes económicos, los que deberán
+tener relación con la información que se necesita para la elaboración del historial de crédito. (1)
+Con el objeto de realizar una adecuada función de regulación, monitoreo y evaluación de políticas públicas
+del sistema financiero; y contar con información fundamental para evaluar impactos de las disposiciones
+contempladas en la emisión o reformas de normas técnicas, el Banco Central de Reserva, tendrá acceso
+irrestricto a las bases de datos de las instituciones de derecho público o entidades privadas que contengan
+información de datos del historial de crédito de las personas en tiempo real; asimismo, el Banco Central de
+Reserva deberá notificar a la Superintendencia del Sistema Financiero cualquier irregularidad observada en la
+información contenida en las bases de datos, para que proceda de acuerdo a lo establecido en la presente ley.
+(1) (3)
+La Superintendencia, dentro del ámbito de sus competencias, sancionará a las agencias de información de
+datos que infrinjan lo establecido en la presente Ley, como resultado de sus funciones de monitoreo e inspección
+de éstas.
+
+Competencia de la Defensoría del Consumidor
+Artículo 6.- La Defensoría del Consumidor, conocerá y atenderá las denuncias o quejas de los
+consumidores o clientes, y supervisará e investigará las prácticas de los agentes económicos y las agencias de
+información de datos, de acuerdo con el ámbito de aplicación de la presente Ley.
+La Defensoría del Consumidor, por medio del Tribunal Sancionador, estará facultada para sancionar a los
+agentes económicos supervisados y no supervisados y a las agencias de información de datos que, como
+resultado de la investigación iniciada de oficio, por denuncias o quejas presentadas por los consumidores o
+clientes, se les compruebe que han infringido los derechos de estos en los supuestos señalados en esta ley. (3)
+La Defensoría del Consumidor tendrá facultad para solicitar la información necesaria y efectuar
+verificaciones, a fin de realizar las investigaciones administrativas que correspondan sin importar la forma de
+iniciación, ya sea de oficio, por denuncia o queja. Cuando existan intereses colectivos o difusos, la Defensoría
+del Consumidor, en el ejercicio de sus competencias, tendrá las facultades para verificar e investigar de oficio,
+las prácticas de los agentes económicos y las agencias de información de datos, de conformidad a fas
+atribuciones establecidas en la Ley de Protección al Consumidor. También, cuando existan los intereses antes
+mencionados, tendrá facultades para solicitar informes e investigar las prácticas de los agentes económicos no
+supervisados por la Superintendencia del Sistema Financiero. (1) (3)
+La Defensoría remitirá mensualmente a la Superintendencia del Sistema Financiero copia de todas las
+resoluciones debidamente ejecutoriadas, en las que se impongan sanciones a las agencias de información de
+datos, originadas por las infracciones a la presente Ley en perjuicio de un consumidor o cliente en particular.
+Asimismo, a efecto de cumplir con lo establecido en esta ley, se faculta a la Defensoría del Consumidor a
+realizar inspecciones a las agencias de información de datos, al menos trimestralmente, quedando a opción de
+la Defensoría del Consumidor cuando lo estime pertinente con el fin de verificar que las mismas cumplan con
+las obligaciones establecidas en esta ley. Dichas visitas deberán ser realizadas sin aviso previo. (3)
+
+Prescripción
+Artículo 7.- Los Tribunales Civiles y Mercantiles conocerán de la acción por daños y perjuicios que se
+presenten en contra de los agentes económicos y/o agencias de información de datos.
+Para los efectos de esta Ley, el término de prescripción para recurrir ante los tribunales de justicia
+correspondientes y solicitar indemnización por daños y perjuicios es de tres años, contado a partir del momento
+en que el consumidor o cliente tuvo conocimiento de la afectación.
+El término de prescripción de la acción por daños y perjuicios se interrumpe por la presentación de reclamo
+formal ante la Superintendencia del Sistema Financiero o Defensoría del Consumidor.
+
+Capítulo II
+Requisitos para Operar una Agencia de Información de Datos
+
+Autorización
+Artículo 8.- Toda persona jurídica pública o privada que desee operar una agencia de información de datos
+sobre historial de crédito de las personas, deberá solicitar autorización a la Superintendencia del Sistema
+Financiero para ejercer dicha actividad.
+El servicio de información sobre el historial del crédito de las personas podrá ser prestado por personas
+jurídicas, públicas o privadas, que serán conocidas como agencias de información de datos. (1)
+Cuando se trate de agencias privadas de información de datos, deberán constituirse, teniendo como
+finalidad principal, la recopilación de información de datos sobre historial de crédito de las personas. No
+obstante, queda expresamente prohibido, a estas agencias de información de datos, utilizar la información
+recopilada del historial de crédito de los clientes o consumidores para otros fines distintos a los establecidos en
+la presente ley. Estas deberán contar con un capital social mínimo de quinientos mil dólares de los Estados
+Unidos de América, totalmente suscrito y pagado en efectivo. El capital de estas agencias será ajustado por la
+Superintendencia del Sistema Financiero cada dos años, tomando en consideración la variación del índice de
+Precios al Consumidor, previa opinión del Banco Central de Reserva; además, contribuirán al financiamiento
+del presupuesto de la Superintendencia del Sistema Financiero y Comité de Apelaciones, hasta un cero punto
+setenta y cinco por ciento de sus ingresos anuales. (1) (3)
+Las agencias de información de datos deberán contar con un cuerpo de dirección profesional, personal
+capacitado, equipos y plataforma tecnológica para administrar la información, sistemas de control administrativo,
+aplicaciones de seguridad, manuales, procedimientos, políticas, controles internos y planes de continuidad del
+negocio que garanticen el adecuado funcionamiento para ofrecer los servicios regulados en esta ley, todo de
+conformidad al ordenamiento jurídico vigente y a las normas técnicas que el Banco Central de Reserva dicte
+para tal efecto. (1)
+La Superintendencia estará facultada para realizar las investigaciones que sean necesarias, con el objeto
+de verificar la información suministrada en la solicitud.
+Los productos y servicios que ofrezcan las agencias de información de datos y los cobros realizados por
+los mismos, deberán ser autorizados por la Superintendencia del Sistema Financiero de conformidad a las
+normas técnicas que el Comité de Normas del Banco Central de Reserva emita al efecto. (3)
+
+Domicilio
+Artículo 9.- Las personas jurídicas autorizadas para operar como una agencia de información de datos
+sobre historial de crédito, deberán estar domiciliadas en el país.
+
+Solicitud para personas jurídicas
+Artículo 10.- La solicitud para personas jurídicas será presentada por el representante legal, en papel
+simple o en formulario que se proporcionará para tal fin, y deberá contener la siguiente información:
+a)
+
+Nombre o razón social de la persona solicitante.
+
+b)
+
+Clase de sociedad o asociación de que se trate.
+
+c)
+
+Fecha de su inscripción en el Registro Público correspondiente, con indicaciones del tomo, folio y
+asiento respectivos.
+
+d)
+
+Nombre de sus directores, representante legal y apoderado general, si lo hubiere.
+
+e)
+
+Domicilio legal de la persona solicitante.
+
+f)
+
+Nombre comercial de la agencia de información de datos sobre historial de crédito.
+
+g)
+
+Dirección exacta del establecimiento comercial, números telefónicos, postal y correo electrónico, si lo
+tuviere.
+
+h)
+
+Número de Identificación Tributaria.
+
+Esta solicitud deberá acompañarse con la siguiente documentación:
+a)
+
+Copia de la escritura pública de Constitución de la Sociedad y de las reformas, si las hubiere,
+debidamente inscritos en el Registro correspondiente.
+
+b)
+
+Certificación del Registro respectivo, donde conste la vigencia y datos de inscripción de la persona
+jurídica, así como el nombre de los directores, representante legal y apoderado general, si lo hubiere.
+
+c)
+
+Fotocopia certificada del Documento Único de Identidad, Pasaporte vigente o carnet de residente
+según sea el caso y del Número de Identificación Tributaria de sus directores, representante legal y
+apoderado general, si lo hubiere.
+
+d)
+
+Solvencia de Antecedentes Policiales, extendida por la Policía Nacional Civil, de los directores,
+representante legal y apoderado general, si lo hubiere.
+
+e)
+
+Solvencia de Antecedentes Penales, extendida por la Dirección General de Centros Penales del
+Ministerio de Justicia y Seguridad Pública, de los directores, representante legal y apoderado general,
+si lo hubiere.
+
+f)
+
+Depósitos de formato de contratos de prestación de servicios en la Superintendencia del Sistema
+Financiero con la revisión realizada por la Defensoría del Consumidor, así como cualquier modificación
+a los mismos. (3)
+
+g)
+
+Solvencia financiera fiscal y municipal de la sociedad.
+
+h)
+
+Programa general de funcionamiento, que comprenda por lo menos:
+1°. La descripción de los sistemas de cómputo y procesos de recopilación y procesamiento de
+información.
+2°. Las características de los productos y servicios que prestarán.
+3°. Las políticas de prestación de servicios con que pretenden operar.
+4°. Las medidas de seguridad y control, a fin de evitar el manejo indebido de la información.
+5°. Las bases de organización.
+6°. El plan de contingencia en caso de desastre.
+
+Términos para resolver sobre la solicitud
+
+Artículo 11.- Recibida la solicitud y una vez se compruebe que reúne los requisitos establecidos en esta
+Ley, la Superintendencia del Sistema Financiero, mediante resolución motivada, expedirá la autorización
+correspondiente, en un plazo no mayor de sesenta días calendario.
+La Superintendencia del Sistema Financiero rechazará, mediante resolución motivada, toda solicitud que
+no cumpla los requisitos previstos en esta Ley, o que no se acompañe de los documentos a que se refiere el
+artículo 10, en un plazo no mayor de sesenta días calendario.
+
+Registro
+Artículo 12.- La autorización expedida por la Superintendencia del Sistema Financiero, se inscribirá en un
+registro especial denominado Registro de Agencias de Información de Datos Sobre Historial de Crédito de las
+Personas, que para tal efecto creará dicha Superintendencia.
+La inscripción en este Registro contendrá la siguiente información:
+a)
+
+Número de la resolución y su fecha de expedición.
+
+b)
+
+Nombre o razón social, dirección física y electrónica, números telefónicos de la persona jurídica a quien
+se dio la autorización y además, el de su representante legal.
+
+c)
+
+Nombre comercial y dirección exacta del establecimiento donde operará la empresa.
+
+d)
+
+Fecha de inicio de operaciones.
+
+Este registro será público y podrá ser consultado por cualquier persona o institución.
+
+Modificación del registro
+Artículo 13.- Todo cambio o modificación que afecte los datos de la respectiva inscripción, deberá ser
+comunicado por el representante legal de la agencia de información de datos sobre historial de crédito a la
+Superintendencia del Sistema Financiero, dentro de los diez días hábiles posteriores a la fecha en que se
+produjo, a fin de que se realice la habilitación correspondiente, la cual se anotará en la marginal de inscripción
+respectiva en el Registro, sin perjuicio de lo que establezcan otras leyes.
+
+Capítulo III
+Derechos y deberes de los consumidores o clientes
+
+Derechos de los consumidores o clientes
+Artículo 14.- Los consumidores o clientes tendrán los siguientes derechos:
+a)
+
+Acceso a la información: Los consumidores o clientes tienen derecho a conocer toda la información
+que de ellos mantengan o manejen los agentes económicos y las agencias de información de datos.
+Para ello, las agencias de información de datos deberán contar con un punto de consulta en cada
+departamento del país, en lugares céntricos y de fácil acceso con atención tos siete días de la semana,
+para que las personas interesadas puedan consultar su información. Asimismo, deberán contar con
+centros de resolución de quejas, en tres zonas o regiones del país, las cuales serán atendidas
+efectivamente en un tiempo no mayor de tres días hábiles; además, deberán implementar otros
+mecanismos o desarrollos tecnológicos que contribuyan a facilitar el acceso a la información y que
+sean amigables con el usuario a efecto de que pueda tener acceso en tiempo real a consultas de su
+historial crediticio, así como también recibir alertas mediante servicio de mensajería instantánea o por
+correo electrónico cuando el mismo le está siendo revisado por un agente económico de cualquier
+índole con el objeto de que su historial únicamente sea compartido con previo conocimiento del cliente
+y sin ningún costo. (1) (3) (4)
+
+Adicionalmente, las agencias de información deberán proveer una clave de acceso a los consumidores
+o clientes, a fin que puedan consultar en el sitio web la información sobre el historial del crédito, por lo
+que el referido sitio deberá funcionar de manera permanente. (1) (3)
+La apertura de los puntos de consulta y los centros de resolución de quejas deberá ser autorizada por
+la Superintendencia del Sistema Financiero, de conformidad a lo establecido en las Normas Técnicas
+que el Comité de Normas del Banco Central de Reserva emita para tal efecto. (1) (3)
+Con el fin de facilitar la implementación del servicio de alerta, las agencias de información de datos
+podrán obtener información relacionada al correo electrónico y número telefónico de los consumidores
+o clientes por medio de los agentes económicos, para lo cual, estos últimos deberán solicitar
+autorización para compartir y proporcionar número telefónico y cuenta de correo electrónico. (4)
+Esta Información será de uso exclusivo para mensajería instantánea y envío de correos electrónicos,
+lo cual comprende la verificación de identidad de las cuentas de usuarios de los consumidores o
+clientes para acceder a los mecanismos o desarrollos tecnológicos y la remisión de alertas o procesos
+de notificación de revisión del historial de crédito por parte de las Agencias de Información de Datos.
+(4)
+Las AID implementarán los mecanismos de seguridad que garanticen que los números telefónicos de
+los consumidores o clientes sean recopilados, transmitidos, tratados y almacenados en una base de
+datos independiente de aquella que constituyen el historial de crédito, de tal forma que se cumpla en
+todo momento con el principio de seguridad de los datos contemplado en la presente ley, quedando
+expresamente prohibida su utilización para fines comerciales u otro tipo de aprovechamiento diferente
+para el cual se estableció. (4)
+b)
+
+Fidelidad de la información: Los datos de carácter personal y crediticio serán exactos y actualizados,
+de forma periódica, cada quince días, de manera que respondan con veracidad a la situación actual y
+real del consumidor o cliente. (3)
+
+c)
+
+Buen manejo de la información: Los datos de carácter personal y crediticio, objeto de tratamiento,
+no podrán usarse para finalidades distintas para las que fueron recopilados. (1)
+En ningún caso, la información contenida en los reportes de crédito podrá ser utilizada por personas
+naturales o jurídicas, como criterio de contratación, selección o causal de despido de personal, salvo
+por mandamiento judicial o legal que así lo amerite o por las excepciones establecidas en la ley; ni los
+agentes económicos, ni las agencias de información de datos podrán entregar información del historial
+crediticio para los fines antes descritos. (1)
+
+d)
+
+Consentir la recopilación y transmisión de la información: Los datos sobre historial de crédito,
+brindados por los consumidores o clientes a los agentes económicos, sólo podrán ser recopilados o
+transmitidos a las agencias de información de datos y suministrados por éstas a los agentes
+económicos, con la autorización por escrito y expresa de los consumidores o clientes, de acuerdo con
+lo establecido en el artículo 18 de la Ley de Protección al Consumidor. Dicha autorización deberá
+constar en un documento u otro medio individual que permitan las leyes, que sea especial al efecto.
+(1)
+Se exceptuarán los casos que consten en cheques protestados, por falta de fondos o por haber sido
+girados contra cuenta corriente cerrada, o por orden de suspensión de pagos. (1)
+
+e)
+
+Rectificación, modificación y eliminación de la información: Tan pronto un consumidor o cliente
+tenga conocimiento de que se ha registrado o suministrado un dato sobre su historial de crédito
+erróneo, inexacto, equívoco, incompleto, atrasado o falso acerca de cualquier información de crédito o
+transacción económica, financiera, bancaria, comercial o industrial que le afecte, podrá exigir su
+rectificación, modificación o cancelación, de acuerdo con el procedimiento establecido en el Capítulo
+V de esta Ley.
+
+Este procedimiento será aplicable también a todos aquellos datos o referencias de crédito que al
+momento de entrar en vigencia la presente Ley, mantengan o manejen el agente económico y las
+agencias de información de datos o referencias de crédito.
+Los agentes económicos deberán crear los procesos para mitigar el daño ocasionado al consumidor o
+cliente, en caso de existir algún error en la información histórica del mismo, así como proveer la
+documentación que evidencie el error cometido, para que el consumidor pueda presentarlo donde
+corresponda.
+f)
+
+Indemnización: Los consumidores o clientes que, como consecuencia del incumplimiento a lo
+dispuesto en la presente Ley por parte del agente económico o la agencia de información de datos
+sobre historial de crédito de las personas, sufran algún tipo de daño tendrán derecho a presentar la
+acción por daños y perjuicios ante la jurisdicción ordinaria correspondiente, de conformidad a lo
+establecido en el artículo 7 de la presente Ley.
+
+g)
+
+Actualización: Todo consumidor o cliente tiene derecho a que se actualice su información crediticia.
+
+h)
+
+Identificación de la calidad de fiador o codeudor solidario: Todo consumidor o cliente tiene derecho
+a que se especifique en su historial de crédito, cuando algún dato negativo del mismo está asociado o
+se deriva únicamente de su condición de fiador o codeudor solidario. Para tales efectos, las agencias
+de Información de datos deberán detallar además la fecha a partir de la cual, el dato negativo afectó
+su récord crediticio y la nueva calificación obtenida derivado de ello. (1) (3)
+
+i)
+
+Requisitos de inclusión de datos negativos: Solo será posible la inclusión de datos negativos,
+cuando concurra la existencia previa de una deuda cierta, parcial o totalmente vencida, exigible, que
+haya resultado impagada. Asimismo, no será considerado como dato negativo del usuario la falta de
+pago de membresías asociadas a tarjetas de crédito sin saldo de capital o interés vencido. (1) (3)
+
+j)
+
+Finiquito: A más tardar en el plazo de siete días hábiles contados a partir de la fecha de cancelado
+totalmente un crédito, el agente económico, deberá extender el finiquito correspondiente y a su vez
+informará dentro del mismo plazo a la agencia de información de datos, a efecto que esta realice la
+actualización correspondiente. Para lo cual se crearán los mecanismos tecnológicos que permitan que
+la información del consumidor o cliente sea actualizada de la manera más inmediata con el objeto de
+evitar la aparición de datos negativos en su historial crediticio, cuando su deuda ya ha sido cancelada.
+Lo anterior, será regulado por la normativa técnica que para tal efecto emita el Comité de Normas del
+Banco Central de Reserva. (3)
+
+Lo dispuesto en este artículo, se entenderá sin perjuicio de lo establecido en la legislación sobre protección
+del consumidor.
+
+Derecho a la obtención del reporte gratuito sobre el historial de crédito de las personas. (3)
+Artículo 14-A.- Todo consumidor o cliente tiene el derecho a solicitar sin costo alguno su reporte sobre el
+historial de crédito, según el procedimiento establecido por la presente ley y la normativa técnica que emita el
+Banco Central de Reserva al respecto. (3)
+El reporte deberá contener los siguientes elementos mínimos: (3)
+a)
+
+Nombre o razón social de la agencia de información de datos que emite el reporte de historial de
+crédito. (3)
+
+b)
+
+Hora y fecha de emisión del reporte del historial de crédito. (3)
+
+c)
+
+Las generales del consumidor o cliente que solicita el reporte. (3)
+
+d)
+
+Deudas bancadas activas y deudas con el sector real especificando la cantidad de crédito en mora,
+realizando la debida separación en el reporte por sector, institución financiera y agente económico. (3)
+
+e)
+
+Identificación de la entidad financiera o acreedor, tipo de crédito, fecha de otorgamiento, fecha de
+vencimiento, período de pago actualizado, moneda, estado del crédito, y calificación por producto
+crediticio, según normativa emitida por el Banco Central de Reserva. (3)
+
+f)
+
+Contabilización del máximo de días de atraso con los agentes económicos, realizando el desglose por
+separado. (3)
+
+g)
+
+Fecha de cancelación de deuda en la cual habría incurrido en mora. (3)
+
+h)
+
+Calificación del historial crediticio en su consolidado histórico y en otro apartado la calificación actual,
+dejando constancia del puntaje de crédito, según la metodología que aplique la agencia de información
+de datos para efectuar dicho cálculo. (3)
+
+i)
+
+Detallar las consultas realizadas por los agentes económicos en los últimos tres años. (3) (4)
+
+j)
+
+Determinar las rectificaciones, modificaciones y eliminaciones promovidas por datos erróneos,
+imprecisiones, o información inexacta en el sistema en los últimos tres años. (3) (4)
+
+k)
+
+Se deberá especificar en el reporte ubicación de la oficina central de la Agencia de Información, correo
+electrónico, teléfonos, página web, y demás canales digitales que cuenten para atender dudas o
+consultas de los clientes o consumidores. (3)
+
+Los anteriores requisitos son los mínimos exigidos y podrán ser ampliados mediante la normativa técnica
+que emita el Comité de Normas del Banco Central de Reserva al respecto. (3)
+Asimismo, es deber de las agencias de información de datos realizar todo tipo de aclaraciones,
+conceptualizaciones o consignar esquemas que permitan comprender el contenido del reporte sobre el historial
+de crédito del cliente o consumidor. (3)
+
+Acceso para consulta de información
+Artículo 15.- El agente económico solo podrá tener acceso para consultar información del historial crediticio
+del consumidor o cliente, con la debida autorización de éste, y únicamente en las condiciones en que la misma
+haya sido conferida. Asimismo, y para que el consumidor o cliente pueda efectuar sus consultas, reclamos o
+actualizaciones en el momento que lo necesite, el agente económico le entregará, una copia física o electrónica
+de la autorización debidamente firmada, especificando la agencia de información de datos a la cual realizará la
+consulta de su historial de crédito. (3)
+Esta autorización permanecerá vigente mientras exista relación contractual entre el agente económico y el
+consumidor o cliente, caso contrario cuando no se establezca una relación contractual con posterioridad a la
+consulta, dicha autorización tendrá una vigencia de tres meses. (3)
+La autorización a que se refiere este artículo, deberá constar en un documento especial extendido al efecto
+y no podrá ser parte de cláusulas generales de los contratos que el consumidor suscriba con el agente
+económico. (1) (3)
+Cuando el consumidor o cliente no autorice el uso o consulta de la información por terceras personas, no
+será causal para que el agente económico le niegue proveerle el servicio o venderle el producto en cuestión.
+(3)
+En caso que en la supervisión que realice la Superintendencia del Sistema Financiero o la Defensoría del
+Consumidor a las agencias de información de datos, se determine que tienen información sin la debida
+autorización del consumidor o cliente, esta deberá ser eliminada inmediatamente de las bases de datos; lo
+anterior, sin perjuicio al establecimiento de las sanciones correspondientes. (3)
+
+Deber de los consumidores o clientes
+
+Artículo 16.- Los consumidores o clientes deberán suministrar información veraz a los agentes económicos
+sobre sus datos personales, así como, rectificar información a petición del agente económico o agencia de
+información de datos.
+
+Capítulo IV
+Deberes y Obligaciones de las Agencias de Información de Datos Sobre Historial de Crédito y de los
+Agentes Económicos
+
+Deberes de las Agencias de Información de Datos
+Artículo 17.- Las personas jurídicas que operen como agencias de información de datos tienen los
+siguientes deberes:
+a)
+
+Informar o suministrar el historial crediticio al consumidor o cliente que lo solicite, en los términos
+establecidos en esta ley. (1)
+
+b)
+
+Actualizar cada quince días la información sobre el historial de crédito que reciba de los agentes
+económicos. (3)
+
+c)
+
+En aquellos casos en los que se trate de rectificación de datos relativos al historial de crédito, que le
+suministren los agentes económicos, se tendrá un periodo de tres días como máximo para hacerlo, las
+agencias de información de datos deberán notificar a los agentes económicos que la modificación ha
+sido realizada, y estos a su vez, comunicarán al consumidor o cliente que su información ha sido
+rectificada, por los medios físicos o electrónicos que estime conveniente. (3)
+
+d)
+
+Cumplir lo establecido en la presente Ley, en especial, lo relativo a los derechos de información,
+acceso, rectificación y cancelación de los datos del historial de crédito.
+
+e)
+
+Proporcionar, gratuitamente, por solicitud del consumidor o cliente, copia del registro en la parte
+pertinente, en caso de solicitud de acceso, modificación o eliminación de datos.
+
+f)
+
+Proporcionar la información requerida por las autoridades competentes.
+
+g)
+
+Las agencias de información deberán permitir a la Superintendencia del Sistema Financiero la
+realización de Auditorías del sistema informático.
+
+h)
+
+Contar con un punto de consulta en cada departamento del país, en lugares céntricos y de fácil acceso
+con atención los siete días de la semana, para que las personas interesadas puedan consultar su
+información. Tales sitios no deben implicar una alta inversión por parte de las citadas agencias,
+bastando que se garantice la existencia de un lugar físico, tales como kioscos, que permitan a la
+ciudadanía el acceso a su historial crediticio; así mismo, deberán contar con tres zonas o regiones del
+país con centros de resolución de quejas, las cuales serán atendidas efectivamente en un tiempo no
+mayor de tres días hábiles. Dichos centros podrán funcionar de manera conjunta con los mencionados
+puntos de consulta en la región correspondiente. Además, deberán implementar otros mecanismos o
+desarrollos tecnológicos que contribuyan a facilitar el acceso a la información y que sean amigables
+con el usuario a efecto de que pueda tener acceso en tiempo real a consultas de su historial crediticio,
+así como también recibir alertas mediante servicio de mensajería instantánea cuando el mismo le está
+siendo revisado por un agente económico de cualquier índole, con el objeto de que su historial
+únicamente sea compartido con previo conocimiento del cliente y sin ningún costo. (1) (3) (4)
+Adicionalmente, las agencias de información deberán proveer una clave de acceso a los consumidores
+o clientes, a fin que puedan consultar en el sitio web la información sobre el historial del crédito, por lo
+que el referido sitio deberá funcionar de manera permanente. El Comité de Normas del Banco Central
+de Reserva mediante norma técnica, establecerá lo correspondiente a las claves de acceso y factores
+de autenticación para el cliente. (1) (3) (4)
+
+La apertura de tos centros de atención deberá ser autorizada por la Superintendencia del Sistema
+Financiero, de conformidad a lo establecido en las normas técnicas que el Comité de Normas del
+Banco Central de Reserva emita para tal efecto. (3) (4)
+Con el fin de facilitar la implementación del servicio de alerta, las agencias de información de datos
+podrán obtener información relacionada al correo electrónico y número telefónico de los consumidores
+o clientes por medio de los agentes económicos, para lo cual estos últimos deberán solicitar
+autorización para compartir y proporcionar número telefónico y cuenta de correo electrónico. (4)
+Esta información será de uso exclusivo para el servicio de mensajería instantánea y envío de correos
+electrónicos, lo cual comprende la verificación de identidad de las cuentas de usuarios de los
+consumidores o clientes para acceder a los mecanismos o desarrollos tecnológicos y la remisión de
+alertas o procesos de notificación de revisión del historial de crédito por parte de las AID. (4)
+Las AID implementarán los mecanismos de seguridad que garanticen que los números telefónicos de
+los consumidores o clientes sean recopilados, transmitidos, tratados y almacenados en una base de
+datos independiente de aquella que constituye el historial de crédito, de tal forma que se cumpla en
+todo momento con el principio de seguridad de los datos contemplado en la presente Ley, quedando
+expresamente prohibida su utilización para fines distintos para los cuales han sido recopilados. (4)
+i)
+
+Cuando una agencia de información de datos por cualquier razón termine sus operaciones en el País,
+deberá entregar su base de datos a la Superintendencia del Sistema Financiero.
+
+j)
+
+Eliminar e inutilizar de manera permanente los datos negativos del historial de crédito del consumidor
+o cliente, una vez transcurrido un período no mayor de tres años, a partir de la incorporación de dicho
+dato a la base. (1) (3)
+No obstante lo anterior, en caso que el consumidor o cliente cancele totalmente su crédito, el agente
+económico en un plazo máximo de tres días hábiles deberá comunicarlo a la agencia de información
+de datos, a fin que la información que afecta negativamente su historial crediticio sea eliminada de
+forma inmediata de la base de datos. En caso que los agentes económicos no informen en el plazo
+establecido en este inciso, las agencias de información de datos deberán informarlo inmediatamente
+a la Superintendencia del Sistema Financiero y a la Defensoría del Consumidor, a fin que se apliquen
+las sanciones correspondientes establecidas en la presente ley. (1) (3)
+Las agencias de información de datos deberán remitir mensualmente a la Superintendencia del
+Sistema Financiero y a los agentes económicos, un reporte sobre la información de las personas a las
+cuales se les ha eliminado de forma permanente tos datos que afecten negativamente su historial
+crediticio de conformidad al inciso anterior. (1) (3)
+
+k)
+
+Especificar en el historial crediticio, cuando un dato negativo del mismo, esté asociado o se derive
+únicamente de la condición de fiador o codeudor solidario. (1)
+
+l)
+
+Proveer al consumidor o cliente, por escrito o a través de cualquier otro medio de innovación
+tecnológica, la información en el momento en que se le solicita, previo requerimiento realizado de forma
+verbal o escrita, o por otro medio tecnológico, que al efecto dispongan las agencias de información de
+datos. Dicha información deberá incluir el nombre de las entidades acreedoras que tuvieron acceso a
+su historial de crédito en los últimos tres años, y el uso para el que fue requerida. (1)
+
+m) Entregar a la Superintendencia del Sistema Financiero, a requerimiento de ésta, en el plazo establecido
+en esta ley, y bajo cualquier circunstancia que implique la revocatoria de autorización de sus
+operaciones, la base de datos que contiene el historial de crédito de las personas. (1) (4)
+n)
+
+Utilizar el servicio de almacenamiento y procesamiento en tecnología de computación en la nube para
+la base de datos y su respaldo, también será permitido el almacenamiento en el territorio nacional, en
+ambos casos se dará acceso irrestricto al Banco Central de Reserva de El Salvador y a la
+Superintendencia del Sistema Financiero. El Comité de Normas del Banco Central de Reserva emitirá
+las Normas Técnicas para garantizar el cumplimiento de los estándares de ciberseguridad y protección
+de datos en la administración y respaldo de las bases de datos. (1) (3) (5)
+
+o)
+
+Publicar en un periódico de circulación nacional y en su sitio web en los primeros sesenta días de cada
+año, tos estados financieros referidos al ejercicio contable anual correspondiente al año anterior, así
+como publicar trimestralmente los referidos estados financieros en el sitio web. Los estados financieros
+anuales deberán ser dictaminados por auditores externos inscritos en el registro que llevará la
+Superintendencia del Sistema Financiero y el dictamen correspondiente será publicado en la misma
+oportunidad. (3)
+
+p)
+
+Depositar en la Superintendencia del Sistema Financiero previa opinión favorable de la Defensoría del
+Consumidor las modificaciones de los modelos de contratos que suscriban con los agentes
+económicos. (3)
+
+Deberes y obligaciones de los Agentes Económicos
+Artículo 18.- Los agentes económicos tienen los deberes y obligaciones siguientes:
+a)
+
+Proporcionar mensualmente en los primeros diez días calendario la información actualizada, verdadera
+y confiable de la totalidad de sus registros a las agencias de información de datos, a las cuales están
+afiliados. Asimismo, en la segunda quincena de cada mes se remitirá información que se encuentre
+relacionada con el titular de los datos, tales como: rectificaciones, finiquitos, modificaciones o
+eliminaciones por datos erróneos e inexactos. (3) (4)
+
+b)
+
+Remitir la orden de rectificación de la información suministrada a las respectivas agencias de
+información de datos según corresponda, en un término no mayor de tres días hábiles después de
+solicitada la corrección del dato por el consumidor o cliente.
+
+c)
+
+Enviar dentro de un plazo no mayor de tres días hábiles, a las agencias de información de datos
+correspondientes, la actualización de los datos referentes a las obligaciones de los clientes o
+consumidores.
+
+d)
+
+Brindar la información que les soliciten las autoridades competentes, tanto administrativas como
+jurisdiccionales.
+
+e)
+
+Atender las quejas que les presenten los consumidores o clientes.
+
+f)
+
+Extender al consumidor o cliente, la respectiva constancia de recepción de queja o denuncia
+interpuesta por éste.
+
+g)
+
+Proporcionar a las respectivas agencias de información de datos, las certificaciones pertinentes de que
+cuentan con las autorizaciones emitidas de forma individual y expresa por el consumidor o cliente,
+tanto para la consulta como para la transmisión de datos, junto al envío mensual de la información
+actualizada a que hace referencia el literal a) del artículo dieciocho de esta ley. (1)
+
+Los agentes económicos podrán contratar el servicio de clasificación y calificación del perfil de riesgo
+crediticio de una persona, consumidor o cliente, siempre y cuando se garantice que dicho servicio no vulnere
+los derechos de las personas. (1)
+
+Prohibiciones a las agencias de información con relación a sus bases de datos
+Artículo 19.- Sin perjuicio de otras prohibiciones contenidas en esta Ley, queda expresamente prohibido lo
+siguiente:
+a)
+
+Incluir en la base de datos sin consentimiento expreso del consumidor o cliente, el historial de pago de
+los usuarios de los servicios residenciales básicos, tales como telefonía, electricidad, agua,
+alcantarillado y recolección de basura. Este consentimiento se emitirá en un formulario individual.
+
+b)
+
+Incluir en las bases de datos de las agencias de información de datos el nombre de las personas
+naturales que representen a las personas jurídicas, salvo el caso de que dichas personas estén
+vinculadas con la transacción de crédito correspondiente.
+
+c)
+
+Incluir en las bases de datos sobre historial de crédito cualquier tipo de calificativo subjetivo del
+consumidor o cliente sobre la experiencia, comportamiento o manejo en el cumplimiento de sus
+obligaciones crediticias. No se entenderán incluidas dentro de esta prohibición, las calificaciones
+objetivas o técnicas que pudieren realizarse respecto a la experiencia, comportamiento o manejo en el
+cumplimiento de las obligaciones crediticias del consumidor o cliente.
+
+d)
+
+Publicar, por cualquier medio de comunicación, el nombre de una persona natural o jurídica, por
+incumplimiento de sus obligaciones crediticias.
+
+e)
+
+Comercializar a título universal sus bases de datos ni entregar toda la información crediticia contenida
+en las mismas.
+
+f)
+
+Ejercer la actividad de la agencia de información de datos sin haber obtenido previamente la
+autorización correspondiente por parte de la Superintendencia del Sistema Financiero.
+
+g)
+
+Recolectar, almacenar, actualizar, grabar, organizar, sistematizar, elaborar, seleccionar, confrontar,
+interconectar en sus bases de datos, y, en general, utilizar en un reporte de crédito, o mediante
+cualquier otro formato o medio, las informaciones de los titulares que se especifican a continuación:
+1°. Información sobre los saldos y movimientos de las cuentas corrientes y/o de ahorro de los titulares
+de la información.
+2°. Información sobre los certificados de depósitos, de cualquier naturaleza, de un titular en
+instituciones bancarias o financieras.
+3°. Informaciones referidas a las características morales o emocionales de una persona natural.
+4°. Informaciones relacionadas a hechos o circunstancias de la vida afectiva de personas naturales,
+tales como sus hábitos personales.
+5°. Informaciones sobre los hábitos de consumo.
+6°. Informaciones sobre las ideologías y opiniones políticas.
+7°. Información sobre las creencias o convicciones religiosas.
+8°. Información de los estados de salud física o psíquica.
+9°. Información sobre la conducta, preferencia u orientación sexual.
+
+h)
+
+Utilizar, transferir, compartir y comercializar a cualquier título y destino la información de las personas
+que conste en su base de datos, sin el consentimiento expreso de sus titulares para realizar dichas
+actividades, salvo lo dispuesto en el artículo 17, literal n). (1) (5)
+
+j)
+
+Comercializar informes que se generen con la información de fas bases de datos del historial de crédito,
+sin la debida autorización de la Superintendencia del Sistema Financiero. Para estos casos, las
+agencias de información de datos deberán demostrar ante la Superintendencia del Sistema Financiero
+el valor agregado que tiene la generación de esos informes y el uso para el que han sido elaborados.
+(3)
+
+Capítulo V
+Procedimiento para la rectificación, modificación y cancelación de datos
+
+Ejercicio de los derechos
+Artículo 20.- Los derechos de acceso, rectificación, modificación y cancelación de los datos almacenados
+para prestar los servicios de información de datos sobre historial de crédito, podrán ser ejercidos por el
+consumidor o cliente ante el agente económico, agencia de información de datos, la Superintendencia del
+Sistema Financiero o la Defensoría del Consumidor, pudiendo el consumidor o cliente, realizar reclamo para
+
+rectificar sus datos por los medios establecidos en la presente ley, incluyendo los medios tecnológicos,
+agregando la documentación probatoria al respecto. (1)
+
+Requisitos de la solicitud
+Artículo 21.- La presentación de una queja o denuncia ante el agente económico, la agencia de información
+de datos, la Superintendencia del Sistema Financiero o la Defensoría del Consumidor, deberá efectuarse
+mediante solicitud impresa, por correo electrónico u otros medios tecnológicos. Dicho documento, para ser
+atendido, deberá contener lo siguiente: (1)
+a)
+
+Generales completas del consumidor o cliente afectado, con especial indicación de su domicilio,
+teléfono y cualquier dato que permita localizarlo.
+
+b)
+
+Petición en la que se concrete el propósito de la solicitud.
+
+c)
+
+Fotocopia del Documento Único de Identidad o, en su defecto, de la documentación que acredite su
+identidad.
+
+d)
+
+Cualquier documento que el interesado considere demostrativo de la queja que formula.
+
+e)
+
+La identificación y datos generales del proveedor de información, en caso que el cliente los conociere.
+(1)
+
+Presentación de la solicitud ante el Agente Económico o Agencia de Información de Datos
+Artículo 22.- En caso que el consumidor o cliente decida actuar ante el agente económico o la agencia de
+información de datos, tal solicitud será presentada al agente económico o a la agencia de información de datos,
+quien deberá recibirla, expresando el día y la hora en la que lo haga. (1)
+El agente económico o la agencia de información de datos, deberá responder la solicitud que le dirija el
+interesado, en un plazo no mayor de tres días hábiles. (1) (3)
+
+Presentación de la solicitud ante la Defensoría del Consumidor
+Artículo 23.- Transcurrido el plazo de tres días hábiles de presentada la solicitud de rectificación,
+modificación o cancelación de los datos o referencias de crédito, sin que el agente económico o la agencia de
+información de datos, haya dado respuesta al consumidor o cliente o, habiéndola dado, esta no lo satisfaga,
+éste podrá acudir ante la Defensoría del Consumidor, para entregar copia de la solicitud presentada o la
+respuesta si la hubiere, con el objeto de que dicha Defensoría ordene la investigación correspondiente y
+verifique si procede lo solicitado. (3)
+Esto, en ningún caso, impedirá que el consumidor o cliente actúe primeramente ante la Defensoría del
+Consumidor.
+
+Procedimiento
+Artículo 24.- La Defensoría del Consumidor, con fundamento en la solicitud que le presente el consumidor
+o cliente, requerirá del agente económico y de la agencia de información de datos un informe de lo acontecido
+en donde sustente las razones que motivaron el suministro de los datos reflejados, o bien las razones por las
+cuales no accedió a la solicitud de rectificación, modificación o cancelación solicitada, en caso de que se hubiere
+dado.
+La Defensoría presentará este requerimiento al encargado del agente económico y a la agencia de
+información de datos, quienes tendrán un término de cinco días hábiles, contado a partir de la fecha en que
+reciban el requerimiento, para responder y presentar las pruebas que estimen pertinentes. Si el agente
+económico y/o la agencia de información de datos no remiten la información solicitada, la Defensoría deberá
+
+realizar las investigaciones administrativas necesarias en los locales de los agentes económicos proveedores
+de datos o en las agencias de información de datos, con el objeto de obtener la documentación necesaria para
+resolver la queja o denuncia presentada.
+La Defensoría del Consumidor deberá iniciar el procedimiento administrativo sancionador, cuando el agente
+económico o la agencia de información de datos, obstaculicen las funciones de información, vigilancia e
+inspección de la misma, o se negare a suministrar datos e información requerida en cumplimiento de tales
+funciones.
+
+Resolución
+Artículo 25.- La Defensoría del Consumidor, con fundamento en la solicitud que le presente el consumidor
+o cliente, en la documentación recabada, así como en la respuesta que haya recibido del agente económico y/o
+de la agencia de información de datos, dictará una resolución motivada dentro de los cinco días hábiles
+siguientes.
+Dicha resolución contendrá una relación sucinta de los hechos, con fundamento en las pruebas que consten
+en el expediente y en la información brindada, en la que decidirá si procede o no la rectificación, modificación o
+cancelación de datos, así como las sanciones que correspondan, de acuerdo con esta Ley, y ordenará, si ello
+es lo que procede, al agente económico o a la agencia de información de datos que rectifique, modifique o
+cancele la referencia correspondiente.
+La resolución se deberá ejecutar en el término de cinco días hábiles, contados a partir del día siguiente de
+la notificación.
+
+Artículo 26.- En el caso que la queja o denuncia sea presentada ante la Superintendencia del Sistema
+Financiero, el procedimiento establecido en los artículos anteriores aplicará en lo pertinente y en base a sus
+competencias legales.
+
+Capítulo VI
+Infracciones y sanciones
+
+Tipos de infracciones
+Artículo 27.- Las infracciones de los agentes económicos y de las agencias de información de datos serán
+graves y muy graves.
+
+Infracciones graves de las agencias de información de datos (3)
+Artículo 28.- Son infracciones graves las siguientes:
+a)
+
+Desatender las solicitudes del consumidor o cliente de acceso, rectificación, modificación o cancelación
+de datos personales.
+
+b)
+
+Procesar bases de datos de los consumidores o clientes del crédito o recopilar datos personales, con
+finalidad diferente a la que se establece en la Ley.
+
+c)
+
+Mantener la información del Historial Crediticio con información desactualizada.
+
+d)
+
+Manejar la información personal de los consumidores o clientes, para otros fines que no estén
+relacionados con el objeto para el cual se recopilaron, conforme lo establece la presente Ley.
+
+e)
+
+Mantener la información de los consumidores o clientes en lugares inseguros.
+
+f)
+
+Obstruir el ejercicio de la función inspectora de parte de la autoridad competente.
+
+g)
+
+Incurrir en las prohibiciones del artículo 19 de esta Ley.
+
+h)
+
+Acceder a la base de datos de una agencia de información de datos sobre referencias de crédito sin
+la autorización previa, expresa y escrita, del consumidor o cliente para obtener información sobre su
+historial crediticio.
+
+i)
+
+Proporcionar, mantener y transmitir datos de los consumidores o clientes que no sean exactos o
+veraces.
+
+j)
+
+No adoptar las medidas o controles técnicos para evitar la alteración, pérdida, tratamiento o acceso
+del dato.
+
+k)
+
+Modificar los datos suministrados en la documentación de autorización sin comunicarlo a la autoridad
+competente en el tiempo establecido por esta Ley.
+
+l)
+
+No remitir a la agencia de información de datos la actualización de los datos dentro del término
+establecido en la presente Ley.
+
+m) Utilizar modelos de contratos no autorizados o distintos a los depositados en la Superintendencia del
+Sistema Financiero con previa opinión emitida por la Defensoría del Consumidor. (3)
+n)
+
+Registrar en sus bases de datos información no requerida en la normativa aplicable. (3)
+
+o)
+
+Compartir o comercializar con terceros el número de teléfono o correo electrónico que el cliente haya
+proporcionado para ser alertado de las consultas a su historial crediticio. (4)
+
+Infracciones graves de los agentes económicos (3)
+Artículo 28-A.- Son infracciones graves de los agentes económicos las siguientes: (3)
+a)
+
+Desatender las solicitudes del consumidor o cliente de acceso, rectificación, modificación o cancelación
+de datos personales. (3)
+
+b)
+
+Manejar la información personal de los consumidores o clientes, para otros fines que no estén
+relacionados con el objeto para el cual se recopilaron, conforme lo establece la presente ley. (3)
+
+c)
+
+Mantener la información de los consumidores o clientes en lugares inseguros. (3)
+
+d)
+
+Obstruir el ejercicio de la función inspectora de parle de la autoridad competente. (3)
+
+e)
+
+Proporcionar, mantener y transmitir datos de los consumidores o clientes que no sean exactos o
+veraces. (3)
+
+f)
+
+No adoptar las medidas o controles técnicos para evitar la alteración, pérdida, tratamiento o acceso
+del dato. (3)
+
+g)
+
+Modificar los datos suministrados en la documentación de autorización sin comunicarlo a la autoridad
+competente en el tiempo establecido por esta ley. (3)
+
+h)
+
+No remitir a la agencia de información de datos la actualización de los datos dentro del término
+establecido en la presente ley. (3)
+
+i)
+
+Reportar como dato negativo la falta de pago de membresías asociadas a tarjetas de crédito sin saldo
+de capital o interés vencido. (3)
+
+j)
+
+Reportar información a las agencias de información de datos que no sea la solicitada por la normativa
+vigente. (3)
+
+Infracciones muy graves
+
+Artículo 29.- Son infracciones muy graves para los agentes económicos y las agencias de información de
+datos, las siguientes: (3)
+a)
+
+Alterar datos de los consumidores o clientes de crédito.
+
+b)
+
+No entregar, en el plazo establecido, la información que solicite la Defensoría del Consumidor con
+respecto a los casos que ingresen a esta institución y que, por razón de su competencia, deben
+conocer.
+
+c)
+
+Obtener datos en forma fraudulenta o engañosa o sin la debida autorización del consumidor o cliente.
+(3)
+
+d)
+
+Incumplir las instrucciones que determine la autoridad competente, según sea el caso, en el
+incumplimiento de las funciones que le señala esta Ley.
+
+e)
+
+Realizar gestiones de cobro difamatorias o injuriantes en perjuicio del deudor y su familia, así como la
+utilización de medidas de coacción físicas o morales para tales efectos.
+
+f)
+
+Realizar algunas de las actividades prohibidas por esta Ley.
+
+g)
+
+Utilizar, transferir, compartir y comercializar, en términos diferentes a los establecidos en esta ley, la
+información de los consumidores o clientes, a menos que en cada caso individual se cuente con el
+consentimiento expreso de éstos para realizar dichas actividades. (1)
+
+h)
+
+Fuga de información de la base de datos, a causa de la falta de diligencia del agente económico o la
+agencia de información de datos en la aplicación de los controles internos correspondientes. (3)
+
+i)
+
+Ofrecer productos y servicios no autorizados por la Superintendencia del Sistema Financiero. (3)
+
+j)
+
+En el caso de las agencias de información de datos el incumplimiento de publicar los estados
+financieros, de conformidad a lo establecido en la presente ley. (3)
+
+k)
+
+El incumplimiento a las disposiciones relacionadas al manejo de datos en periodos de crisis, de
+conformidad a lo establecido en la presente ley, cuando se compruebe que el afectado demostró
+fehacientemente el cumplimiento de la condición que impone la mencionada disposición. (3)
+
+l)
+
+En el caso de las agencias de información de datos poseer información crediticia de clientes con más
+de tres años de antigüedad. (3)
+
+Sanciones
+Artículo 30.- Las infracciones a esta ley, se sancionarán de la siguiente manera: (2)
+a)
+
+Las infracciones graves con multa desde cien hasta cuatrocientos salarios mínimos mensuales del
+sector comercio y servicios, y si la afectación es a intereses colectivos o difusos hasta seiscientos
+salarios mínimos mensuales del sector comercio y servicios. (2) (3)
+
+b)
+
+Las infracciones muy graves con multa desde ciento veinte hasta seiscientos salarios mínimos
+mensuales del sector comercio y servicios, y si la afectación es a intereses colectivos o difusos hasta
+ochocientos salarios mínimos mensuales del sector comercio y servicios. (2) (3)
+
+La cuantía de las sanciones serán impuestas de acuerdo a los parámetros siguientes: gravedad de la
+infracción, el daño o cuantía de los perjuicios causados, la duración de la infracción, y el beneficio económico
+que obtuvo el infractor con el hecho; así como también, los criterios establecidos en el inciso primero del artículo
+49 de la Ley de Protección al Consumidor. (2)
+El procedimiento para la aplicación de las sanciones será de conformidad a lo establecido en la Ley de
+Protección al Consumidor y a la Ley de Supervisión y Regulación del Sistema Financiero, según corresponda,
+sin perjuicio de lo dispuesto en los artículos 24 y 25 de esta ley. (2)
+
+La Defensoría del Consumidor o la Superintendencia del Sistema Financiero sancionará el desacato o
+desobediencia a las resoluciones emitidas con multa desde doscientos hasta ochocientos salarios mínimos
+mensuales del sector comercio y servicios. (2) (3)
+En todo caso, las sanciones impuestas deberán ser fundamentadas y determinadas en la respectiva
+resolución sancionatoria. (2)
+
+Suspensión de Operaciones
+Artículo 31.- DEROGADO. (3)
+
+Revocatoria de Autorización (3)
+Art. 32.- Procederá la revocatoria de autorización de una agencia de información de datos, cuando en el
+desempeño de sus actividades haya incurrido en un máximo de tres infracciones graves o muy graves, o dos
+muy graves en un periodo de un año calendario. (3)
+
+Resguardo y decomiso de base de datos (1)
+Artículo 32-A. En los casos de revocatoria de autorización para funcionar como agencia de información de
+datos sobre el historial de crédito de las personas, la agencia a la que se le revoque la autorización deberá,
+entregar su base de datos para su resguardo, en un plazo de tres días hábiles, contados a partir de la notificación
+de la revocatoria de la autorización. Dicho procedimiento se hará con la finalidad de custodiar la información
+que es propiedad de los clientes o consumidores. (1) (4)
+Si las agencias de información de datos no cumplen con el plazo establecido en el inciso anterior, la
+Superintendencia, con el auxilio de la fuerza pública, procederá, sin mayor trámite, dentro del plazo máximo de
+veinticuatro horas, a la incautación de las referidas bases de datos. La agencia de información de datos no
+podrá quedarse con ningún respaldo, físico o virtual, de la base de datos. (1) (4)
+La Superintendencia deberá garantizar el resguardo, custodia y adecuado almacenamiento de las bases
+de datos, en un lugar y forma según sus medidas internas de seguridad de información. La Superintendencia
+no podrá, bajo ninguna circunstancia, acceder, hacer uso o reproducir la información contenida en las bases de
+datos que resguarde o custodie. El Banco Central de Reserva deberá establecer, mediante norma técnica, el
+procedimiento a seguir para tales efectos. (1) (4)
+En caso de revocatoria de autorización, el resguardo y custodia de las bases de datos por parte de la
+Superintendencia, será por un periodo de hasta doce meses; una vez terminado este plazo, deberá proceder a
+la eliminación permanente de la información contenida en las bases de datos. (1) (4)
+
+Capítulo VII
+Disposiciones Finales
+
+Adecuación a la Ley
+Artículo 33.- Las personas jurídicas, que se dediquen a brindar el servicio de información sobre historial de
+crédito, deberán adecuar su actividad y solicitar su respectiva autorización conforme a los requisitos de la
+presente Ley, en el término de hasta seis meses, contados a partir de su entrada en vigencia.
+No obstante lo anterior durante el tiempo establecido en el inciso anterior las agencias de información de
+datos, que ya estuvieren operando a la entrada en vigencia de la presente ley, podrán seguir brindando sus
+servicios.
+
+Adecuación de Cláusulas Contractuales
+Artículo 34.- Todas aquellas cláusulas contenidas en los contratos suscritos con anterioridad a la vigencia
+de la presente Ley y que contraríen las disposiciones de la misma, se tendrán por no escritas.
+
+Plazos
+Artículo 35.- Los plazos establecidos en la presente Ley se contarán a partir del siguiente día de la
+notificación o presentación de la solicitud.
+
+Medios alternos de solución de controversias
+Artículo 36.- A fin de resolver los conflictos entre los agentes económicos las agencias de información
+crediticia y los consumidores o clientes, a través de medios alternos de solución de controversias, se podrán
+utilizar los procedimientos establecidos en el Capítulo II del Título IV de la Ley de Protección al Consumidor.
+
+Carácter especial de la Ley
+Artículo 37.- La presente ley, por su carácter especial, prevalecerá sobre toda otra disposición legal que la
+contraríe.
+
+Manejo de datos en período de crisis (3)
+Artículo 37-A.- En tiempos de crisis derivadas de pandemias, desastres naturales, colapsos financieros y
+similares las personas que demuestren una afectación directa de las mismas y que han incurrido en falta de
+pago, no podrán aparecer con dato negativo del historial crediticio, durante el periodo que para tales efectos
+determinen las autoridades competentes. (3)
+
+Reglamentos y Normas Técnicas
+Artículo 38.- La Autoridad competente emitirá los reglamentos de aplicación y las normas técnicas de la
+presente Ley, dentro de un plazo de noventa días, contados a partir de la vigencia del presente Decreto.
+
+Derogatoria
+Artículo 39.- Quedan derogadas todas las disposiciones legales que en cualquier forma contradigan o se
+opongan a la presente Ley.
+
+Vigencia
+Artículo 40.- El presente Decreto entrará en vigencia noventa días después de su publicación en el Diario
+Oficial.
+
+DADO EN EL SALÓN AZUL DEL PALACIO LEGISLATIVO: San Salvador, a los veintinueve días del mes
+de abril de dos mil once.
+
+NOTA: En cumplimiento a lo dispuesto en el Art. 97, inciso 3° del Reglamento Interior de este Órgano del Estado,
+se hace constar que el presente Decreto fue devuelto con observaciones por el Presidente de la República, el
+23 de mayo de 2011, resolviendo esta Asamblea Legislativa aceptar la mayoría de dichas observaciones, en
+Sesión Plenaria celebrada el día 23 de junio de 2011.
+OTHON SIGFRIDO REYES MORALES
+PRESIDENTE
+CIRO CRUZ ZEPEDA PEÑA
+PRIMER VICEPRESIDENTE
+GUILLERMO ANTONIO GALLEGOS NAVARRETE
+SEGUNDO VICEPRESIDENTE
+JOSÉ FRANCISCO MERINO LÓPEZ
+TERCER VICEPRESIDENTE
+ALBERTO ARMANDO ROMERO RODRÍGUEZ
+CUARTO VICEPRESIDENTE
+FRANCISCO ROBERTO LORENZANA DURÁN
+QUINTO VICEPRESIDENTE
+LORENA GUADALUPE PEÑA MENDOZA
+PRIMERA SECRETARIA
+CÉSAR HUMBERTO GARCÍA AGUILERA
+SEGUNDO SECRETARIO
+ELIZARDO GONZÁLEZ LOVO
+TERCER SECRETARIO
+ROBERTO JOSÉ d'AUBUISSON MUNGUÍA
+CUARTO SECRETARIO
+QUINTA SECRETARIA
+IRMA LOURDES PALACIOS VÁSQUEZ
+SEXTA SECRETARIA
+MARIO ALBERTO TENORIO GUERRERO
+SÉPTIMO SECRETARIO
+
+CASA PRESIDENCIAL: San Salvador, a los once días del mes de julio del año dos mil once.
+PUBLÍQUESE,
+CARLOS MAURICIO FUNES CARTAGENA,
+PRESIDENTE DE LA REPÚBLICA.
+HÉCTOR MIGUEL ANTONIO DADA HIREZI,
+MINISTRO DE ECONOMÍA.
+
+REFORMAS:
+(1) Decreto Legislativo No. 196 de fecha 26 de noviembre de 2015, publicado en el Diario Oficial No. 233, Tomo
+409 de fecha 17 de diciembre de 2015.
+(2) Decreto Legislativo No. 440 de fecha 27 de julio de 2016, publicado en el Diario Oficial No. 150, Tomo 412
+de fecha 17 de agosto de 2016.
+(3) Decreto Legislativo No. 128 de fecha 17 de agosto de 2021, publicado en el Diario Oficial No. 166, Tomo
+432 de fecha 01 de septiembre de 2021.
+(4) Decreto Legislativo No. 200 de fecha 03 de noviembre de 2021, publicado en el Diario Oficial No. 210, Tomo
+433 de fecha 04 de noviembre de 2021.
+(5) Decreto Legislativo No. 280 de fecha 24 de abril de 2025, publicado en el Diario Oficial No. 78, Tomo 447
+de fecha 29 de abril de 2025.
+
+

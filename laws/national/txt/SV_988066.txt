@@ -1,0 +1,230 @@
+DECRETO N. ° 447
+
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.
+
+Que el artículo 101 de la Constitución de la República establece que el orden económico debe
+responder esencialmente a principios de justicia social, que tiendan a asegurar a todos los habitantes
+del país una existencia digna del ser humano. Asimismo, que el Estado promoverá el desarrollo
+económico y social mediante el incremento de la producción, la productividad y la racional utilización
+de los recursos y que, con igual finalidad, fomentará los diversos sectores de la producción y defenderá
+el interés de los consumidores.
+
+II.
+
+Que mediante Decreto Legislativo N.° 808, de fecha 12 de septiembre de 1996, publicado en el Diario
+Oficial N.° 189, Tomo N.° 333, del 9 de octubre del mismo año, se emitió la Ley de Creación de la
+Superintendencia General de Electricidad y Telecomunicaciones, a través de la cual se creó la
+Superintendencia General de Electricidad y Telecomunicaciones, denominada SIGET, con carácter de
+institución autónoma de servicio público, sin fines de lucro, cuya autonomía comprende los aspectos
+administrativo y financiero.
+
+III. Que es competencia de la SIGET aplicar la Ley de Telecomunicaciones, creada por Decreto Legislativo
+N.° 142, de fecha 6 de noviembre de 1997, publicado en el Diario Oficial N.° 218, Tomo N.° 337, del
+21 de ese mismo mes y año, la cual regula el procedimiento para el otorgamiento de la concesión para
+la explotación de frecuencias del espectro radioeléctrico, entre estas las destinadas a comunicaciones
+a través de satélites, que incluye el pago de un precio base como requisito de validez y eficacia de la
+concesión; así como una tasa anual para cubrir los costos de administración, gestión y vigilancia del
+espectro.
+IV. Que el internet constituye un medio esencial para proveer telecomunicaciones que facilitan a la
+población acceso a diversos y variados servicios y fomento al acceso universal, reducción de la brecha
+digital y contribución a la inclusión social y el espectro radioeléctrico para comunicaciones satelitales
+es el medio de transmisión inalámbrica que rompe barreras geográficas y de cobertura para llevar el
+servicio de internet a zonas rurales y de baja densidad poblacional que las redes terrestres no logran
+cubrir,
+V.
+
+Que con el objetivo de reducir la brecha digital en El Salvador, maximizar la cobertura del sistema
+educativo nacional, crear fuentes de empleo y de desarrollo humano en la mayor parte de la población,
+es necesario emitir una Ley Especial que permita el otorgamiento de la concesión de frecuencias del
+espectro radioeléctrico para comunicaciones satelitales para proveer el servicio de internet a la
+población, sin el pago del precio base y tasa anual por su otorgamiento, a fin de que la inversión sea
+destinada a la implementación y crecimiento de la red de internet.
+
+POR TANTO,
+en uso de sus facultades constitucionales y a iniciativa del Presidente de la República, por medio de la
+Ministra de Economía,
+
+DECRETA la siguiente:
+
+LEY ESPECIAL DE EXONERACIÓN DE PAGO DEL PRECIO BASE Y TASA ANUAL GENERADA POR LA
+CONCESIÓN PARA LA EXPLOTACIÓN DE FRECUENCIAS DEL ESPECTRO RADIOELÉCTRICO PARA
+COMUNICACIONES SATELITALES
+
+Objeto
+Art. 1.- La presente ley tiene por objeto exonerar del pago del precio base y de la tasa anual por
+administración, gestión y vigilancia del espectro regulados en la Ley de Telecomunicaciones, a toda concesión
+de frecuencias del espectro radioeléctrico para comunicaciones satelitales, siempre y cuando sea otorgada y
+utilizada por los concesionarios para brindar a los usuarios exclusivamente el servicio de acceso a internet en
+todo el territorio nacional, incluyendo las zonas rurales y de baja densidad poblacional que las redes terrestres
+no logran cubrir. (1)
+Para los efectos de la presente ley, el servicio de acceso a internet podrá comprender el acceso a internet
+móvil mediante sistemas fijos y prestados a través del Servicio Móvil por Satélite, incluyendo modalidades de
+comunicación directa entre estaciones espaciales y terminales móviles del usuario. (1)
+El uso de cualquier otro medio de transmisión o tecnología alámbrico o inalámbrico para la distribución del
+servicio de internet o configuraciones mixtas de tecnologías como la red pública de telefonía (PSTN), provista
+a través de servicios terrestre o satelitales, no forman parte del objeto de esta ley, por lo que no estarán incluidas
+en la presente exoneración. (1)
+
+Atribución del espectro radioeléctrico exclusivo a los servicios móviles por satélite y fijos por satélite
+(1)
+Art 1-A.- Para la aplicación de la presente ley y la exoneración, el espectro radioeléctrico debe estar
+previamente atribuido al servicio fijo por satélite o al servicio móvil por satélite en el Cuadro Nacional de
+Atribución de Frecuencias (CNAF), el cual se actualiza conforme a lo establecido en la Ley de
+Telecomunicaciones, por lo que su otorgamiento debe cumplir con los parámetros y condiciones técnicas
+establecidos en éste. (1)
+La aplicación de la presente ley se realizará bajo el principio de neutralidad tecnológica. No obstante, la
+atribución del espectro para el servicio satelital y otorgamiento de la concesión bajo la exoneración establecida
+en esta ley tiene como única finalidad permitir el acceso a internet mediante comunicaciones satelitales fijas y
+móviles y no constituye, de ninguna manera, habilitación para prestar el servicio público de telefonía ni cualquier
+otro servicio distinto al acceso a internet, ni tampoco permite la configuración mixta de tecnologías ni de servicios
+distintos al de acceso a internet. (1)
+
+Procedimiento
+Art. 2.- La obtención de la concesión de frecuencias para comunicaciones por satélite con el beneficio de
+exoneración regulado en la presente ley, deberá sujetarse al procedimiento regulado en la Ley de
+Telecomunicaciones y su Reglamento, por lo que el solicitante debe cumplir con los requisitos que se
+determinan para este servicio en particular, con la excepción del pago del precio base como requisito para su
+otorgamiento. (1)
+Asimismo, toda solicitud de concesión de este tipo de frecuencias con el beneficio de exoneración será
+analizada conforme a los requisitos de admisibilidad y procedencia regulados en la normativa sectorial, y
+especialmente en lo concerniente al CNAF, siendo aplicables las causales de improcedencia regulados en
+éstas. (1)
+La concesión del espectro radioeléctrico bajo las condiciones de exoneración contenida en esta ley es de
+naturaleza no exclusiva, por lo que puede ser compartida en la misma zona de cobertura cuantas veces sea
+técnicamente factible. (1)
+
+El otorgamiento de la exoneración prevista en la presente ley no exime al concesionario del cumplimiento
+de la Ley de Telecomunicaciones, su Reglamento, el CNAF, todas las leyes de carácter general y especial que
+velan por la protección del usuario o restringen el acceso al servicio de internet en centros penitenciarios u otros
+similares y demás disposiciones legales, reglamentarias y técnicas que resulten aplicables. (1)
+Asimismo, el concesionario está obligado a obtener y mantener vigente los títulos habilitantes adicionales
+que correspondan. (1)
+
+Plazo de la concesión (1)
+Art. 2-A.- La concesión con el beneficio de exoneración regulado en esta ley no podrá ser otorgada para
+un plazo mayor a diez años. (1)
+Cuando la titularidad del satélite corresponda al mismo solicitante, la concesión será otorgada para un plazo
+máximo de diez años. Cuando el solicitante y el operador del satélite sean distintos, la concesión será otorgada
+para el plazo estipulado en el contrato de servicio suscrito entre éstos, el cual no podrá ser superior a diez años
+ni inferior a uno. (1)
+Cuando el plazo de la concesión sea inferior a diez años, previo a su vencimiento, el concesionario podrá
+solicitar la ampliación del plazo hasta completar los diez años, sin someterse nuevamente al procedimiento de
+concesión, para lo cual deberá presentar la renovación del contrato de servicio suscrito con el operador titular
+del satélite. La SIGET analizará la procedencia de la ampliación, siempre y cuando se mantengan las
+condiciones técnicas previamente otorgadas. (1)
+Finalizado el plazo de la concesión, ya no se podrá acceder al beneficio de la exoneración y se deberá
+obtener la concesión nuevamente conforme al procedimiento regulado en la Ley de Telecomunicaciones. (1)
+
+Condiciones para la exoneración del pago del precio base y tasa anual (1)
+Art. 3.- Para tener derecho a la exoneración y mantener dicha condición durante la vigencia de la concesión,
+el concesionario deberá cumplir las siguientes condiciones: (1)
+1.
+
+Mantener vigente el contrato y sus prórrogas del servicio con el operador titular del satélite, bajo las
+mismas condiciones técnicas, debiendo presentarlos a la SIGET para su inscripción.
+
+2.
+
+Estar inscrito como Operador de Redes Comerciales de Telecomunicaciones en el Registro de
+Telecomunicaciones adscrito a la SIGET. (1)
+
+3.
+
+Prestar únicamente el servicio de acceso a internet a la población en general, a través de la transmisión
+por satélite. (1)
+
+4.
+
+Que el servicio de internet sea destinado exclusivamente como servicio de acceso para usuarios finales
+y no para acceso privado del operador o servicio empresarial.
+
+5.
+
+Contar con puntos de contacto para el soporte técnico y atención de usuarios, conforme a lo
+establecido en la Ley de Protección al Consumidor, la Ley de Telecomunicaciones, así como cualquier
+otra normativa relacionada con la calidad de los servicios de telecomunicaciones.
+
+6.
+
+Presentar anualmente a la SIGET, en el mes de enero, un reporte con el número de usuarios del año
+inmediato anterior, desglosado por mes.
+
+7.
+
+Cumplir con las condiciones establecidas en la presente ley, la Ley de Telecomunicaciones, la
+resolución de concesión y el CNAF vigente. (1)
+
+8.
+
+Cumplir con los estándares de calidad del servicio de acceso a internet regulados en la normativa
+aplicable. (1)
+
+Control de interferencias (1)
+
+Art. 3-A.- El concesionario objeto de exoneración deberá garantizar que la operación de su servicio no
+cause interferencias perjudiciales a estaciones o servicios radioeléctricos de otros concesionarios que operen
+las frecuencias de servicios móvil para aplicaciones de Telecomunicaciones Móviles Internacionales (IMT) a
+título primario, por lo que su operación deberá cumplir con las condiciones técnicas establecidas en el
+Reglamento de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones (UIT), en el CNAF y
+demás normativa aplicable. (1)
+En el caso de que se compruebe que existe interferencia producida por la operación y emisiones del servicio
+satelital sobre otro sistema de espectro concesionado sin esta modalidad de exoneración, el operador del
+servicio satelital deberá limitar las transmisiones hasta que sea solventada dicha interferencia. (1)
+En todo caso, el concesionario exonerado deberá cumplir con los procedimientos y condiciones de
+coordinación, notificación, registro y protección contra interferencias establecidos en el Reglamento de
+Radiocomunicaciones de la UIT, cuando resulten aplicables, así como con las normas que emita la SIGET para
+garantizar la protección de los servicios radioeléctricos nacionales y de países vecinos. (1)
+
+Revocación de la exoneración
+Art. 4.- El incumplimiento de cualquiera de las condiciones generales descritas en el artículo 3 de la
+presente ley, una vez otorgada la concesión con el beneficio de exoneración, será motivo de revocación de este
+beneficio, previo al procedimiento administrativo correspondiente. (1)
+Si la exoneración es revocada, la SIGET deberá requerir al concesionario el pago del precio base de la
+concesión que se debió pagar al momento de su otorgamiento; así como de la tasa anual por administración,
+gestión y vigilancia, ambos calculados desde el día del otorgamiento de la concesión. Dicho pago deberá ser
+efectuado en el plazo máximo de treinta días calendario.
+Si el concesionario no realiza el pago en el plazo estipulado, la SIGET emitirá resolución ordenando el cese
+inmediato del uso del espectro y además requerirá al operador titular del satélite suspender el acceso a las
+comunicaciones satelitales del concesionario incumplido.
+
+Concesión Intransferible
+Art. 5.- La concesión bajo las condiciones de exoneración contenida en esta ley es intransferible, aun y
+cuando sea entre concesionarios del mismo servicio, pero puede ser renunciada. (1)
+
+Art. 6.- El presente decreto entrará en vigencia ocho días después de su publicación en el Diario Oficial.
+
+DADO EN EL SALÓN AZUL DEL PALACIO LEGISLATIVO: San Salvador, a los doce días del mes de
+julio del año dos mil veintidós.
+ERNESTO ALFREDO CASTRO ALDANA,
+PRESIDENTE.
+SUECY BEVERLEY CALLEJAS ESTRADA,
+PRIMERA VICEPRESIDENTA.
+RODRIGO JAVIER AYALA CLAROS,
+SEGUNDO VICEPRESIDENTE.
+GUILLERMO ANTONIO GALLEGOS NAVARRETE,
+TERCER VICEPRESIDENTE.
+
+ELISA MARCELA ROSALES RAMÍREZ,
+PRIMERA SECRETARIA.
+NUMAN POMPILIO SALGADO GARCÍA,
+SEGUNDO SECRETARIO.
+JOSÉ SERAFÍN ORANTES RODRÍGUEZ,
+TERCER SECRETARIO.
+REINALDO ALCIDES CARBALLO CARBALLO,
+CUARTO SECRETARIO.
+
+CASA PRESIDENCIAL: San Salvador, a los trece días del mes de julio de dos mil veintidós.
+PUBLÍQUESE,
+NAYIB ARMANDO BUKELE ORTEZ,
+PRESIDENTE DE LA REPÚBLICA.
+MARÍA LUISA HAYEM BREVÉ,
+MINISTRA DE ECONOMÍA.
+
+REFORMAS:
+(1) Decreto Legislativo No. 688 de fecha 14 de octubre de 2026, publicado en el Diario Oficial No. 193, Tomo
+453 de fecha 16 de octubre de 2026.
+
+

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ley_bancos",
+    "code": "LB",
+    "title": "Ley de Bancos",
+    "short_title": "Ley de Bancos",
+    "category": "core_banking",
+    "decreto": "D.L. No. 697 (1999)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/Ley%20de%20Bancos.pdf"
+  },
+  {
+    "id": "ley_bancos_asamblea",
+    "code": "LB_AL",
+    "title": "Ley de Bancos (Compilacion Asamblea Legislativa)",
+    "short_title": "Ley de Bancos (AL)",
+    "category": "reference_comparison",
+    "decreto": "D.L. No. 697 (1999)",
+    "source": "Asamblea Legislativa",
+    "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/171117_073226968_archivo_documento_legislativo.pdf"
+  },
+  {
+    "id": "ley_bancos_inversion",
+    "code": "LBI",
+    "title": "Ley de Bancos de Inversion",
+    "short_title": "Ley de Bancos de Inversion",
+    "category": "core_banking",
+    "decreto": "D.L. No. 376 (2025)",
+    "source": "Asamblea Legislativa",
+    "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/60E0C97F-B2FC-4FDE-A928-737422F48A44.pdf"
+  },
+  {
+    "id": "ley_bancos_cooperativos",
+    "code": "LBCSAC",
+    "title": "Ley de Bancos Cooperativos y Sociedades de Ahorro y Credito",
+    "short_title": "Ley de Bancos Cooperativos",
+    "category": "core_banking",
+    "decreto": "D.L. No. 849 (2000)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-de-Bancos-Cooperativos-y-Sociedades-de-Ahorro-y-Credito.pdf"
+  },
+  {
+    "id": "ley_supervision_regulacion",
+    "code": "LSRSF",
+    "title": "Ley de Supervision y Regulacion del Sistema Financiero",
+    "short_title": "Ley de Supervision y Regulacion",
+    "category": "core_banking",
+    "decreto": "D.L. No. 592 (2011)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/23%20Ley%20de%20Supervisi%C3%B3n%20y%20Regulaci%C3%B3n%20del%20Sistema%20Financiero.pdf"
+  },
+  {
+    "id": "ley_organica_bcr",
+    "code": "LOBCR",
+    "title": "Ley Organica del Banco Central de Reserva de El Salvador",
+    "short_title": "Ley Organica del BCR",
+    "category": "core_banking",
+    "decreto": "D.L. No. 746 (1991)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-Organica-del-Banco-Central-de-Reserva.pdf"
+  },
+  {
+    "id": "ley_estabilidad_garantia_depositos",
+    "code": "LESFGD",
+    "title": "Ley para la Estabilidad del Sistema Financiero y Garantia de Depositos",
+    "short_title": "Ley de Estabilidad y Garantia de Depositos",
+    "category": "core_banking",
+    "decreto": "D.L. 2025/2026",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2026/01/LEY-PARA-LA-ESTABILIDAD-DEL-SISTEMA-FINANCIERO-Y-GARANTIA-DE-DEPOSITOS.pdf"
+  },
+  {
+    "id": "ley_inclusion_financiera",
+    "code": "LFIF",
+    "title": "Ley para Facilitar la Inclusion Financiera",
+    "short_title": "Ley de Inclusion Financiera",
+    "category": "core_banking",
+    "decreto": "D.L. No. 72 (2015)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-para-Facilitar-la-Inclusion-Financiera.pdf"
+  },
+  {
+    "id": "ley_integracion_monetaria",
+    "code": "LIM",
+    "title": "Ley de Integracion Monetaria",
+    "short_title": "Ley de Integracion Monetaria",
+    "category": "core_banking",
+    "decreto": "D.L. No. 201 (2000)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/Otras%20Leyes/Ley_integracion_monetaria.pdf"
+  },
+  {
+    "id": "ley_lavado_activos",
+    "code": "LAFT",
+    "title": "Ley Especial para la Prevencion, Control y Sancion del Lavado de Activos, Financiamiento del Terrorismo y de la Proliferacion de Armas de Destruccion Masiva",
+    "short_title": "Ley Especial LA/FT/FPADM",
+    "category": "core_banking",
+    "decreto": "D.L. 2025/2026",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2026/01/Ley-Especial-para-la-Prevencion-Control-y-Sancion-del-Lavado-de-Activos-Financiamiento-del-Terrorismo-y-de-la-Proliferacion-de-Armas-de-Destruccion-Masiva.pdf"
+  },
+  {
+    "id": "ley_contra_usura",
+    "code": "LCU",
+    "title": "Ley Contra la Usura",
+    "short_title": "Ley Contra la Usura",
+    "category": "credit_payments",
+    "decreto": "D.L. No. 221 (2012, ref. 2022)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/descargas/Leyes/LEY-USURA-REFORMAS-FEBRERO22.pdf"
+  },
+  {
+    "id": "ley_tarjetas_credito",
+    "code": "LSTC",
+    "title": "Ley del Sistema de Tarjetas de Credito",
+    "short_title": "Ley de Tarjetas de Credito",
+    "category": "credit_payments",
+    "decreto": "D.L. No. 210 (2009)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2022/02/Ley-del-Sistema-de-Tarjetas-de-Credito.pdf"
+  },
+  {
+    "id": "ley_historial_credito",
+    "code": "LRSIHC",
+    "title": "Ley de Regulacion de los Servicios de Informacion sobre el Historial de Credito de las Personas",
+    "short_title": "Ley de Historial de Credito",
+    "category": "credit_payments",
+    "decreto": "D.L. No. 695 (2011)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2022/02/Ley-de-Regulacion-de-los-Servicios-de-informacion-Sobre-el-Historial-de-Credito-de-las-Personas.pdf"
+  },
+  {
+    "id": "ley_mercado_valores",
+    "code": "LMV",
+    "title": "Ley del Mercado de Valores",
+    "short_title": "Ley del Mercado de Valores",
+    "category": "capital_markets",
+    "decreto": "D.L. No. 809 (1994)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/Ley%20de%20Mercado%20de%20Valores.pdf"
+  },
+  {
+    "id": "ley_anotaciones_electronicas",
+    "code": "LAEVC",
+    "title": "Ley de Anotaciones Electronicas de Valores en Cuenta",
+    "short_title": "Ley de Anotaciones Electronicas",
+    "category": "capital_markets",
+    "decreto": "D.L. No. 742 (2002)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/Ley%20Anotaciones%20Electronicas%20de%20Valores%20en%20Cuenta.pdf"
+  },
+  {
+    "id": "ley_titularizacion_activos",
+    "code": "LTA",
+    "title": "Ley de Titularizacion de Activos",
+    "short_title": "Ley de Titularizacion de Activos",
+    "category": "capital_markets",
+    "decreto": "D.L. No. 470 (2007)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-de-Titularizacion-de-Activos.pdf"
+  },
+  {
+    "id": "ley_fondos_inversion",
+    "code": "LFI",
+    "title": "Ley de Fondos de Inversion",
+    "short_title": "Ley de Fondos de Inversion",
+    "category": "capital_markets",
+    "decreto": "D.L. No. 787 (2014)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-de-Fondos-de-Inversion.pdf"
+  },
+  {
+    "id": "ley_arrendamiento_financiero",
+    "code": "LAF",
+    "title": "Ley de Arrendamiento Financiero",
+    "short_title": "Ley de Arrendamiento Financiero",
+    "category": "credit_payments",
+    "decreto": "D.L. No. 884 (2002)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-de-Arrendamiento-Financiero.pdf"
+  },
+  {
+    "id": "ley_casas_cambio",
+    "code": "LCCME",
+    "title": "Ley de Casas de Cambio de Moneda Extranjera",
+    "short_title": "Ley de Casas de Cambio",
+    "category": "credit_payments",
+    "decreto": "D.L. No. 472 (1990)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/Ley%20de%20Casas%20de%20Cambio%20de%20Moneda%20Extranjera.pdf"
+  },
+  {
+    "id": "ley_garantias_reciprocas",
+    "code": "LSGR",
+    "title": "Ley del Sistema de Garantias Reciprocas para la Micro, Pequena y Mediana Empresa Rural y Urbana",
+    "short_title": "Ley de Garantias Reciprocas",
+    "category": "credit_payments",
+    "decreto": "D.L. No. 500 (2001)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/21%20Ley%20del%20Sistema%20de%20Garant%C3%ADas%20Rec%C3%ADprocas%20para%20la%20Micro,%20Peque%C3%B1a%20y%20Mediana%20Empresa%20Rural%20y%20Urbana.pdf"
+  },
+  {
+    "id": "ley_saneamiento_bancos",
+    "code": "LSFB",
+    "title": "Ley de Saneamiento y Fortalecimiento de los Bancos Comerciales y Asociaciones de Ahorro y Prestamo",
+    "short_title": "Ley de Saneamiento de Bancos",
+    "category": "historical_banking",
+    "decreto": "D.L. No. 627 (1990)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads/2023/02/Ley-de-Saneamiento-y-Fortalecimientos-de-los-Bancos-Comerciales-y-Asociaciones-de-Ahorro-y-Prestamo.pdf"
+  },
+  {
+    "id": "ley_privatizacion_bancos",
+    "code": "LPB",
+    "title": "Ley de Privatizacion de los Bancos Comerciales y de las Asociaciones de Ahorro y Prestamo",
+    "short_title": "Ley de Privatizacion de Bancos",
+    "category": "historical_banking",
+    "decreto": "D.L. No. 640 (1990)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/Ley%20de%20Privatizacion%20de%20los%20Bancos%20Comerciales%20y%20de%20las%20Asociaciones%20de%20Ahorro%20y%20Prestamo.pdf"
+  },
+  {
+    "id": "ley_instituciones_credito",
+    "code": "LICOA",
+    "title": "Ley de Instituciones de Credito y Organizaciones Auxiliares",
+    "short_title": "Ley de Instituciones de Credito",
+    "category": "historical_banking",
+    "decreto": "D.L. No. 94 (1970)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/Ley%20de%20Instituciones%20de%20Credito%20y%20Organizaciones%20Auxiliares.pdf"
+  },
+  {
+    "id": "ley_sociedades_seguros",
+    "code": "LSS",
+    "title": "Ley de Sociedades de Seguros",
+    "short_title": "Ley de Sociedades de Seguros",
+    "category": "financial_system",
+    "decreto": "D.L. No. 844 (1996)",
+    "source": "SSF",
+    "url": "https://ssf.gob.sv/wp-content/uploads//ssf2018/MarcoLegal-Leyes-Financieras/24%20Ley%20de%20Sociedades%20de%20Seguros.pdf"
+  },
+  {
+    "id": "ley_emision_activos_digitales",
+    "code": "LEAD",
+    "title": "Ley de Emision de Activos Digitales",
+    "short_title": "Ley de Activos Digitales",
+    "category": "digital_assets",
+    "decreto": "D.L. No. 643 (2023)",
+    "source": "Asamblea Legislativa",
+    "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/2632664A-AC1E-4D74-A295-74382A961738.pdf"
+  },
+  {
+    "id": "reforma_activos_digitales_781",
+    "code": "LEAD_R781",
+    "title": "Reformas a la Ley de Emision de Activos Digitales",
+    "short_title": "Reforma Activos Digitales D.L. 781",
+    "category": "digital_assets",
+    "decreto": "D.L. No. 781 (2023)",
+    "source": "Asamblea Legislativa",
+    "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/DA8F5A99-0267-4830-AA47-D03C37413608.pdf"
+  },
+  {
+    "id": "reforma_ley_bitcoin_199",
+    "code": "LBTC_R199",
+    "title": "Reformas a la Ley Bitcoin",
+    "short_title": "Reforma Ley Bitcoin D.L. 199",
+    "category": "digital_assets",
+    "decreto": "D.L. No. 199 (2025)",
+    "source": "Asamblea Legislativa",
+    "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/FC2C7E66-490B-4420-B8B5-221C2F2A4C28.pdf"
+  },
+  {
+    "id": "constitucion_el_salvador",
+    "code": "CN",
+    "title": "Constitucion de la Republica de El Salvador",
+    "short_title": "Constitucion de El Salvador",
+    "category": "constitutional",
+    "decreto": "D.C. No. 38 (1983, ref. 2026)",
+    "source": "Asamblea Legislativa",
+    "url": "https://www.asamblea.gob.sv/sites/default/files/2026-05/1.%20CONSTITUCI%C3%93N%20DE%20LA%20REP%C3%9ABLICA.pdf"
+  }
+]

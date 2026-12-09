@@ -1,0 +1,170 @@
+[
+  {
+    "id": "constitucion_el_salvador",
+    "status": "cached",
+    "bytes": 441405,
+    "sha256": "6ac00cf92c5721d377086ed5d15defac08565417fa7e2daca7ee448b72a0f5c8"
+  },
+  {
+    "id": "ley_anotaciones_electronicas",
+    "status": "cached",
+    "bytes": 161782,
+    "sha256": "85f06cb0c2363b20034cde35f34ad24a410d9cab835a41b3fc30645ce63f31c9"
+  },
+  {
+    "id": "ley_arrendamiento_financiero",
+    "status": "cached",
+    "bytes": 76667,
+    "sha256": "bfa12883c0e3b08571e0c9924a3dcf9732a60ef7cf45dc8f4fbdc34d49750a22"
+  },
+  {
+    "id": "ley_bancos",
+    "status": "downloaded",
+    "bytes": 760913,
+    "sha256": "0afcc0771e6c1b7095dee72b6d3b6d158a0951ea1a7e4f4a776f147c1f79e9f1"
+  },
+  {
+    "id": "ley_bancos_asamblea",
+    "status": "cached",
+    "bytes": 48102,
+    "sha256": "03f21be5b69c9050e89f91a6f3b78d13392b05b440da6fef2b08b90280a25fec"
+  },
+  {
+    "id": "ley_bancos_cooperativos",
+    "status": "cached",
+    "bytes": 421623,
+    "sha256": "dde98a177acd8285698aa9d4da4ee72eb4cc629273fa47545c06d82e5c62e8c6"
+  },
+  {
+    "id": "ley_bancos_inversion",
+    "status": "downloaded",
+    "bytes": 734698,
+    "sha256": "359fe82b7e9df478127626b6dedb28e8976e191e55bb20749262a75bd02501d7"
+  },
+  {
+    "id": "ley_casas_cambio",
+    "status": "cached",
+    "bytes": 76050,
+    "sha256": "4d62a05f0d1cf056cd2862b4507af006e807a747a5b959c1b1f8122bbe81266d"
+  },
+  {
+    "id": "ley_contra_usura",
+    "status": "downloaded",
+    "bytes": 211640,
+    "sha256": "1d9cd5faa0b41ee2140ca7391225036436b58b0b5622a569bb8f538baae675ea"
+  },
+  {
+    "id": "ley_emision_activos_digitales",
+    "status": "downloaded",
+    "bytes": 622935,
+    "sha256": "f20c4871b18783cf393ecc3599568ad9dfebd7b3b2a01dfc506d43f9aaf5eb95"
+  },
+  {
+    "id": "ley_estabilidad_garantia_depositos",
+    "status": "downloaded",
+    "bytes": 625149,
+    "sha256": "c665901578382627f14479ac0955da83d3cae57d6d57a0d5a85b6b7f642b2777"
+  },
+  {
+    "id": "ley_fondos_inversion",
+    "status": "cached",
+    "bytes": 327278,
+    "sha256": "b4901013f0a6b94fb4d33ae097a1dd996541070bc2f4985b26dc90f1e384e4fc"
+  },
+  {
+    "id": "ley_garantias_reciprocas",
+    "status": "cached",
+    "bytes": 219135,
+    "sha256": "994b5fba52c3efd12c9c3a167782db51ea0adda4036c31f7b31c991eba244a78"
+  },
+  {
+    "id": "ley_historial_credito",
+    "status": "downloaded",
+    "bytes": 360996,
+    "sha256": "d499c612c353e93bb5718702ddf6a5d0bd2a4290c7b900e26498628bf04f3d7d"
+  },
+  {
+    "id": "ley_inclusion_financiera",
+    "status": "downloaded",
+    "bytes": 294691,
+    "sha256": "2629130a0a0c7105e1015771e2cbd057ef4137cef24c3d08f22de5a4c102af97"
+  },
+  {
+    "id": "ley_instituciones_credito",
+    "status": "cached",
+    "bytes": 43745,
+    "sha256": "9e84333f8adf723262be4a5dd2e81208bcbc3be4ba1fc7225df854a0214a55a1"
+  },
+  {
+    "id": "ley_integracion_monetaria",
+    "status": "cached",
+    "bytes": 168792,
+    "sha256": "4222e7d33148402740f086af2e0a06fa29ca09273fc4cd4a608d5d96e2d203cb"
+  },
+  {
+    "id": "ley_lavado_activos",
+    "status": "downloaded",
+    "bytes": 514010,
+    "sha256": "134c6ab0a658299a906704ecedf7e4f0b84316fdc5cf832fbe4aa8b2ac28c7e9"
+  },
+  {
+    "id": "ley_mercado_valores",
+    "status": "cached",
+    "bytes": 418588,
+    "sha256": "f546e3534c6d4f66d3814756dcb91c665999efe7c4334f2f0dcc7d1dcd8a6e1e"
+  },
+  {
+    "id": "ley_organica_bcr",
+    "status": "downloaded",
+    "bytes": 383550,
+    "sha256": "7d53f769e9dd592e0ab20d1ffcb051ec0cedd930c3230537a6593a3e5109132f"
+  },
+  {
+    "id": "ley_privatizacion_bancos",
+    "status": "cached",
+    "bytes": 66347,
+    "sha256": "992e5a4b80ea00751b69d02eda129511d1570b81ea3f4399b86fddbd71919edf"
+  },
+  {
+    "id": "ley_saneamiento_bancos",
+    "status": "downloaded",
+    "bytes": 293665,
+    "sha256": "2e38066faef1edc08426c7de360bdbd8cf299b3ee24ff5398155b61da0bbfc8e"
+  },
+  {
+    "id": "ley_sociedades_seguros",
+    "status": "cached",
+    "bytes": 285262,
+    "sha256": "9856b0d90e9ac64a5821fdd2a937c2fa63626b6680a1a1ad8a1aadf416f34950"
+  },
+  {
+    "id": "ley_supervision_regulacion",
+    "status": "downloaded",
+    "bytes": 502946,
+    "sha256": "ee781495191e009e20d6faada23ce1688d0a97f329cffeef46e474c1232870bc"
+  },
+  {
+    "id": "ley_tarjetas_credito",
+    "status": "downloaded",
+    "bytes": 297547,
+    "sha256": "a177cba7ce4f12060d8160de5a820ba75d7aa29a6e2ff9e5352ee5776fb9b234"
+  },
+  {
+    "id": "ley_titularizacion_activos",
+    "status": "downloaded",
+    "bytes": 536114,
+    "sha256": "d27f374a6b0198f53e6af0d348054a58369ae0d36c60953375db72f9b450f3aa"
+  },
+  {
+    "id": "reforma_activos_digitales_781",
+    "status": "downloaded",
+    "bytes": 482108,
+    "sha256": "528bdcd1fc3bf9945623f4421a1a803156a72d05249712685e281190f8a23402"
+  },
+  {
+    "id": "reforma_ley_bitcoin_199",
+    "status": "downloaded",
+    "bytes": 574625,
+    "sha256": "b923c905ba06acfc8a65cafa7883df2e63cf8ee00329b5e550714b10d3a82b12"
+  }
+]

@@ -1,0 +1,774 @@
+DECRETO N.° 662
+
+LA ASAMBLEA LEGISLATIVA DE LA REPÚBLICA DE EL SALVADOR,
+
+CONSIDERANDO:
+I.
+
+Que de conformidad al artículo 101 inciso 2º de la Constitución, es deber del Estado promover el
+desarrollo económico y social mediante el incremento de la producción, la productividad y la racional
+utilización de los recursos, garantizando la libertad económica y fomentando la iniciativa privada, dentro
+de las condiciones necesarias de competencia, para acrecentar la riqueza nacional y para asegurar
+los beneficios de esta al mayor número de habitantes del país.
+
+II.
+
+Que el artículo 168 ordinal 15° de la Constitución de la República establece que es atribución y
+obligación del Presidente de la República velar por la eficaz gestión y realización de los negocios
+públicos.
+
+III. Que de conformidad al artículo 225 de la Constitución, cuando la ley lo autorice, el Estado, para la
+consecución de sus fines, podrá separar bienes de la masa de la Hacienda Pública o asignar recursos
+del Fondo General, para la constitución o incremento de patrimonios especiales, destinados a
+instituciones públicas.
+IV. Que mediante Decreto Legislativo n.° 843, de fecha 10 de octubre de 1996, publicado en el Diario
+Oficial n.° 201, Tomo n.° 333, el día 25 de ese mismo mes y año, se emitió la Ley General de
+Electricidad, que tiene por objeto regular y aplicar las disposiciones normativas a todas las actividades
+de generación, transmisión, distribución y comercialización de energía eléctrica, siendo estas
+reconocidas por ley como servicios públicos, independientemente de su grado de autonomía y régimen
+de constitución.
+V.
+
+Que la Ley General de Electricidad establece que la Comisión Ejecutiva Hidroeléctrica del Río Lempa
+(CEL) debía reestructurarse de tal forma, que la entidad que tenga como giro normal de operaciones
+la transmisión de energía eléctrica debía ser independiente, no pudiendo ser accionistas de esta
+ninguna entidad que desarrolle actividades de generación, distribución y comercialización de energía
+eléctrica; encontrándose pendiente a la fecha el cumplimiento de este mandato, debido a que la CEL
+en fecha 24 de febrero de 1999, constituyó la sociedad Empresa Transmisora de El Salvador, Sociedad
+Anónima de Capital Variable (ETESAL, S.A. DE C.V.), para realizar las actividades de transmisión de
+energía eléctrica, con una participación accionaría conformada de la siguiente manera: el 99,99% a
+favor de la CEL, y el 0.01% a favor de Compañía de Luz Eléctrica de Ahuachapán, Sociedad Anónima
+y cuyo único accionista es CEL conforme a Decreto Legislativo n.° 142, de fecha 22 de septiembre de
+1994, publicado en el Diario Oficial n.° 183, Tomo n.° 324, de fecha 4 de octubre de 1994.
+
+VI. Que debido al incremento de la actividad económica que se ha desarrollado en estos últimos años en
+el país por las medidas tomadas por el actual Gobierno de la República de El Salvador, es necesario
+la creación de una entidad independiente de los otros operadores del sector eléctrico nacional, para
+que sea la responsable del planeamiento de la expansión, la construcción de nuevas ampliaciones y
+refuerzos de la red de transmisión de energía eléctrica, así como el mantenimiento de la mencionada
+red, para atender el crecimiento de la demanda de electricidad con criterios de confiabilidad y calidad
+de servicio adoptados, con una adecuada coordinación con ministerios, Instituciones autónomas y
+operadores del sector eléctrico nacional, sin alterar ninguna disposición normativa relacionada a las
+atribuciones de la Superintendencia General de Electricidad y Telecomunicaciones (SIGET) como
+institución reguladora de la actividad de transmisión de energía eléctrica y del sector eléctrico nacional.
+VII. Que en armonía de lo anterior y con el objetivo de dar cumplimiento a la Constitución y a la Ley General
+de Electricidad, es necesario que las acciones en las que está dividido el capital social de ETESAL,
+S.A. DE C.V., sean transferidas en su totalidad a una nueva entidad independiente, así como los demás
+bienes, valores y activos relacionados a la transmisión de energía eléctrica, nacional o regional, que
+
+se encontraren en propiedad de CEL; esta nueva entidad para el desarrollo de su finalidad estará
+facultada a su vez para realizar otras actividades relacionadas que permitan el beneficio de la población
+salvadoreña, inclusive la representación del país ante Organismos Internacionales del sector de
+transmisión de Energía Eléctrica, de conformidad a la legislación vigente.
+
+POR TANTO,
+en uso de sus facultades Constitucionales y a iniciativa del Presidente de la República, por medio de la
+Ministra de Economía,
+
+DECRETA, la siguiente:
+
+LEY DE CREACIÓN DEL ENTE NACIONAL DE TRANSMISIÓN ELÉCTRICA
+
+CAPÍTULO I
+DISPOSICIONES FUNDAMENTALES
+
+CREACIÓN
+Art. 1.- Créase el Ente Nacional de Transmisión Eléctrica, como una institución de Derecho Público, con
+autonomía administrativa, y presupuestaria, con personalidad jurídica y patrimonio propio, con domicilio principal
+en la ciudad de Santa Tecla, departamento de La Libertad, por un plazo indefinido, que será el propietario del
+total de acciones en que está dividido el capital social de la Empresa Transmisora de El Salvador, Sociedad
+Anónima de Capital Variable, sociedad resultante del proceso de reestructuración de CEL, encargada de las
+actividades de transmisión de energía eléctrica, a la que en adelante se denominará la SOCIEDAD o
+simplemente ETESAL. Asimismo, será el propietario del total de acciones en que está dividido el capital social
+de la Compañía Eléctrica Cucumacayán, Sociedad Anónima de Capital Variable, sociedad encargada de
+generación de energía eléctrica en el mercado minorista inyectando la energía directamente a la red de
+distribución por medio de las distribuidoras autorizadas por la SIGET cumpliendo la normativa de la Ley General
+de Electricidad. (1)
+En el texto de la presente Ley, al Ente Nacional de Transmisión Eléctrica se le llamará simplemente el
+ENTE.
+Cuando en las disposiciones legales o reglamentarias, especialmente en la Ley General de Electricidad, se
+haga referencia a la entidad que desarrolla las actividades de expansión y mantenimiento del sistema de
+transmisión, se entenderá que serán ejercidas por el ENTE a través de ETESAL.
+El ENTE se relacionará con el Órgano Ejecutivo por medio del Ministerio de Economía.
+
+OBJETO
+Art. 2.- Le corresponde al ENTE el planeamiento de la expansión, la construcción de nuevas ampliaciones
+y refuerzos de la red de transmisión de energía eléctrica, así como el mantenimiento de la mencionada red, a
+través de ETESAL, atendiendo el crecimiento de la demanda y los criterios de confiabilidad y calidad de servicio
+adoptados; asimismo el ENTE trabajará de manera coordinada y permanente con los ministerios, instituciones
+autónomas y operadores del sector eléctrico nacional, para recopilar la información de los avances y
+necesidades que presenten los polos de desarrollo en el país, a fin de que ETESAL prepare el plan quinquenal
+de expansión de transmisión y las actualizaciones en el momento que sean necesarias, para aprobación de
+SIGET previa autorización del ENTE. Asimismo, realizará proyectos que beneficien a la población salvadoreña,
+
+ya sea directamente o por medio de sociedades mercantiles en las que el ENTE tenga participación accionaria.
+(1)
+De igual manera el ENTE, será el responsable de representar a El Salvador ante las instituciones u
+organismos internacionales vinculados al sector de transmisión de energía eléctrica, de conformidad a la
+legislación vigente.
+
+FACULTADES Y ATRIBUCIONES DEL ENTE
+Art. 3.- El ENTE tendrá las funciones y atribuciones siguientes:
+a)
+
+Emitir los reglamentos y demás normas necesarias para el desarrollo de las finalidades del ENTE;
+
+b)
+
+Definir y aprobar la estructura organizativa del ENTE, estableciendo los niveles de jerarquía,
+responsabilidades, atribuciones y funciones que permitan un desempeño eficiente para el logro de sus
+objetivos, para lo cual podrá crear las divisiones técnicas, administrativas y contratar al personal que
+juzgue necesario para ejercer las funciones y facultades que le otorguen las leyes, reglamentos y
+disposiciones de carácter general;
+
+c)
+
+Elaborar el proyecto de su presupuesto especial y sus modificaciones para presentarlo a aprobación
+de la Asamblea Legislativa de conformidad con la legislación aplicable;
+
+d)
+
+Proponer al Presidente de la República, las reformas y/o derogatorias a la presente Ley, así como toda
+normativa y regulación en cuanto a la transmisión de energía eléctrica previa aprobación de SIGET;
+
+e)
+
+Celebrar contratos, convenios y formalizar todos los instrumentos que fueren necesarios o
+convenientes en el ejercicio de sus fines;
+
+f)
+
+Trabajar de manera coordinada y permanente con los ministerios, instituciones autónomas y
+operadores del sector eléctrico nacional, para recopilar la información de los avances y necesidades
+que presenten los polos de desarrollo en el país, a fin de que ETESAL prepare el plan quinquenal de
+expansión de transmisión, y las actualizaciones en el momento que sean necesarias, para aprobación
+de SIGET previa autorización del ENTE;
+
+g)
+
+Autorizar los planes de expansión de la red de transmisión y sus revisiones, para ser presentados a
+aprobación de la Superintendencia General de Electricidad y Telecomunicaciones (SIGET);
+
+h)
+
+Autorizar los Requerimientos de Ingresos de ETESAL, para ser presentados a aprobación de la SIGET;
+
+i)
+
+Velar porque los planes quinquenales de expansión de la red de transmisión que prepare ETESAL,
+tomen en cuenta los proyectos de crecimiento de la infraestructura pública, crecimiento de la demanda
+de electricidad, confiabilidad y calidad de servicio adoptados, todo en beneficio de la población
+salvadoreña;
+
+j)
+
+Aceptar donaciones del Gobierno de la República o de cualquiera de sus instituciones oficiales y
+corporaciones de derecho público, o de personas particulares naturales y jurídicas; y celebrar con
+cualquiera de ellos toda clase de contratos, para procurarse los servicios u objetos que necesitare en
+el desarrollo o sostenimiento del ENTE;
+
+k)
+
+Someter al Órgano Ejecutivo, para su aprobación, el Reglamento que ha de servir para el cumplimiento
+de esta Ley;
+
+I)
+
+Comparecer a constituir o concurrir a la constitución de las sociedades de capital que sean necesarias
+para los fines del ENTE, así como transformar, fusionar, modificar y/o liquidar sociedades anónimas
+en las que el ENTE tenga participación accionaria; dirigir, administrar y participar en las ya existentes
+o en las que a futuro se constituyan, de forma directa o indirecta; integrar los órganos de gobierno de
+las sociedades en las que el ENTE tenga participación accionaria, con los Directores, trabajadores,
+
+servidores públicos al servicio de la misma, así como cualquier persona idónea que este designe. Todo
+lo anterior, será aplicable conforme a las disposiciones del Código de Comercio;
+m) Gestionar la elaboración y ejecutar proyectos de inversión que beneficien al país, ya sea directamente,
+o por medio de sociedades mercantiles en las que el ENTE tenga participación accionaria;
+n)
+
+Realizar los ajustes necesarios de los recursos destinados a los proyectos de inversión, cuando las
+circunstancias así lo demanden;
+
+o)
+
+Cooperar con entidades gubernamentales, autónomas, de economía mixta, municipales y otras
+dependencias estatales para la ejecución de proyectos que beneficien a la población salvadoreña, por
+lo que podrá realizar las actividades correspondientes y/o suscribir los convenios necesarios para este
+efecto;
+
+p)
+
+Representar al país ante organizaciones o entidades internacionales relacionadas con la transmisión
+de energía eléctrica, de conformidad a la legislación vigente;
+
+q)
+
+Establecer, mantener y fomentar relaciones de cooperación con instituciones u organismos extranjeros
+y multilaterales vinculados a la transmisión de energía eléctrica; y,
+
+r)
+
+Cualquier otra actividad, función o competencia, indispensable y necesaria para cumplir con sus
+objetivos, en atención a lo dispuesto en la presente Ley o por delegación contenida en otros
+ordenamientos legales.
+
+CAPÍTULO II
+DIRECCIÓN Y ADMINISTRACIÓN
+
+JUNTA DIRECTIVA
+Art. 4.- Las facultades y atribuciones que esta Ley confiere al ENTE, así como a la política general del
+mismo, las ejercerá una Junta Directiva compuesta por un Presidente y dos Directores Propietarios,
+denominados Primer Director Propietario y Segundo Director Propietario, con sus respectivos Directores
+Suplentes, denominados Primer Director Suplente, Segundo Director Suplente y Tercer Director Suplente, todos
+los cuales serán nombrados por el Presidente de la República quienes durarán en sus funciones cinco años y
+podrán ser reelectos.
+Los Directores Suplentes asistirán regularmente a las sesiones de la Junta Directiva y sólo tendrán derecho
+a voto cuando hagan las veces de propietarios.
+
+DE LAS SESIONES DE LA JUNTA DIRECTIVA (1)
+Art. 5.- La Junta Directiva podrá sesionar de forma ordinaria por lo menos una vez al mes, o las veces que
+lo estime pertinente, cuando las circunstancias lo demanden podrá sesionar de forma extraordinaria, en ambos
+casos previa convocatoria del Presidente de la Junta Directiva. (1)
+Para que la Junta Directiva pueda sesionar válidamente, será necesaria la asistencia de por lo menos dos
+Directores con derecho a voto y la mayoría de ellos podrá tomar resoluciones válidas. En caso de no lograrse
+acuerdos, por abstención de uno de los Directores, el Presidente tendrá voto doble. (1)
+Las sesiones serán presididas por el Presidente de la Junta Directiva del ENTE y fungirá como secretario
+de las mismas el Primer Director Propietario. (1)
+Para la aplicación de lo establecido en el inciso segundo del artículo 4 de la presente ley, los directores
+suplentes deberán asistir, previa convocatoria, a las sesiones de la Junta Directiva cuando existiere
+impedimento, renuncia o cualquier otra causa que imposibilite la asistencia de los directores propietarios. (1)
+
+ATRIBUCIONES DEL PRESIDENTE (1)
+Art. 5-A.- Son atribuciones del presidente: (1)
+a)
+
+Representar legalmente al ENTE en carácter judicial, extrajudicial y administrativo. (1)
+
+b)
+
+Tendrá a cargo la dirección y administración de las actividades del ENTE. (1)
+
+c)
+
+Otorgar poderes generales y especiales en los casos que el ENTE tenga interés. (1)
+
+d)
+
+Realizar las convocatorias a Junta Directiva y los llamamientos de directores suplentes cuando sea
+necesario. (1)
+
+e)
+
+Proponer a la Junta Directiva los nombramientos, las contrataciones, traslados, suspensiones y
+destituciones de los funcionarios y empleados públicos del ENTE. (1)
+
+f)
+
+Celebrar toda clase de actos, contratos y convenios en que tenga interés el ENTE, previa aprobación
+de la Junta Directiva. (1)
+
+g)
+
+Integrar y formar parte de los órganos de administración de las sociedades en las que el ENTE tenga
+participación accionaria, directa o Indirectamente. (1)
+
+h)
+
+Realizar el nombramiento del representante por parte del ENTE en la sociedad Empresa Propietaria
+de la Red. Sociedad Anónima, que se abrevia EPR, S.A. (1)
+
+i)
+
+Todas aquellas funciones que no sean atribución de Junta Directiva y las que la ley le otorgue. (1)
+
+ATRIBUCIONES DE LA JUNTA DIRECTIVA
+Art. 6.- La Junta Directiva, tendrá a su cargo las siguientes atribuciones:
+a)
+
+Aprobar la memoria anual, los presupuestos y los estados financieros del ENTE;
+
+b)
+
+Autorizar los requerimientos de ingreso, los planes de expansión de la red de transmisión de energía
+eléctrica, y la construcción de nuevas ampliaciones y refuerzos de la red de transmisión, previo a ser
+presentados para aprobación de SIGET;
+
+c)
+
+Autorizar la contratación de las obras, adquisición de bienes y servicios y, otros que fueren necesarios
+para la realización y ejecución de sus fines;
+
+d)
+
+Autorizar al Presidente o a un delegado, para la suscripción de contratos, convenios o compromisos
+de la entidad;
+
+e)
+
+Establecer las estrategias, políticas y programas del ENTE orientadas a una gestión eficiente, eficaz,
+relevante, transparente y sostenible;
+
+f)
+
+Aprobar las normativas pertinentes para el buen desarrollo de las actividades que corresponden al
+ENTE conforme a la presente Ley;
+
+g)
+
+Aceptar donativos, herencias y legados de personas naturales o jurídicas, nacionales o extranjeras;
+
+h)
+
+Autorizar las inversiones de cualquier tipo que la autónoma se proponga efectuar, dentro y fuera de El
+Salvador.
+
+REQUISITOS PARA SER MIEMBRO DE LA JUNTA DIRECTIVA
+Art. 7.- Requisitos para ser miembro de la Junta Directiva:
+a)
+
+Ser de nacionalidad salvadoreña;
+
+b)
+
+Mayor de veinticinco años de edad;
+
+c)
+
+Ser de reconocida honorabilidad, y de experiencia o competencia notoria en materias relacionadas con
+la consecución de los fines del ENTE; y,
+
+d)
+
+Estar en el goce de los derechos de ciudadano y haberlo estado en los cinco años anteriores al
+desempeño del cargo.
+
+INHABILIDADES
+Art. 8.- Son inhábiles para ser miembros propietarios o suplentes de la Junta Directiva:
+a)
+
+Los que se encuentran vinculados con ETESAL, por ser proveedores o contratistas de la sociedad en
+los proyectos de expansión y mantenimiento de la red de transmisión de energía eléctrica, o tengan
+reclamos u obligaciones pendientes por incumplimiento en dichos contratos.
+
+b)
+
+Los cónyuges o parientes dentro del cuarto grado de consanguinidad o segundo de afinidad de
+cualquier miembro propietario o suplente de la Junta Directiva del ENTE.
+
+c)
+
+Las personas naturales que sean socios o accionistas de una misma sociedad de personas o de
+capital, o que sean administradores o formen parte de juntas directivas en sociedades que compitan o
+pretendan ser oferentes a ETESAL.
+
+d)
+
+Las personas naturales cuya actividad ordinaria sea objeto de contratación de ETESAL.
+
+e)
+
+Los declarados en concurso o quiebra, que no hubieren obtenido su rehabilitación.
+
+REMOCIÓN
+Art. 9.- Los miembros de la Junta Directiva, únicamente podrán ser removidos, por la misma autoridad que
+los nombró.
+
+CAPÍTULO III
+RÉGIMEN ECONÓMICO Y FINANCIERO
+
+PATRIMONIO
+Art. 10.- El patrimonio del ENTE estará constituido por:
+a)
+
+La totalidad de las acciones que conforman el capital social de ETESAL;
+
+b)
+
+Las acciones de la sociedad regional denominada Empresa Propietaria de la Red, Sociedad Anónima,
+que se abrevia EPR, SA;
+
+c)
+
+Aportes extraordinarios que por cualquier concepto le otorgue el Estado;
+
+d)
+
+Los bienes muebles, inmuebles y valores adquiridos al inicio de sus funciones, o durante su operación;
+
+e)
+
+Las servidumbres de electroducto constituidas a favor de CEL;
+
+f)
+
+Los ingresos derivados del desarrollo de sus actividades, así como los que por cualquier otro concepto
+le correspondan;
+
+g)
+
+Las utilidades que obtenga por cuenta propia como resultado de su participación en sociedades;
+
+h)
+
+Todo recurso que adquiera el ENTE a cualquier título de entidades oficiales o de particulares para
+incrementar su patrimonio;
+
+i)
+
+Herencias, legados y donaciones nacionales o extranjeras destinadas a la consecución de los objetivos
+del ENTE;
+
+j)
+
+La totalidad de las acciones que conforman el capital social de la sociedad CEC, S.A. de C.V; (1)
+
+k)
+
+Las acciones de la sociedad regional denominada Red Centroamericana de Telecomunicaciones,
+Sociedad Anónima que se abrevia REDCA, S.A.; (1)
+
+l)
+
+Otros ingresos o bienes de cualquier tipo, que adquiera a cualquier título. (1)
+
+PRESENTACIÓN DEL PRESUPUESTO
+Art. 11.- El ENTE presentará su presupuesto al Ministerio de Hacienda de acuerdo a sus necesidades y
+objetivos, para que el Ministerio de Hacienda lo incorpore al Proyecto del Presupuesto y lo someta a la
+aprobación del Órgano Legislativo.
+
+RECURSOS (1)
+Art. 11-A.- El ENTE a través de su junta directiva podrá obtener préstamos directos, emitir y colocar bonos
+en los mercados internos y externos, y contraer otras obligaciones, actuando en todos estos casos con la
+aprobación previa del Órgano Ejecutivo en el ramo de economía, y utilizar los fondos así obtenidos en la
+realización de sus fines, de acuerdo con sus presupuestos y con arreglo a la ley. (1)
+
+PRESUPUESTOS EXTRAORDINARIOS (1)
+Art. 11-B.- La inversión de los recursos que el ENTE obtenga mediante operaciones de crédito de largo
+plazo se podrá regir por Presupuesto Extraordinario. Los superávits que arrojen tas liquidaciones de los
+presupuestos extraordinarios se aplicarán al presupuesto especial vigente en el momento de la liquidación. (1)
+
+DE LAS ACCIONES DE ETESAL, S.A. DE C.V. (1)
+Art. 11-C.- Para los efectos del presente artículo, el ENTE como único accionista de ETESAL, queda
+facultada para emitir nuevos certificados de acciones, y será el director presidente de ETESAL quien firmará
+dichos certificados, debiéndose realizar las anotaciones respectivas en el libro de registro de accionistas. (1)
+
+DE LAS ACCIONES DE CEC, S.A. de C.V. (1)
+Art. 11-D.- Para los efectos del presente artículo, el ENTE como único accionista de CEC, S.A. de C.V.,
+queda facultada para emitir nuevos certificados de acciones, y será el director presidente de CEC, S.A de C.V.,
+quien firmará dichos certificados y hará las anotaciones respectivas en el libro de registro de accionistas. (1)
+
+DE LAS ACCIONES DE LA EMPRESA PROPIETARIA DE LA RED, S.A. (1)
+Art. 11-E.- Para los efectos del presente artículo, el director presidente del ENTE queda facultado para
+realizar las gestiones necesarias ante la Empresa Propietaria de la Red, S.A., para el cambio de la titularidad
+de las acciones que eran propiedad de la CEL hasta antes de la entrada en vigencia de la Ley de Creación del
+Ente Nacional de Transmisión Eléctrica. (1)
+
+DE LAS ACCIONES DE REDCA, S.A. (1)
+Art. 11-F.- Para los efectos del presente artículo, el director presidente del ENTE queda facultado para
+realizar las gestiones necesarias ante la Red Centroamericana de Telecomunicaciones, Sociedad Anónima,
+para el cambio de la titularidad de las acciones que eran propiedad de la CEL hasta antes de la entrada en
+vigencia de la Ley de Creación del Ente Nacional de Transmisión Eléctrica. (1)
+
+DE LOS DERECHOS REALES, VALORES Y BIENES (1)
+Art. 11-G.- El Director Presidente del ENTE queda facultado para requerir a la CEL, los inventarios
+correspondientes de las servidumbres de electroducto, así como todos los bienes, valores y activos relacionados
+a la transmisión de energía eléctrica. (1)
+Finalmente, para el cumplimiento de lo anterior, CEL deberá otorgar los títulos de transferencia a título
+gratuito a favor del ENTE, y este último deberá realizar las acciones y traspasos correspondientes en el Registro
+de la Propiedad Raíz e Hipotecas, así como en otros registros, según el procedimiento de ley establecido para
+la transferencia de bienes muebles e inmuebles de instituciones estatales. (1)
+
+CAPÍTULO IV
+FISCALIZACIÓN
+
+FISCALIZACIÓN
+Art. 12.- La fiscalización del presupuesto del ENTE será ejercida por la Corte de Cuentas de la República,
+de acuerdo a los procedimientos establecidos en las disposiciones pertinentes de la Ley de la Corte de Cuentas
+de la República y de sus normas técnicas aplicables.
+
+CAPÍTULO V
+EXENCIONES
+
+EXENCIONES
+Art. 13.- El ENTE gozará de exención del pago del Impuesto Sobre la Renta, Impuesto a la Transferencia
+de Bienes Muebles y a la Prestación de Servicios, impuestos sobre Transferencia de Bienes Raíces, Derechos
+Arancelarios a la importación, así como de las tasas y contribuciones fiscales, establecidos o que se
+establezcan, que puedan recaer sobre sus bienes muebles o raíces, rentas o ingresos de toda índole, incluyendo
+herencias, legados y donaciones, o sobre los actos jurídicos, contratos o negocios que celebre, siempre que
+corresponda al ENTE hacer el pago; dicha exención comprende también derechos regístrales ante el Centro
+Nacional de Registros. (1)
+
+CAPÍTULO VI
+OTRAS DISPOSICIONES
+
+TRANSFERENCIA DE VALORES Y BIENES
+Art. 14.- Transfiérase por Ministerio de Ley al Ente Nacional de Transmisión Eléctrica, la totalidad de las
+acciones a título gratuito de la Empresa Transmisora de El Salvador, Sociedad Anónima de Capital Variable,
+que eran propiedad, hasta antes de la entrada en vigencia de la presente Ley, de la Comisión Ejecutiva
+Hidroeléctrica del Rio Lempa (CEL) y de la Compañía de Luz Eléctrica de Ahuachapán, Sociedad Anónima. De
+igual manera transfiérase a título gratuito al ENTE las acciones de las sociedades regionales denominadas
+Empresa Propietaria de la Red, Sociedad Anónima, que se abrevia EPR, S.A., y Red Centroamericana de
+Telecomunicaciones, Sociedad Anónima, que se abrevia REDCA, S.A., que eran propiedad, hasta antes de la
+entrada en vigencia de la presente Ley, de la CEL. (1)
+
+Asimismo, transfiérase por Ministerio de Ley al ENTE a título gratuito todas las servidumbres de
+electroducto, así como todos los bienes, valores y activos relacionados a la transmisión de energía eléctrica que
+se encuentren en propiedad o bajo cualquier título a favor de la Comisión Ejecutiva Hidroeléctrica del Río Lempa.
+(1)
+Transfiérase por Ministerio de Ley al Ente Nacional de Transmisión Eléctrica la totalidad de las acciones a
+título gratuito de la Compañía Eléctrica Cucumacayán, Sociedad Anónima de Capital Variable, las cuales están
+en propiedad de la Comisión Ejecutiva Hidroeléctrica del Rio Lempa (CEL) y de las empresas relacionadas con
+la CEL, siendo estas la Compañía de Luz Eléctrica de Ahuachapán, S.A. (CLEA, S.A.), LaGeo, S.A. de C.V,
+Inversiones Energéticas. S.A. de C.V. (INE, S.A de C.V.); en ese sentido, la Compañía Eléctrica Cucumacayán,
+Sociedad Anónima de Capital Variable, al ser propiedad en un cien por ciento del Ente Nacional de Transmisión
+Eléctrica, y por ser esta una institución de derecho público, no requerirá concesión alguna para los efectos de
+la explotación y uso del recurso hídrico, a fin de que cumpla su finalidad social de generación de energía
+eléctrica. (1)
+Queda facultada la junta directiva del ENTE para requerir a CEL, LaGeo, S.A. de C.V., INE, S.A de C.V, y
+CLEA, S.A. toda documentación que se encuentre bajo su resguardo sea esta legal, financiera, contable,
+accionaria, técnica y administrativa propiedad de la Compañía Eléctrica Cucumacayán, Sociedad Anónima de
+Capital Variable. Para la continuidad de la operatividad de la Compañía Eléctrica Cucumacayán, Sociedad
+Anónima de Capital Variable, es obligación de CEL, LAGEO, S.A de C.V, INE, S.A de C.V., y CLEA, S.A. dar
+respuesta a la petición y proporcionar la documentación dentro de las cuarenta y ocho horas posteriores a la
+solicitud realizada por el ENTE. (1)
+Se faculta a la junta directiva del ENTE para requerir a CEL, CLEA, S.A, LaGeo, S.A de C.V. e INE, S.A de
+C.V. toda la documentación que se encuentre bajo su resguardo sea esta legal, financiera, contable, accionaria,
+técnica y administrativa propiedad de ETESAL y CEC, S.A. de C.V. Para la continuidad de la operatividad de
+ETESAL es obligación de CEL, CLEA, S.A., LaGeo, S.A. de C.V., e INE, S.A. de C.V., dar respuesta a la petición
+y proporcionar la documentación dentro de las cuarenta y ocho horas posteriores a la solicitud realizada por el
+ENTE. (1)
+Se faculta al ENTE como único accionista de ETESAL y de la Compañía Eléctrica Cucumacayán, Sociedad
+Anónima de Capital Variable, a otorgar las respectivas escrituras de modificación al pacto social, adecuándolo
+a la finalidad de la ley del ENTE. (1)
+Mientras no se nombren a todos los miembros que integrarán la Junta Directiva del ENTE, corresponderá
+al Director Presidente conformar por sí solo las juntas generales de las sociedades en donde el ENTE tenga
+participación accionaria. (1)
+Para la representación en el órgano de gobierno de la Compañía Eléctrica Cucumacayán, Sociedad
+Anónima de Capital Variable, será la Junta Directiva del ENTE quienes decidirán la conformación de la junta
+general de accionistas, y sus acuerdos serán tomados por mayoría simple; lo que no se contemple en este
+cuerpo normativo relacionado con los órganos de gobiernos se estará a lo dispuesto en lo que fuere aplicable
+al Código de Comercio y Pacto Social de la Compañía Eléctrica Cucumacayán, Sociedad Anónima de Capital
+Variable. (1)
+Que dentro de las atribuciones del ENTE están la de cooperar con entidades gubernamentales y otras
+dependencias del Estado para el desarrollo de proyectos que beneficien a la población salvadoreña por lo que
+podrá suscribir los convenios necesarios para tales efectos. (1)
+Se excluye de la aplicación de la Ley de Compras Públicas, única y exclusivamente, cuando sean procesos
+de adquisición y contratación, inclusive cuando se trate de insumos u otros materiales que se necesiten para
+operativizar el objeto del convenio suscrito entre instituciones del Estado, se utilicen fondos públicos y siempre
+que estos sean ejecutados por las empresas en que el ENTE tenga control directo e indirecto, en dichos casos
+se realizarán las compras conforme a las normativas internas que para tales efectos emita el ENTE. (1)
+
+ASISTENCIA PARA PROGRAMAS SOCIALES (1)
+
+Art. 14-A.- La Junta Directiva podrá acordar erogaciones que sean necesarias para el desarrollo de
+proyectos sociales que promuevan la enseñanza, deportes, recreaciones, bibliotecas y demás programas de
+ayuda a la comunidad. (1)
+
+CONSTITUCIÓN DE SERVIDUMBRES DE TRANSMISIÓN ELÉCTRICA (1)
+Art. 14-B.- El ENTE para el desarrollo de los proyectos de expansión, construcción de nuevas ampliaciones,
+refuerzos y mantenimiento de la red de transmisión de energía eléctrica y subestaciones que realice ETESAL,
+se encuentra legitimado activamente para seguir todos los procesos relacionados a la constitución de
+servidumbres de transmisión de energía eléctrica, cuando éstas no puedan constituirse por medio de
+contratación voluntaria, siguiendo el proceso a continuación: (1)
+a)
+
+El juez competente para conocer de los procesos de constitución de servidumbre de electroducto será
+el del domicilio del demandado o el del lugar donde se encuentre situado el inmueble objeto de la
+servidumbre. (1)
+
+b)
+
+La demanda deberá comprender: la relación del inmueble o inmuebles sobre los que deberá recaer la
+servidumbre, la porción sobre la cual habrá de ejercerse la servidumbre; identificación de los
+propietarios, poseedores u ocupantes, y de cualquier persona que tenga inscritos a su favor, derechos
+reales o personales que deban respetarse, con expresión de sus respectivos domicilios; copia de los
+planos, descripción técnica de la franja de afectación del inmueble objeto de la servidumbre; monto de
+la indemnización propuesta a pagar, la cual deberá comprender el valor de la franja del inmueble a
+ocupar; argumentos de hecho y de derecho en que se fundamenta la petición, así como, los
+documentos que la acrediten. (1)
+
+c)
+
+El Juez admitirá la demanda y ordenará el emplazamiento, dentro de los tres días hábiles de dicha
+admisión. En el auto de admisión de la demanda el Juez nombrará un perito autorizado por la
+Superintendencia del Sistema Financiero para que realice el valúo del área a afectarse por la
+servidumbre, determinando el monto de la indemnización a favor del propietario, valúo que deberá
+presentarse al tribunal dentro de los tres días hábiles posteriores a la aceptación y juramentación del
+cargo, plazo que podrá prorrogarse por igual tiempo por una sola ocasión, debiendo ser justificada
+dicha prórroga. (1)
+
+d)
+
+El Juez emplazará a los propietarios o poseedores y demás personas que señala el literal b) del
+presente artículo, o a sus legítimos representantes; y si hubieren ausentes, personas de quienes se
+ignoren su paradero, incapaces que carecieren de representantes legales, o se tratase de una sucesión
+que no haya sido aceptada ni repudiada, el Juez emplazará por medio de un aviso que se publicará
+por cuenta del ENTE por una sola vez en el Diario Oficial y tres en un periódico de circulación nacional
+y nombrará un curador especial inmediatamente después de la última publicación, para que los
+represente en el juicio, sin trámite alguno. (1)
+
+e)
+
+Los propietarios o poseedores y demás personas que señala el literal b) del presente artículo, o de sus
+legítimos representantes, tendrán un plazo de ocho días hábiles para contestar la demanda y aportar
+pruebas. (1)
+
+f)
+
+En caso de que la oposición no pudiera resolverse con los documentos aportados, el juez, a petición
+de al menos una de las partes, citará a audiencia de prueba, que deberá celebrarse dentro de los cinco
+días hábiles siguientes y a la que deberán acudir las partes con los medios probatorios de que intenten
+valerse. Cuando no se hubiera solicitado la celebración de la audiencia, o el juez no la hubiera
+considerado procedente, se resolverá sin más trámite sobre la oposición. Si se hubiera convocado la
+audiencia y no acudiera a ella el demandado, se le tendrá por desistido de la oposición. Si no
+compareciere el demandante, el Juez resolverá sin oírle sobre la oposición. Si comparecen ambas
+partes, se desarrollará la audiencia con arreglo a lo previsto para el proceso abreviado en el Código
+Procesal Civil y Mercantil, debiéndose dictar a continuación la sentencia que proceda en un plazo no
+mayor a cinco días hábiles. (1)
+
+g)
+
+La sentencia estimará o desestimará la pretensión del demandante, y en el primer caso la sentencia
+deberá contener; 1) las generales del constituyente; 2) descripción técnica del inmueble sujeto a la
+servidumbre, indicando su inscripción en el Registro de la Propiedad Raíz e Hipoteca, si la hubiere; 3)
+descripción técnica de la porción del inmueble sobre la cual se ejercerá la servidumbre
+correspondiente; y 4) el monto de la indemnización, que deberá ser consignado en la cuenta de Fondos
+Ajenos en Custodia, dentro de los tres días hábiles siguientes al de la fecha de notificación de la
+sentencia. (1)
+
+h)
+
+Notificada la sentencia definitiva que declare la constitución de la servidumbre, se inscribirá como título.
+Si pasados tres días hábiles desde la notificación de la sentencia no se permitiere al ENTE, por
+renuencia de los propietarios o poseedores de los inmuebles, el ejercicio del derecho real de
+servidumbre establecido, el Juez competente o un Juez de Paz que él comisione al efecto, dará
+posesión material al representante del ENTE con sólo la solicitud de este, aun cuando no se hubieren
+hecho las inscripciones correspondientes. (1)
+
+Art. 14-C.- El ENTE tendrá los derechos que a continuación se detallan sobre las servidumbres que se
+constituyan con ocasión a la presente Ley: (1)
+a)
+
+Desplegar líneas conductoras de electricidad aéreas o subterráneas, instalar o construir postes, torres,
+soportes, tuberías, transformadores y cualquier estructura, con el fin de transformar y transmitir la
+energía, incorporando la infraestructura de transmisión necesarias; (1)
+
+b)
+
+Acceder a los inmuebles afectados para la construcción, vigilancia, conservación, mantenimiento,
+modificación o reubicación de las estructuras señaladas en el literal anterior; (1)
+
+c)
+
+Ocupar el suelo o subsuelo de las franjas de servidumbres; (1)
+
+d)
+
+Remover obstáculos que se opongan a la construcción o mantenimiento de las líneas o atenten contra
+la seguridad de las mismas; (1)
+
+e)
+
+Ocupar provisionalmente inmuebles, cuando la urgencia o necesidades del servicio y de las actividades
+así lo requieran; (1)
+
+f)
+
+Cortar o podar los árboles o sus ramas que se encuentren próximas a los conductores, cables y
+estructuras que puedan ocasionar perjuicios al servicio; (1)
+
+g)
+
+Ocupar temporalmente los terrenos colindantes con el área afectada, que, a juicio del ENTE, sean
+indispensables para la ejecución y mantenimiento de obras o instalación y reparación de conductores
+eléctricos o de las subestaciones. La ocupación temporal, en ningún caso podrá exceder de dos meses,
+que pueden ser prorrogables; y, (1)
+
+h)
+
+Otras que se determinen según la necesidad. (1)
+
+Art. 14-D.- Los propietarios, poseedores u ocupantes de los inmuebles sobre los que se haya constituido
+servidumbres de las que dispone esta ley, estarán sujetos a las siguientes limitaciones: (1)
+a)
+
+No podrán realizar quema de rastrojos o cualquier tipo de maleza; (1)
+
+b)
+
+No podrán edificar construcciones de vivienda urbana, rural o de cualquier tipo bajo la servidumbre de
+electroducto; (1)
+
+c)
+
+No podrán laborar en la porción que se ejerza la servidumbre que por su naturaleza perjudique su
+natural ejercicio, dicha constitución no impedirá a los propietarios, poseedores u ocupantes del
+inmueble utilizarlo o ingresar a la franja de servidumbre, siempre y cuando sea motivado por obras
+necesarias; (1)
+
+d)
+
+No podrán realizar actos, por si o por terceros, que impidan u obstaculicen al ENTE el ejercicio de sus
+derechos o pongan en peligro la seguridad del electroducto, estructuras, subestaciones y otras
+servidumbres. (1)
+
+REGLAMENTO
+Art. 15.- El Presidente de la República, emitirá el Reglamento General que desarrolle el contenido de esta
+Ley.
+
+RÉGIMEN ESPECIAL
+Art. 16.- A partir de la vigencia de la presente Ley y no obstante lo dispuesto en el Código de Comercio,
+atendiendo a los fines de este cuerpo legal, el ENTE queda facultado para ser propietario de la totalidad de las
+acciones de ETESAL que ha adquirido en cumplimiento de esta Ley.
+En lo demás, a las sociedades en las cuales el ENTE sea su titular, se les continuará aplicando el Código
+de Comercio.
+
+OBLIGACIÓN DE PRESTAR COLABORACIÓN
+Art. 17.- Todas las entidades públicas o privadas están obligadas a brindar colaboración prioritaria y
+especial, en los requerimientos que formule el ENTE; en ese sentido, las peticiones que formule deberán de ser
+atendidas con la celeridad, prontitud y prioridad del caso, a fin de garantizar el cumplimiento efectivo y oportuno
+en la ejecución de sus fines.
+
+CARÁCTER ESPECIAL DE LA LEY
+Art. 18.- La presente Ley es de carácter especial y prevalecerá sobre cualquier disposición que la contraríe,
+en consecuencia, la derogatoria o modificación de cualquiera de las disposiciones de la presente Ley deberá
+realizarse en forma expresa.
+
+CAPÍTULO VII
+VIGENCIA
+
+Art. 19.- El presente decreto entrará en vigencia ocho días después de su publicación en el Diario Oficial.
+
+DADO EN EL SALÓN AZUL DEL PALACIO LEGISLATIVO: San Salvador, a los veintiún días del mes de
+febrero del año dos mil veintitrés.
+ERNESTO ALFREDO CASTRO ALDANA,
+PRESIDENTE.
+SUECY BEVERLEY CALLEJAS ESTRADA,
+PRIMERA VICEPRESIDENTA.
+RODRIGO JAVIER AYALA CLAROS,
+SEGUNDO VICEPRESIDENTE.
+
+GUILLERMO ANTONIO GALLEGOS NAVARRETE,
+TERCER VICEPRESIDENTE.
+ELISA MARCELA ROSALES RAMÍREZ,
+PRIMERA SECRETARIA.
+NUMAN POMPILIO SALGADO GARCÍA,
+SEGUNDO SECRETARIO.
+REYNALDO ANTONIO LÓPEZ CARDOZA,
+TERCER SECRETARIO.
+REINALDO ALCIDES CARBALLO CARBALLO,
+CUARTO SECRETARIO.
+
+CASA PRESIDENCIAL: San Salvador, a los veintidós días del mes de febrero de dos mil veintitrés.
+PUBLÍQUESE,
+FÉLIX ULLOA h.,
+Vicepresidente de la República,
+Encargado del Despacho Presidencial.
+MARÍA LUISA HAYEM BREVÉ,
+Ministra de Economía.
+
+REFORMAS:
+(1) Decreto Legislativo No. 767 de fecha 20 de junio de 2023, publicado en el Diario Oficial No. 133, Tomo 440
+de fecha 18 de julio de 2023.
+
+
