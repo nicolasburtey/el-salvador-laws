@@ -9,23 +9,15 @@
   const drawerBody = document.getElementById("drawer-body");
   const toastEl = document.getElementById("toast");
 
-  const KIND_LABELS = {
-    danglingRef: "Dangling Ref",
-    refToDerogated: "Ref to Derogated",
-    articleGap: "Article Gap",
-    subdivisionGap: "Subdivision Gap",
-    duplicateArticle: "Duplicate Article",
-    preDollarizationFigure: "Pre-Dollarization (SVC)",
-    supersededLawRef: "Superseded Statute",
-    staleInstitution: "Stale Institution",
-  };
+  const I18N = window.ES_LAW_I18N;
+  const t = (k, vars) => I18N.t(k, vars);
 
-  const VERDICT_META = {
-    confirmed_genuine: { label: "Confirmed Genuine", cls: "badge-red" },
-    official_compilation_defect: { label: "Official PDF Defect", cls: "badge-amber" },
-    multi_section_or_bundle: { label: "Multi-Section / Bundle", cls: "badge-purple" },
-    parser_artifact: { label: "Parser Artifact", cls: "badge-slate" },
-    outdated_flag: { label: "Outdated Provision", cls: "badge-amber" },
+  const VERDICT_CLS = {
+    confirmed_genuine: "badge-red",
+    official_compilation_defect: "badge-amber",
+    multi_section_or_bundle: "badge-purple",
+    parser_artifact: "badge-slate",
+    outdated_flag: "badge-amber",
   };
 
   const KIND_BADGE_CLS = {
@@ -144,14 +136,59 @@
   }
 
   function badgeVerdict(verdict) {
-    const m = VERDICT_META[verdict] || { label: verdict || "Unknown", cls: "badge-slate" };
-    return `<span class="badge ${m.cls}">${esc(m.label)}</span>`;
+    const cls = VERDICT_CLS[verdict] || "badge-slate";
+    return `<span class="badge ${cls}">${esc(I18N.verdictLabel(verdict))}</span>`;
   }
 
   function badgeKind(kind) {
-    const label = KIND_LABELS[kind] || kind;
     const cls = KIND_BADGE_CLS[kind] || "badge-slate";
-    return `<span class="badge ${cls}">${esc(label)}</span>`;
+    return `<span class="badge ${cls}">${esc(I18N.kindLabel(kind))}</span>`;
+  }
+
+  /* -------------------- Language Selector -------------------- */
+  function applyShellTranslations() {
+    document.title = t("pageTitle");
+    const setHtml = (id, key) => { const el = document.getElementById(id); if (el) el.innerHTML = t(key); };
+    const setText = (id, key) => { const el = document.getElementById(id); if (el) el.textContent = t(key); };
+    setText("brand-title", "brandTitle");
+    setHtml("brand-sub", "brandSub");
+    setText("nav-lbl-overview", "navOverview");
+    setText("nav-lbl-faults", "navFaults");
+    setText("nav-lbl-semantics", "navSemantics");
+    setText("nav-lbl-overlaps", "navOverlaps");
+    setText("nav-lbl-statutes", "navStatutes");
+    setText("trust-badge", "trustBadge");
+    setHtml("trust-jobs", "trustJobs");
+    setHtml("trust-sorry", "trustSorry");
+    setHtml("trust-native", "trustNative");
+    setHtml("trust-axioms", "trustAxioms");
+    setHtml("trust-sources", "trustSources");
+    setHtml("footer-desc", "footerDesc");
+    setText("footer-banking", "footerBanking");
+    setText("footer-national", "footerNational");
+    setText("footer-source", "footerSource");
+    setText("drawer-prev", "prevBtn");
+    setText("drawer-next", "nextBtn");
+
+    const cur = I18N.getLang();
+    document.querySelectorAll(".lang-opt").forEach((btn) => {
+      const active = btn.dataset.lang === cur;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  function initLang() {
+    applyShellTranslations();
+    document.querySelectorAll(".lang-opt").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.lang === I18N.getLang()) return;
+        const wasDrawerIdx = drawer.classList.contains("open") ? state.activeFaultIdx : -1;
+        I18N.setLang(btn.dataset.lang);
+        applyShellTranslations();
+        renderRoute(wasDrawerIdx);
+      });
+    });
   }
 
   /* -------------------- Theme Toggle -------------------- */
@@ -235,103 +272,108 @@
       })
       .sort((a, b) => b.total - a.total);
 
-    const spotlights = [
+    const spotlightsRaw = [
       {
-        badge: `<span class="badge badge-red">Critical · 2025 Tax Cliff (D.L. 293)</span>`,
+        badgeCls: "badge-red",
+        badge: "Critical · 2025 Tax Cliff (D.L. 293)",
         title: "Earning $0.01 More in LIR Art. 37 Costs $212.12–$253.60 in Tax!",
         desc: "April 2025 D.L. 293 raised the personal exemption to $6,600 but forgot to adjust Tramo II & III fixed quotas — proved non-monotonic in exact USD cents (plus a Lean-proved fix!).",
         foot: "Try live 2025 Tax Cliff simulator →",
         action: () => navigate("semantics", { pg: "tax_cliff" }),
       },
       {
-        badge: `<span class="badge badge-red">Critical · Penal Code Art. 66</span>`,
+        badgeCls: "badge-red",
+        badge: "Critical · Penal Code Art. 66",
         title: "Empty Sentencing Intervals [min, max/2] on 68 Live Crimes (+10 Even for Necessary Accomplices!)",
         desc: "For Peculado (12–15 yr), Hurto (6–8 yr), and 66 other live offenses, Código Penal Art. 66 mandates impossible empty intervals like [12 yr, 10 yr] = ∅ — plus 2026 Reform (90) perpetual gaps.",
         foot: "Test Penal Art. 66 interval checker →",
         action: () => navigate("semantics", { pg: "penal_art66" }),
       },
       {
-        badge: `<span class="badge badge-red">Hohfeldian · Crypto (Jan 2025 Reform)</span>`,
+        badgeCls: "badge-red",
+        badge: "Hohfeldian · Crypto (Jan 2025 Reform)",
         title: "Internal Hohfeldian Contradiction in Reformed Ley Bitcoin Art. 1 & Broken Art. 14 → Art. 8",
         desc: "D.L. 199 (Jan 2025) pairs 'poder liberatorio ilimitado' (Power) with 'aceptación voluntaria' (Immunity) in one sentence, leaves Art. 13 contradicting Art. 7, and leaves Art. 14 citing repealed Art. 8.",
         foot: "Inspect 4 Crypto Hohfeld proofs →",
         action: () => navigate("semantics", { suite: "crypto" }),
       },
       {
-        badge: `<span class="badge badge-red">Critical · Banking Logic</span>`,
+        badgeCls: "badge-red",
+        badge: "Critical · Banking Logic",
         title: "Mathematically Vacuous Bank Recovery Trigger (LESFGD Art. 18)",
         desc: "Compares REQUIRED capital (instead of ACTUAL capital) against the legal minimum — proved impossible to trigger for every bank in the universe.",
         foot: "Try live solvency simulator →",
         action: () => navigate("semantics", { pg: "banking_solvency" }),
       },
       {
-        badge: `<span class="badge badge-red">Verified Live · Bill Linter</span>`,
+        badgeCls: "badge-red",
+        badge: "Verified Live · Bill Linter",
         title: "March 2026 Repeal of Ley de Bancos Art. 10 Broke 4 Live Citations",
         desc: "Our Lean 4 bill linter flagged 4 broken references across LB & LBCSAC — which CENDOC's live 2026 consolidated PDF later confirmed occurred in reality.",
         foot: "Open interactive bill linter →",
         action: () => navigate("semantics", { pg: "bill_lint" }),
       },
       {
-        badge: `<span class="badge badge-purple">Hohfeldian · Labor & Constitution</span>`,
+        badgeCls: "badge-purple",
+        badge: "Hohfeldian · Labor & Constitution",
         title: "Constitución Art. 38(6) vs. Código de Trabajo Art. 169 (Fuerza Mayor Overtime)",
         desc: "Formal Hohfeldian ClaimRight-vs-Privilege proof showing Art. 169 strips the constitutionally guaranteed overtime surcharge — plus Labor × Crypto BTC wage immunity.",
         foot: "Inspect 4 Labor Hohfeld proofs →",
         action: () => navigate("semantics", { suite: "labor" }),
       },
     ];
+    const spotlights = spotlightsRaw.map((s, idx) => I18N.spotlightText(idx, s));
 
     root.innerHTML = `
       <div class="section-header">
         <div>
-          <h1 class="section-title">Formal Verification of El Salvador's National Statutory Corpus</h1>
-          <p class="section-desc">
-            Every live (<em>Vigente</em>) law published by El Salvador's Supreme Court CENDOC, SSF, and Legislative Assembly — parsed into Lean 4.35.0, machine-checked for structural soundness, second-read against official PDFs, and audited for Hohfeldian semantic conflicts.
-          </p>
+          <h1 class="section-title">${t("ovTitle")}</h1>
+          <p class="section-desc">${t("ovDesc")}</p>
         </div>
         <div class="chip-row">
-          <button class="btn" id="cta-browse-faults">Explore 206 Confirmed Faults →</button>
-          <button class="btn-ghost" id="cta-playgrounds">Interactive Proof Playgrounds</button>
+          <button class="btn" id="cta-browse-faults">${esc(t("ctaFaults"))}</button>
+          <button class="btn-ghost" id="cta-playgrounds">${esc(t("ctaPlaygrounds"))}</button>
         </div>
       </div>
 
       <section class="kpi-grid">
         <div class="kpi-card" data-go="statutes">
-          <div class="kpi-label">Vigente Statutes Modeled</div>
+          <div class="kpi-label">${esc(t("kpiStatutes"))}</div>
           <div class="kpi-value accent">${fmtNum(k.statutes_modeled)}</div>
-          <div class="kpi-sub">Across all ${k.domains} legal domains (${fmtNum(k.articles)} articles)</div>
+          <div class="kpi-sub">${esc(t("kpiStatutesSub", { domains: k.domains, articles: fmtNum(k.articles) }))}</div>
         </div>
         <div class="kpi-card" data-go="faults-genuine">
-          <div class="kpi-label">Confirmed Genuine Faults</div>
+          <div class="kpi-label">${esc(t("kpiGenuine"))}</div>
           <div class="kpi-value danger">${fmtNum(k.confirmed_genuine)}</div>
-          <div class="kpi-sub">Second-read from ${fmtNum(k.mechanical_faults_proved)} kernel-proved faults</div>
+          <div class="kpi-sub">${esc(t("kpiGenuineSub", { proved: fmtNum(k.mechanical_faults_proved) }))}</div>
         </div>
         <div class="kpi-card" data-go="faults-proved">
-          <div class="kpi-label">Sound Cross-Refs Proved</div>
+          <div class="kpi-label">${esc(t("kpiValidRefs"))}</div>
           <div class="kpi-value success">${fmtNum(k.valid_refs_proved)}</div>
-          <div class="kpi-sub">+ ${fmtNum(k.banking_valid_refs)} in Banking deep-dive suite</div>
+          <div class="kpi-sub">${esc(t("kpiValidRefsSub", { banking: fmtNum(k.banking_valid_refs) }))}</div>
         </div>
         <div class="kpi-card" data-go="semantics">
-          <div class="kpi-label">Formal Semantic Theorems</div>
+          <div class="kpi-label">${esc(t("kpiTheorems"))}</div>
           <div class="kpi-value accent">${fmtNum(k.formal_theorems)}</div>
-          <div class="kpi-sub">Crypto, Tax, Penal, Labor, Banking &amp; National</div>
+          <div class="kpi-sub">${esc(t("kpiTheoremsSub"))}</div>
         </div>
         <div class="kpi-card" data-go="overlaps">
-          <div class="kpi-label">Overlapping Legal Terms</div>
+          <div class="kpi-label">${esc(t("kpiOverlaps"))}</div>
           <div class="kpi-value">${fmtNum(k.overlapping_terms)}</div>
-          <div class="kpi-sub">From ${fmtNum(k.definitions_extracted)} statutory definitions</div>
+          <div class="kpi-sub">${esc(t("kpiOverlapsSub", { defs: fmtNum(k.definitions_extracted) }))}</div>
         </div>
         <div class="kpi-card" data-go="faults-outdated">
-          <div class="kpi-label">Outdated Provisions Flagged</div>
+          <div class="kpi-label">${esc(t("kpiOutdated"))}</div>
           <div class="kpi-value">${fmtNum(k.outdated_flagged)}</div>
-          <div class="kpi-sub">${fmtNum(ov.outdated_by_kind.preDollarizationFigure)} still denominated in colones (SVC)</div>
+          <div class="kpi-sub">${esc(t("kpiOutdatedSub", { svc: fmtNum(ov.outdated_by_kind.preDollarizationFigure) }))}</div>
         </div>
       </section>
 
-      <h2 class="card-title" style="margin-bottom:10px;font-size:18px;">Flagship Discoveries</h2>
+      <h2 class="card-title" style="margin-bottom:10px;font-size:18px;">${esc(t("flagshipHeading"))}</h2>
       <section class="spotlight-grid" id="spotlight-grid">
         ${spotlights.map((s, i) => `
           <article class="spotlight-card" data-spot="${i}">
-            <div>${s.badge}</div>
+            <div><span class="badge ${s.badgeCls}">${esc(s.badge)}</span></div>
             <div class="spotlight-title">${esc(s.title)}</div>
             <p class="spotlight-desc">${esc(s.desc)}</p>
             <div class="spotlight-foot"><span>${esc(s.foot)}</span></div>
@@ -341,11 +383,11 @@
 
       <section class="two-col">
         <div class="card card-pad">
-          <h2 class="card-title">Confirmed Genuine Faults by Legal Domain (30 of 33 Domains)</h2>
-          <p class="card-subtitle">Click any legal domain bar to filter the Fault Explorer directly to its confirmed statutory defects.</p>
+          <h2 class="card-title">${esc(t("domainsTitle"))}</h2>
+          <p class="card-subtitle">${esc(t("domainsSub"))}</p>
           <div class="bar-list">
             ${domainEntries.map(([dom, count]) => `
-              <div class="bar-row" data-domain="${esc(dom)}" title="View ${count} confirmed genuine faults in ${esc(dom)}">
+              <div class="bar-row" data-domain="${esc(dom)}">
                 <div class="bar-label">${esc(dom)}</div>
                 <div class="bar-track"><div class="bar-fill" style="width:${(count / maxDom * 100).toFixed(1)}%"></div></div>
                 <div class="bar-val">${count}</div>
@@ -355,8 +397,8 @@
         </div>
 
         <div class="card card-pad">
-          <h2 class="card-title">Second-Reading Triage of All 532 Proved Faults</h2>
-          <p class="card-subtitle">Every kernel-proved structural fault was audited against its raw official CENDOC PDF to separate true statutory errors from compilation or omnibus quirks.</p>
+          <h2 class="card-title">${esc(t("triageTitle"))}</h2>
+          <p class="card-subtitle">${esc(t("triageSub"))}</p>
           <div class="stacked-group">
             ${kindEntries.map(({ kind, counts, total }) => {
               const g = counts.confirmed_genuine || 0;
@@ -366,10 +408,10 @@
               return `
                 <div>
                   <div class="stacked-item-head">
-                    <strong>${esc(KIND_LABELS[kind] || kind)}</strong>
-                    <span><strong>${g}</strong> genuine / ${total} proved</span>
+                    <strong>${esc(I18N.kindLabel(kind))}</strong>
+                    <span>${t("genuineOfProved", { g, t: total })}</span>
                   </div>
-                  <div class="stacked-bar" title="Genuine: ${g}, Compilation: ${c}, Bundle: ${b}, Parser: ${p}">
+                  <div class="stacked-bar">
                     ${g ? `<div class="seg-genuine" style="width:${(g/total*100).toFixed(1)}%"></div>` : ""}
                     ${c ? `<div class="seg-compilation" style="width:${(c/total*100).toFixed(1)}%"></div>` : ""}
                     ${b ? `<div class="seg-bundle" style="width:${(b/total*100).toFixed(1)}%"></div>` : ""}
@@ -380,10 +422,10 @@
             }).join("")}
           </div>
           <div class="legend">
-            <span class="legend-item"><span class="dot seg-genuine"></span> Confirmed Genuine (${k.confirmed_genuine})</span>
-            <span class="legend-item"><span class="dot seg-compilation"></span> Official PDF Defect (${k.official_compilation_defect})</span>
-            <span class="legend-item"><span class="dot seg-bundle"></span> Multi-Section / Bundle (${k.multi_section_or_bundle})</span>
-            <span class="legend-item"><span class="dot seg-parser"></span> Parser Artifact (${k.parser_artifact})</span>
+            <span class="legend-item"><span class="dot seg-genuine"></span> ${esc(t("legGenuine", { n: k.confirmed_genuine }))}</span>
+            <span class="legend-item"><span class="dot seg-compilation"></span> ${esc(t("legCompilation", { n: k.official_compilation_defect }))}</span>
+            <span class="legend-item"><span class="dot seg-bundle"></span> ${esc(t("legBundle", { n: k.multi_section_or_bundle }))}</span>
+            <span class="legend-item"><span class="dot seg-parser"></span> ${esc(t("legParser", { n: k.parser_artifact }))}</span>
           </div>
         </div>
       </section>
@@ -477,22 +519,20 @@
     const pageRows = list.slice(startIdx, startIdx + state.faultPageSize);
 
     const scopes = [
-      { id: "genuine", label: "Confirmed Genuine", count: "206" },
-      { id: "proved", label: "All Proved National", count: "532" },
-      { id: "compilation", label: "Official PDF Defects", count: "115" },
-      { id: "banking", label: "Banking Deep-Dive", count: "123" },
-      { id: "outdated", label: "Outdated National", count: "769" },
+      { id: "genuine", label: t("scopeGenuine"), count: "206" },
+      { id: "proved", label: t("scopeProved"), count: "532" },
+      { id: "compilation", label: t("scopeCompilation"), count: "115" },
+      { id: "banking", label: t("scopeBanking"), count: "123" },
+      { id: "outdated", label: t("scopeOutdated"), count: "769" },
     ];
 
     root.innerHTML = `
       <div class="section-header">
         <div>
-          <h1 class="section-title">Fault Explorer</h1>
-          <p class="section-desc">
-            Click any row to inspect the verbatim statutory excerpt, second-reading audit note, official PDF link, and machine-checked Lean 4 proof (<code>:= by decide</code>). Press <kbd>/</kbd> to search, <kbd>↑</kbd>/<kbd>↓</kbd> to step through proofs.
-          </p>
+          <h1 class="section-title">${esc(t("feTitle"))}</h1>
+          <p class="section-desc">${t("feDesc")}</p>
         </div>
-        <button class="btn-ghost" id="btn-export-csv">↓ Export Filtered CSV (${fmtNum(list.length)})</button>
+        <button class="btn-ghost" id="btn-export-csv">${esc(t("exportCsv", { n: fmtNum(list.length) }))}</button>
       </div>
 
       <div class="scope-tabs">
@@ -504,42 +544,42 @@
       </div>
 
       <div class="filter-bar">
-        <input type="search" id="fault-search" class="input search-input" placeholder="Search statute title, SV_ code, article #, quote, or note… (press /)" value="${esc(state.faultSearch)}" />
-        <select id="fault-materia" class="select" aria-label="Filter by legal domain">
-          <option value="">All Domains (${materias.length})</option>
+        <input type="search" id="fault-search" class="input search-input" placeholder="${esc(t("searchFaultsPh"))}" value="${esc(state.faultSearch)}" />
+        <select id="fault-materia" class="select">
+          <option value="">${esc(t("allDomains", { n: materias.length }))}</option>
           ${materias.map((m) => `<option value="${esc(m)}" ${state.faultMateria === m ? "selected" : ""}>${esc(m)}</option>`).join("")}
         </select>
-        <select id="fault-kind" class="select" aria-label="Filter by fault kind">
-          <option value="">All Fault Kinds</option>
-          ${kinds.map((k) => `<option value="${esc(k)}" ${state.faultKind === k ? "selected" : ""}>${esc(KIND_LABELS[k] || k)}</option>`).join("")}
+        <select id="fault-kind" class="select">
+          <option value="">${esc(t("allKinds"))}</option>
+          ${kinds.map((k) => `<option value="${esc(k)}" ${state.faultKind === k ? "selected" : ""}>${esc(I18N.kindLabel(k))}</option>`).join("")}
         </select>
         ${verdicts.length > 1 ? `
-          <select id="fault-verdict" class="select" aria-label="Filter by triage verdict">
-            <option value="">All Verdicts</option>
-            ${verdicts.map((v) => `<option value="${esc(v)}" ${state.faultVerdict === v ? "selected" : ""}>${esc((VERDICT_META[v] && VERDICT_META[v].label) || v)}</option>`).join("")}
+          <select id="fault-verdict" class="select">
+            <option value="">${esc(t("allVerdicts"))}</option>
+            ${verdicts.map((v) => `<option value="${esc(v)}" ${state.faultVerdict === v ? "selected" : ""}>${esc(I18N.verdictLabel(v))}</option>`).join("")}
           </select>
         ` : ""}
-        <select id="fault-sort" class="select" aria-label="Sort faults">
-          <option value="materia" ${state.faultSort === "materia" ? "selected" : ""}>Sort: Domain</option>
-          <option value="law" ${state.faultSort === "law" ? "selected" : ""}>Sort: Statute A–Z</option>
-          <option value="kind" ${state.faultSort === "kind" ? "selected" : ""}>Sort: Fault Kind</option>
-          <option value="art" ${state.faultSort === "art" ? "selected" : ""}>Sort: Article #</option>
+        <select id="fault-sort" class="select">
+          <option value="materia" ${state.faultSort === "materia" ? "selected" : ""}>${esc(t("sortDomain"))}</option>
+          <option value="law" ${state.faultSort === "law" ? "selected" : ""}>${esc(t("sortLaw"))}</option>
+          <option value="kind" ${state.faultSort === "kind" ? "selected" : ""}>${esc(t("sortKind"))}</option>
+          <option value="art" ${state.faultSort === "art" ? "selected" : ""}>${esc(t("sortArt"))}</option>
         </select>
         ${(state.faultSearch || state.faultMateria || state.faultKind || state.faultVerdict) ? `
-          <button class="btn-ghost btn-sm" id="fault-reset">Reset</button>
+          <button class="btn-ghost btn-sm" id="fault-reset">${esc(t("resetBtn"))}</button>
         ` : ""}
       </div>
 
       <div class="table-wrap">
-        ${pageRows.length === 0 ? `<div class="empty-state">No faults match the current filters.</div>` : `
+        ${pageRows.length === 0 ? `<div class="empty-state">${esc(t("noFaults"))}</div>` : `
           <table class="data-table">
             <thead>
               <tr>
-                <th>Statute &amp; Article</th>
-                <th>Domain</th>
-                <th>Kind</th>
-                <th>Triage Verdict</th>
-                <th>Finding &amp; Excerpt</th>
+                <th>${esc(t("colStatuteArt"))}</th>
+                <th>${esc(t("colDomain"))}</th>
+                <th>${esc(t("colKind"))}</th>
+                <th>${esc(t("colVerdict"))}</th>
+                <th>${esc(t("colFinding"))}</th>
               </tr>
             </thead>
             <tbody>
@@ -564,11 +604,11 @@
             </tbody>
           </table>
           <div class="pagination">
-            <div>Showing <strong>${startIdx + 1}–${Math.min(startIdx + state.faultPageSize, list.length)}</strong> of <strong>${fmtNum(list.length)}</strong> faults</div>
+            <div>${t("showingFaults", { a: startIdx + 1, b: Math.min(startIdx + state.faultPageSize, list.length), total: fmtNum(list.length) })}</div>
             <div class="chip-row">
-              <button class="btn-ghost btn-sm" id="pg-prev" ${state.faultPage <= 1 ? "disabled" : ""}>← Prev</button>
-              <span>Page ${state.faultPage} / ${totalPages}</span>
-              <button class="btn-ghost btn-sm" id="pg-next" ${state.faultPage >= totalPages ? "disabled" : ""}>Next →</button>
+              <button class="btn-ghost btn-sm" id="pg-prev" ${state.faultPage <= 1 ? "disabled" : ""}>${esc(t("pagePrev"))}</button>
+              <span>${esc(t("pageLabel", { page: state.faultPage, total: totalPages }))}</span>
+              <button class="btn-ghost btn-sm" id="pg-next" ${state.faultPage >= totalPages ? "disabled" : ""}>${esc(t("pageNext"))}</button>
             </div>
           </div>
         `}
@@ -652,7 +692,7 @@
     a.download = `el-salvador-laws-${state.faultScope}-faults.csv`;
     a.click();
     URL.revokeObjectURL(url);
-    showToast(`Exported ${rows.length} faults to CSV`);
+    showToast(t("exportedCsvToast", { n: rows.length }));
   }
 
   function openFaultDrawer(idx) {
@@ -664,7 +704,7 @@
     drawerBadges.innerHTML = `
       ${badgeVerdict(f.verdict)}
       ${badgeKind(f.kind)}
-      ${f.proved ? `<span class="badge badge-green">✓ Lean 4 Kernel Proved</span>` : `<span class="badge badge-slate">Heuristic Audit</span>`}
+      ${f.proved ? `<span class="badge badge-green">${esc(t("leanProvedBadge"))}</span>` : `<span class="badge badge-slate">${esc(t("heuristicBadge"))}</span>`}
     `;
 
     const shareUrl = `${location.origin}${location.pathname}#faults?scope=${encodeURIComponent(state.faultScope)}&id=${encodeURIComponent(f.id)}`;
@@ -678,38 +718,38 @@
       </div>
 
       <div class="drawer-kv">
-        <div><div class="drawer-kv-label">Domain</div><div class="drawer-kv-val">${esc(f.materia)}</div></div>
-        <div><div class="drawer-kv-label">Article</div><div class="drawer-kv-val">Art. ${esc(f.art_num)}</div></div>
-        <div><div class="drawer-kv-label">Official Date / Decree</div><div class="drawer-kv-val">${esc(f.fecha_do || f.decreto || "Official Vigente")}</div></div>
-        <div><div class="drawer-kv-label">Family</div><div class="drawer-kv-val">${esc(f.family)}</div></div>
+        <div><div class="drawer-kv-label">${esc(t("kvDomain"))}</div><div class="drawer-kv-val">${esc(f.materia)}</div></div>
+        <div><div class="drawer-kv-label">${esc(t("kvArticle"))}</div><div class="drawer-kv-val">Art. ${esc(f.art_num)}</div></div>
+        <div><div class="drawer-kv-label">${esc(t("kvDate"))}</div><div class="drawer-kv-val">${esc(f.fecha_do || f.decreto || "Vigente")}</div></div>
+        <div><div class="drawer-kv-label">${esc(t("kvFamily"))}</div><div class="drawer-kv-val">${esc(f.family)}</div></div>
       </div>
 
       <div class="drawer-box">
-        <div class="drawer-box-title"><span>Summary</span></div>
+        <div class="drawer-box-title"><span>${esc(t("boxSummary"))}</span></div>
         <div style="font-weight:600;margin-bottom:6px;">${esc(f.note)}</div>
-        ${f.reason ? `<div style="font-size:13px;color:var(--text-secondary);"><strong>Second-Reading Triage:</strong> ${esc(f.reason)}</div>` : ""}
+        ${f.reason ? `<div style="font-size:13px;color:var(--text-secondary);"><strong>${esc(t("triageLabel"))}</strong> ${esc(f.reason)}</div>` : ""}
       </div>
 
       <div class="drawer-box">
-        <div class="drawer-box-title"><span>Verbatim Official Text Evidence</span></div>
+        <div class="drawer-box-title"><span>${esc(t("boxEvidence"))}</span></div>
         <p class="drawer-quote">“${esc(f.raw_evidence || f.words)}”</p>
       </div>
 
       ${f.lean ? `
         <div>
           <div class="drawer-box-title">
-            <span>Machine-Checked Lean 4 Proof (<code>${esc(f.lean.file)}:${f.lean.start_line}</code>)</span>
-            <button class="btn-ghost btn-sm" id="btn-copy-lean">Copy Lean</button>
+            <span>${esc(t("boxLeanProof"))} (<code>${esc(f.lean.file)}:${f.lean.start_line}</code>)</span>
+            <button class="btn-ghost btn-sm" id="btn-copy-lean">${esc(t("copyLean"))}</button>
           </div>
           <pre class="lean-code">${highlightLean(f.lean.snippet)}</pre>
         </div>
       ` : ""}
 
       <div class="drawer-actions">
-        ${f.lean ? `<a class="btn" href="${esc(f.lean.github_url)}" target="_blank" rel="noopener">View Lean Proof on GitHub ↗</a>` : ""}
-        ${f.pdf_url ? `<a class="btn-ghost" href="${esc(f.pdf_url)}" target="_blank" rel="noopener">Open Official PDF ↗</a>` : ""}
-        ${f.statute_lean_url ? `<a class="btn-ghost" href="${esc(f.statute_lean_url)}" target="_blank" rel="noopener">Lean Statute Module ↗</a>` : ""}
-        <button class="btn-ghost" id="btn-copy-link">Copy Permalink</button>
+        ${f.lean ? `<a class="btn" href="${esc(f.lean.github_url)}" target="_blank" rel="noopener">${esc(t("viewGithub"))}</a>` : ""}
+        ${f.pdf_url ? `<a class="btn-ghost" href="${esc(f.pdf_url)}" target="_blank" rel="noopener">${esc(t("openPdf"))}</a>` : ""}
+        ${f.statute_lean_url ? `<a class="btn-ghost" href="${esc(f.statute_lean_url)}" target="_blank" rel="noopener">${esc(t("leanModule"))}</a>` : ""}
+        <button class="btn-ghost" id="btn-copy-link">${esc(t("copyPermalink"))}</button>
       </div>
     `;
 
@@ -720,12 +760,12 @@
     if (copyLean) {
       copyLean.addEventListener("click", () => {
         navigator.clipboard?.writeText(f.lean.snippet);
-        showToast("Copied Lean 4 proof to clipboard");
+        showToast(t("copiedLean"));
       });
     }
     document.getElementById("btn-copy-link").addEventListener("click", () => {
       navigator.clipboard?.writeText(shareUrl);
-      showToast("Copied shareable fault link");
+      showToast(t("copiedLink"));
     });
 
     drawerBackdrop.hidden = false;
@@ -760,32 +800,34 @@
     const levDominates = (12 * rwa <= 7 * pas);
 
     return `
-      <h3 class="card-title">Live Formal Evaluation</h3>
+      <h3 class="card-title">${esc(t("pgBankOutTitle"))}</h3>
       <div class="drawer-box" style="margin-bottom:10px;">
-        <div class="drawer-box-title"><span>LESFGD Art. 18(a)(i) Literal Text (Vacuous!)</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgBankVacTitle"))}</span></div>
         <div style="font-size:13px;">
-          <code>requiredFP = $${commReq}M</code> → Ratio <code>${(commReq / rwa * 100).toFixed(1)}% &lt; 12%</code> is
-          <strong style="color:var(--red);">${literalTrigger ? "TRUE" : "FALSE (NEVER TRIGGERS!)"}</strong>
+          <code>requiredFP = $${commReq}M</code> → Ratio <code>${(commReq / rwa * 100).toFixed(1)}% &lt; 12%</code>:
+          <strong style="color:var(--red);">${literalTrigger ? "TRUE" : (I18N.getLang() === "es" ? "FALSO (¡JAMÁS SE ACTIVA!)" : "FALSE (NEVER TRIGGERS!)")}</strong>
         </div>
-        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">
-          Proved for all natural numbers in <code>lesfgd_art18_a_i_vacuous</code>. Even if actual capital drops to $5M, comparing <em>required</em> capital to the minimum can never fire!
-        </div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">${t("pgBankVacNote")}</div>
       </div>
       <div class="drawer-box" style="margin-bottom:10px;">
-        <div class="drawer-box-title"><span>Corrected Intended Rule (Actual FP)</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgBankFixTitle"))}</span></div>
         <div style="font-size:13px;">
           <code>actualFP = $${fp}M</code> → Ratio <code>${rwaPct.toFixed(1)}% &lt; 12%</code>:
-          ${intendedTrigger ? `<span class="badge badge-red">⚠ RECOVERY TRIGGER FIRES</span>` : `<span class="badge badge-green">✓ Above 12% Threshold</span>`}
+          ${intendedTrigger
+            ? `<span class="badge badge-red">${I18N.getLang() === "es" ? "⚠ SE ACTIVA RECUPERACIÓN" : "⚠ RECOVERY TRIGGER FIRES"}</span>`
+            : `<span class="badge badge-green">${I18N.getLang() === "es" ? "✓ Sobre el umbral del 12%" : "✓ Above 12% Threshold"}</span>`}
         </div>
       </div>
       <div class="drawer-box">
-        <div class="drawer-box-title"><span>Regime Comparison</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgBankRegTitle"))}</span></div>
         <div class="chip-row" style="margin-bottom:6px;">
-          <span class="badge ${commSolvent ? "badge-green" : "badge-red"}">LB Art. 41 Commercial (12%): ${commSolvent ? "SOLVENT" : "FAILS"}</span>
-          <span class="badge ${invSolvent ? "badge-green" : "badge-red"}">LBI Art. 24 Investment (8%, $50M): ${invSolvent ? "SOLVENT" : "FAILS"}</span>
+          <span class="badge ${commSolvent ? "badge-green" : "badge-red"}">LB Art. 41 (12%): ${commSolvent ? (I18N.getLang() === "es" ? "SOLVENTE" : "SOLVENT") : (I18N.getLang() === "es" ? "INCUMPLE" : "FAILS")}</span>
+          <span class="badge ${invSolvent ? "badge-green" : "badge-red"}">LBI Art. 24 (8%, $50M): ${invSolvent ? (I18N.getLang() === "es" ? "SOLVENTE" : "SOLVENT") : (I18N.getLang() === "es" ? "INCUMPLE" : "FAILS")}</span>
         </div>
         <div style="font-size:12.5px;color:var(--text-secondary);">
-          Leverage Dominance (<code>12·RWA ≤ 7·Pasivos</code>): <strong>${levDominates ? "Active (7% leverage floor dominates 12% RWA)" : "Inactive (12% RWA is the stricter bound)"}</strong>
+          ${I18N.getLang() === "es" ? "Dominancia de apalancamiento" : "Leverage Dominance"} (<code>12·RWA ≤ 7·Pasivos</code>): <strong>${levDominates
+            ? (I18N.getLang() === "es" ? "Activa (el piso del 7% domina al 12% RWA)" : "Active (7% leverage floor dominates 12% RWA)")
+            : (I18N.getLang() === "es" ? "Inactiva (el 12% RWA es la cota estricta)" : "Inactive (12% RWA is the stricter bound)")}</strong>
         </div>
       </div>
     `;
@@ -812,13 +854,13 @@
       const baseNet = 15000000 - baseTax;
       const worse = c > 15000000 && net < baseNet;
       return `
-        <h3 class="card-title">LIR Art. 41 Corporate Income Tax Result</h3>
+        <h3 class="card-title">${esc(t("pgTaxCorpTitle"))}</h3>
         <div class="drawer-box" style="margin-bottom:10px;">
-          <div class="drawer-box-title"><span>Taxable Profit: ${fmtUsd(c)} (${c <= 15000000 ? "25% flat" : "30% flat on ENTIRE income"})</span></div>
+          <div class="drawer-box-title"><span>${fmtUsd(c)} (${c <= 15000000 ? "25%" : "30% total"})</span></div>
           <div style="font-size:14px;">
-            Tax Due: <strong>${fmtUsd(tax)}</strong> · Net After-Tax Profit: <strong style="color:${worse ? "var(--red)" : "var(--green)"};">${fmtUsd(net)}</strong>
+            ${esc(t("pgTaxDue"))} <strong>${fmtUsd(tax)}</strong> · ${esc(t("pgTaxNet"))} <strong style="color:${worse ? "var(--red)" : "var(--green)"};">${fmtUsd(net)}</strong>
           </div>
-          ${worse ? `<div style="margin-top:6px;color:var(--red);font-weight:700;">⚠ NON-MONOTONIC CLIFF: Earning ${fmtUsd(c - 15000000)} above $150,000.00 leaves you ${fmtUsd(baseNet - net)} WORSE OFF in net profit!</div>` : ""}
+          ${worse ? `<div style="margin-top:6px;color:var(--red);font-weight:700;">${esc(t("pgTaxCorpCliff", { over: fmtUsd(c - 15000000), loss: fmtUsd(baseNet - net) }))}</div>` : ""}
         </div>
       `;
     }
@@ -831,51 +873,50 @@
     const activeTax = state.taxRepaired ? taxRepaired : taxEnacted;
     const activeNet = state.taxRepaired ? netRepaired : netEnacted;
     return `
-      <h3 class="card-title">${state.taxRepaired ? "Lean-Proved Monotone Fix (Repaired LIR Art. 37)" : "Enacted LIR Art. 37 (D.L. 293, April 30, 2025)"}</h3>
+      <h3 class="card-title">${esc(state.taxRepaired ? t("pgTaxRepairedTitle") : t("pgTaxEnactedTitle"))}</h3>
       <div class="drawer-box" style="margin-bottom:10px;">
-        <div class="drawer-box-title"><span>Annual Taxable Income: ${fmtUsd(c)}</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgTaxIncome"))}: ${fmtUsd(c)}</span></div>
         <div style="font-size:15px;">
-          Tax Due: <strong>${fmtUsd(activeTax)}</strong> · Net Take-Home: <strong style="color:${cliffDrop ? "var(--red)" : "var(--green)"};">${fmtUsd(activeNet)}</strong>
+          ${esc(t("pgTaxDue"))} <strong>${fmtUsd(activeTax)}</strong> · ${esc(t("pgTaxNet"))} <strong style="color:${cliffDrop ? "var(--red)" : "var(--green)"};">${fmtUsd(activeNet)}</strong>
         </div>
         ${cliffDrop ? `
           <div style="margin-top:8px;color:var(--red);font-weight:700;font-size:13.5px;">
-            ⚠ NON-MONOTONIC TAX CLIFF DETECTED! Earning +$0.01 (${fmtUsd(c - 1)} → ${fmtUsd(c)}) slashes net take-home pay by ${fmtUsd(prevEnactedNet - netEnacted)}!
+            ${esc(t("pgTaxCliffAlert", { prev: fmtUsd(c - 1), cur: fmtUsd(c), drop: fmtUsd(prevEnactedNet - netEnacted) }))}
           </div>
         ` : state.taxRepaired ? `
           <div style="margin-top:8px;color:var(--green);font-weight:700;font-size:13px;">
-            ✓ Proved globally monotone in Lean 4 (<code>lir_art37_repaired_continuous_monotonic</code>) — tax savings vs. enacted cliff: ${fmtUsd(Math.max(0, taxEnacted - taxRepaired))}.
+            ${t("pgTaxRepairedOk", { save: fmtUsd(Math.max(0, taxEnacted - taxRepaired)) })}
           </div>
         ` : `
-          <div style="margin-top:6px;font-size:12.5px;color:var(--text-secondary);">
-            Compare at exact cliff boundaries: <code>$6,600.00 → $6,600.01</code> (-$212.11 net) and <code>$9,142.86 → $9,142.87</code> (-$253.59 net).
-          </div>
+          <div style="margin-top:6px;font-size:12.5px;color:var(--text-secondary);">${t("pgTaxHint")}</div>
         `}
       </div>
       <div class="drawer-box">
-        <div class="drawer-box-title"><span>Side-by-Side Comparison</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgTaxSideBySide"))}</span></div>
         <div style="font-size:12.8px;">
-          Enacted D.L. 293 Tax: <strong>${fmtUsd(taxEnacted)}</strong> (Net ${fmtUsd(netEnacted)})<br/>
-          Repaired Continuous Tax: <strong>${fmtUsd(taxRepaired)}</strong> (Net ${fmtUsd(netRepaired)})
+          ${esc(t("pgTaxEnactedRow"))} <strong>${fmtUsd(taxEnacted)}</strong> (${fmtUsd(netEnacted)})<br/>
+          ${esc(t("pgTaxRepairedRow"))} <strong>${fmtUsd(taxRepaired)}</strong> (${fmtUsd(netRepaired)})
         </div>
       </div>
     `;
   }
 
   function renderPenalArt66OutputHTML() {
+    const isEs = I18N.getLang() === "es";
     if (state.penalPerpetual) {
       return `
-        <h3 class="card-title">2026 Reform (90) Life-Imprisonment Audit</h3>
+        <h3 class="card-title">${esc(t("pgPenalPerpTitle"))}</h3>
         <div class="drawer-box" style="margin-bottom:8px;">
-          <span class="badge badge-green">✓ Art. 68 Attempt</span> → Resolved via Art. 92-B: <strong>15–30 years</strong> (for 30-yr review)
+          <span class="badge badge-green">✓ Art. 68 ${isEs ? "Tentativa" : "Attempt"}</span> → Art. 92-B: <strong>${isEs ? "15–30 años" : "15–30 years"}</strong>
         </div>
         <div class="drawer-box" style="margin-bottom:8px;">
-          <span class="badge badge-green">✓ Art. 66 Necessary Accomplice</span> → Patched by Reform (90): <strong>Prisión perpetua</strong>
+          <span class="badge badge-green">✓ Art. 66 ${isEs ? "Cómplice Necesario" : "Necessary Accomplice"}</span> → <strong>Prisión perpetua</strong>
         </div>
         <div class="drawer-box" style="margin-bottom:8px;border-color:var(--red-border);background:var(--red-bg);">
-          <span class="badge badge-red">⚠ Art. 66 Non-Necessary Accomplice (Art. 36(2))</span> → <strong>UNDEFINED (<code>none</code>)</strong> — omitted by Reform (90)!
+          <span class="badge badge-red">⚠ Art. 66 ${isEs ? "Cómplice No Necesario (Art. 36 nº 2)" : "Non-Necessary Accomplice (Art. 36(2))"}</span> → <strong>${isEs ? "INDEFINIDO" : "UNDEFINED"} (<code>none</code>)</strong>
         </div>
         <div class="drawer-box" style="border-color:var(--red-border);background:var(--red-bg);">
-          <span class="badge badge-red">⚠ Art. 69 Avoidable Mistake (Error Vencible)</span> → <strong>UNDEFINED (<code>none</code>)</strong> — still asks for 1/3 of finite min &amp; max!
+          <span class="badge badge-red">⚠ Art. 69 ${isEs ? "Error Vencible" : "Avoidable Mistake (Error Vencible)"}</span> → <strong>${isEs ? "INDEFINIDO" : "UNDEFINED"} (<code>none</code>)</strong>
         </div>
       `;
     }
@@ -885,101 +926,104 @@
     const nonNecHi = (hi / 2);
     const necEmpty = 2 * hi < 3 * lo;
     const nonNecEmpty = hi < 2 * lo;
+    const unit = isEs ? "años" : "yr";
     return `
-      <h3 class="card-title">Art. 66 Accomplice Intervals for [${lo} yr, ${hi} yr]</h3>
+      <h3 class="card-title">${esc(t("pgPenalResTitle", { lo, hi }))}</h3>
       <div class="drawer-box" style="margin-bottom:10px;${necEmpty ? "border-color:var(--red-border);background:var(--red-bg);" : ""}">
-        <div class="drawer-box-title"><span>Necessary Accomplice (Art. 36(1)): [min, 2/3 · max]</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgPenalNecTitle"))}</span></div>
         <div style="font-size:14px;">
-          Computed interval: <strong>[${lo} yr, ${necHi.toFixed(2)} yr]</strong> →
+          ${esc(t("pgPenalComputed"))} <strong>[${lo} ${unit}, ${necHi.toFixed(2)} ${unit}]</strong> →
           ${necEmpty
-            ? `<span class="badge badge-red">⚠ EMPTY SET (∅) — IMPOSSIBLE!</span>`
-            : `<span class="badge badge-green">✓ Non-empty</span>`}
+            ? `<span class="badge badge-red">${esc(t("pgPenalEmpty"))}</span>`
+            : `<span class="badge badge-green">${esc(t("pgPenalOk"))}</span>`}
         </div>
       </div>
       <div class="drawer-box" style="${nonNecEmpty ? "border-color:var(--red-border);background:var(--red-bg);" : ""}">
-        <div class="drawer-box-title"><span>Non-Necessary Accomplice (Art. 36(2)): [min, max / 2]</span></div>
+        <div class="drawer-box-title"><span>${esc(t("pgPenalNonNecTitle"))}</span></div>
         <div style="font-size:14px;">
-          Computed interval: <strong>[${lo} yr, ${nonNecHi.toFixed(2)} yr]</strong> →
+          ${esc(t("pgPenalComputed"))} <strong>[${lo} ${unit}, ${nonNecHi.toFixed(2)} ${unit}]</strong> →
           ${nonNecEmpty
-            ? `<span class="badge badge-red">⚠ EMPTY SET (∅) — IMPOSSIBLE!</span>`
-            : `<span class="badge badge-green">✓ Non-empty</span>`}
+            ? `<span class="badge badge-red">${esc(t("pgPenalEmpty"))}</span>`
+            : `<span class="badge badge-green">${esc(t("pgPenalOk"))}</span>`}
         </div>
       </div>
     `;
   }
 
   function renderFosoOutputHTML() {
+    const isEs = I18N.getLang() === "es";
     const sm = Number(state.fosoSm);
     const isMicro = sm <= 50.0;
     const isPeq = sm >= 51.0 && sm <= 112.0;
     const isGap = sm > 50.0 && sm < 51.0;
     return `
-      <h3 class="card-title">Statutory Classification Result</h3>
+      <h3 class="card-title">${esc(t("pgFosoOutTitle"))}</h3>
       <div class="number-line" aria-label="FOSOFAMILIA credit brackets">
         <div class="nl-seg nl-micro" style="width:36%;">≤ 50 SM: Micro</div>
-        <div class="nl-seg nl-gap" style="width:14%;">(50, 51) GAP</div>
+        <div class="nl-seg nl-gap" style="width:14%;">(50, 51) ${isEs ? "VACÍO" : "GAP"}</div>
         <div class="nl-seg nl-peq" style="width:40%;">51–112 SM: Pequeña</div>
         <div class="nl-seg nl-out" style="width:10%;">&gt;112</div>
       </div>
       <div class="drawer-box">
         ${isGap ? `
-          <div style="color:var(--red);font-weight:700;font-size:15px;">⚠ STATUTORY DEAD ZONE DETECTED (${sm.toFixed(1)} SM)</div>
+          <div style="color:var(--red);font-weight:700;font-size:15px;">⚠ ${isEs ? "ZONA MUERTA LEGAL DETECTADA" : "STATUTORY DEAD ZONE DETECTED"} (${sm.toFixed(1)} SM)</div>
           <p style="margin:6px 0 0;font-size:13px;color:var(--text-secondary);">
-            <code>fosofamiliaMicro = false</code> (not ≤ 50) AND <code>fosofamiliaPequena = false</code> (not ≥ 51). Matches neither statutory bracket in Ley FOSOFAMILIA Art. 2!
+            <code>fosofamiliaMicro = false</code> ∧ <code>fosofamiliaPequena = false</code>. ${isEs ? "No encaja en ningún tramo de la Ley FOSOFAMILIA Art. 2." : "Matches neither statutory bracket in Ley FOSOFAMILIA Art. 2!"}
           </p>
         ` : isMicro ? `
           <div style="color:var(--green);font-weight:700;font-size:15px;">✓ Microempresa (${sm.toFixed(1)} SM ≤ 50 SM)</div>
-          <p style="margin:6px 0 0;font-size:13px;color:var(--text-secondary);">Qualifies under the microempresa bracket of Ley FOSOFAMILIA Art. 2.</p>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--text-secondary);">${isEs ? "Califica en el tramo de microempresa (Art. 2)." : "Qualifies under the microempresa bracket of Ley FOSOFAMILIA Art. 2."}</p>
         ` : isPeq ? `
           <div style="color:var(--accent);font-weight:700;font-size:15px;">✓ Pequeña Empresa (51 ≤ ${sm.toFixed(1)} SM ≤ 112 SM)</div>
-          <p style="margin:6px 0 0;font-size:13px;color:var(--text-secondary);">Qualifies under the pequeña empresa bracket of Ley FOSOFAMILIA Art. 2.</p>
+          <p style="margin:6px 0 0;font-size:13px;color:var(--text-secondary);">${isEs ? "Califica en el tramo de pequeña empresa (Art. 2)." : "Qualifies under the pequeña empresa bracket of Ley FOSOFAMILIA Art. 2."}</p>
         ` : `
-          <div style="font-weight:700;font-size:15px;">Outside FOSOFAMILIA Ceiling (${sm.toFixed(1)} SM &gt; 112 SM)</div>
+          <div style="font-weight:700;font-size:15px;">${isEs ? "Fuera del techo FOSOFAMILIA" : "Outside FOSOFAMILIA Ceiling"} (${sm.toFixed(1)} SM &gt; 112 SM)</div>
         `}
       </div>
     `;
   }
 
   function renderPlaygroundHTML() {
+    const isEs = I18N.getLang() === "es";
     if (state.pgTab === "bill_lint") {
       const refs = [
-        { key: "lb13", site: "LB Art. 13", quote: "“excepto lo dispuesto en los Artículos 10, 11, 12 y 125 de esta Ley”", edit: "Remove ‘10,’ → “Artículos 11, 12 y 125 de esta Ley”" },
-        { key: "lb189_1", site: "LB Art. 189 (inc. 1)", quote: "“con infracción a las disposiciones de los Artículos 10, 11 y 12 de esta Ley”", edit: "Remove ‘10,’ → “Artículos 11 y 12 de esta Ley”" },
-        { key: "lb189_2", site: "LB Art. 189 (inc. 2)", quote: "“causales que, según los Artículos 10 y 11 impiden adquirir acciones”", edit: "Change to “según el Artículo 11 impiden adquirir acciones”" },
-        { key: "lbcsac157", site: "LBCSAC Art. 157 (Cross-Statute!)", quote: "“completar el 51% de propiedad de las acciones contemplado en el artículo 10 de la Ley de Bancos”", edit: "Delete obsolete 51% foreign-foundation exception referencing LB Art. 10" },
+        { key: "lb13", site: "LB Art. 13", quote: "“excepto lo dispuesto en los Artículos 10, 11, 12 y 125 de esta Ley”", edit: isEs ? "Suprimir «10,» → «Artículos 11, 12 y 125 de esta Ley»" : "Remove ‘10,’ → “Artículos 11, 12 y 125 de esta Ley”" },
+        { key: "lb189_1", site: "LB Art. 189 (inc. 1)", quote: "“con infracción a las disposiciones de los Artículos 10, 11 y 12 de esta Ley”", edit: isEs ? "Suprimir «10,» → «Artículos 11 y 12 de esta Ley»" : "Remove ‘10,’ → “Artículos 11 y 12 de esta Ley”" },
+        { key: "lb189_2", site: "LB Art. 189 (inc. 2)", quote: "“causales que, según los Artículos 10 y 11 impiden adquirir acciones”", edit: isEs ? "Cambiar a «según el Artículo 11 impiden adquirir acciones»" : "Change to “según el Artículo 11 impiden adquirir acciones”" },
+        { key: "lbcsac157", site: isEs ? "LBCSAC Art. 157 (¡Otra Ley!)" : "LBCSAC Art. 157 (Cross-Statute!)", quote: "“completar el 51% de propiedad de las acciones contemplado en el artículo 10 de la Ley de Bancos”", edit: isEs ? "Derogar excepción del 51% que cita al Art. 10 de la Ley de Bancos" : "Delete obsolete 51% foreign-foundation exception referencing LB Art. 10" },
       ];
       const remaining = refs.filter((r) => !state.billFixes[r.key]);
       return `
         <div class="pg-grid">
           <div>
-            <h3 class="card-title">March 2026 Repeal of <em>Ley de Bancos Art. 10</em></h3>
-            <p class="card-subtitle">Mirrors <code>EsLaw/BillLint/LBArt10Repeal.lean</code>. Toggle each conforming legislative amendment to see Lean's <code>lintBill</code> clear the 4 broken references across 2 statutes.</p>
+            <h3 class="card-title">${t("pgBillTitle")}</h3>
+            <p class="card-subtitle">${t("pgBillSub")}</p>
             <div class="check-list">
               ${refs.map((r) => `
                 <label class="check-card">
                   <input type="checkbox" data-billfix="${r.key}" ${state.billFixes[r.key] ? "checked" : ""} />
                   <div>
-                    <div style="font-weight:700;font-size:13.5px;">Conforming edit: ${esc(r.site)}</div>
+                    <div style="font-weight:700;font-size:13.5px;">${isEs ? "Reforma concordante" : "Conforming edit"}: ${esc(r.site)}</div>
                     <div style="font-size:12.5px;color:var(--text-secondary);">${esc(r.edit)}</div>
                   </div>
                 </label>
               `).join("")}
             </div>
             <div class="chip-row" style="margin-top:12px;">
-              <button class="btn-ghost btn-sm" id="pg-bill-none">Original Enacted Repeal (4 faults)</button>
-              <button class="btn btn-sm" id="pg-bill-all">Apply All Conforming Edits (0 faults)</button>
+              <button class="btn-ghost btn-sm" id="pg-bill-none">${esc(t("pgBillNone"))}</button>
+              <button class="btn btn-sm" id="pg-bill-all">${esc(t("pgBillAll"))}</button>
             </div>
           </div>
           <div>
-            <h3 class="card-title">Formal Linter Output: <code>lintBill patch</code></h3>
-            <p class="card-subtitle">Status: ${remaining.length === 0
+            <h3 class="card-title">${t("pgBillOutTitle")}</h3>
+            <p class="card-subtitle">${isEs ? "Estado" : "Status"}: ${remaining.length === 0
               ? `<span class="badge badge-green">✓ revised_bill_clean : lintBill = []</span>`
-              : `<span class="badge badge-red">${remaining.length} Broken Reference${remaining.length > 1 ? "s" : ""}</span>`}</p>
+              : `<span class="badge badge-red">${remaining.length} ${isEs ? "Referencias Rotas" : "Broken Reference" + (remaining.length > 1 ? "s" : "")}</span>`}</p>
             <div class="lint-output">
               ${remaining.length === 0 ? `
                 <div class="lint-clean">
                   ✓ lintBill revisedBill = []<br/>
-                  <span style="font-weight:400;font-size:12.5px;">Zero dangling or derogated cross-references remain across LB and LBCSAC.</span>
+                  <span style="font-weight:400;font-size:12.5px;">${esc(t("pgBillCleanSub"))}</span>
                 </div>
               ` : remaining.map((r) => `
                 <div class="lint-item">
@@ -1003,23 +1047,23 @@
       return `
         <div class="pg-grid">
           <div>
-            <h3 class="card-title">Prudential Bank Balance Sheet ($ Millions)</h3>
-            <p class="card-subtitle">Mirrors <code>EsLaw/Semantics/BankingLogic.lean</code> (<code>LESFGD Art. 18</code>, <code>LB Art. 41</code>, <code>LBI Art. 24</code>).</p>
+            <h3 class="card-title">${esc(t("pgBankTitle"))}</h3>
+            <p class="card-subtitle">${t("pgBankSub")}</p>
             <div class="slider-group">
-              <div class="slider-head"><span>Actual Fondo Patrimonial</span><span id="val-fp">$${fp}M</span></div>
+              <div class="slider-head"><span>${isEs ? "Fondo Patrimonial Real" : "Actual Fondo Patrimonial"}</span><span id="val-fp">$${fp}M</span></div>
               <input type="range" id="sl-fp" min="5" max="150" step="1" value="${fp}" />
             </div>
             <div class="slider-group">
-              <div class="slider-head"><span>Risk-Weighted Assets (RWA)</span><span id="val-rwa">$${rwa}M (Ratio: ${rwaPct.toFixed(1)}%)</span></div>
+              <div class="slider-head"><span>${isEs ? "Activos Ponderados (RWA)" : "Risk-Weighted Assets (RWA)"}</span><span id="val-rwa">$${rwa}M (Ratio: ${rwaPct.toFixed(1)}%)</span></div>
               <input type="range" id="sl-rwa" min="100" max="1000" step="10" value="${rwa}" />
             </div>
             <div class="slider-group">
-              <div class="slider-head"><span>Total Liabilities &amp; Contingencies</span><span id="val-pas">$${pas}M (Lev: ${levPct.toFixed(1)}%)</span></div>
+              <div class="slider-head"><span>${isEs ? "Pasivos Totales y Contingencias" : "Total Liabilities & Contingencies"}</span><span id="val-pas">$${pas}M (Lev: ${levPct.toFixed(1)}%)</span></div>
               <input type="range" id="sl-pas" min="100" max="1200" step="10" value="${pas}" />
             </div>
             <div class="chip-row">
-              <button class="btn-ghost btn-sm" id="preset-lbi">Preset: LBI vs LB Witness ($50M / $500M / $600M)</button>
-              <button class="btn-ghost btn-sm" id="preset-crisis">Preset: Undercapitalized Bank ($15M / $500M)</button>
+              <button class="btn-ghost btn-sm" id="preset-lbi">${isEs ? "Testigo LBI vs LB ($50M / $500M / $600M)" : "Preset: LBI vs LB Witness ($50M / $500M / $600M)"}</button>
+              <button class="btn-ghost btn-sm" id="preset-crisis">${isEs ? "Banco Subcapitalizado ($15M / $500M)" : "Preset: Undercapitalized Bank ($15M / $500M)"}</button>
             </div>
           </div>
           <div id="pg-solvency-out">${renderBankingOutputHTML()}</div>
@@ -1031,21 +1075,21 @@
       return `
         <div class="pg-grid">
           <div>
-            <h3 class="card-title">2025 Income Tax Cliff Simulator (<code>LIR Arts. 37 &amp; 41</code>)</h3>
-            <p class="card-subtitle">Mirrors exact cent-level Lean 4 proofs in <code>EsLawNational/Norms/Tax.lean</code> (D.L. No. 293, April 30, 2025).</p>
+            <h3 class="card-title">${t("pgTaxTitle")}</h3>
+            <p class="card-subtitle">${t("pgTaxSub")}</p>
             <div class="chip-row" style="margin-bottom:12px;">
               <button class="btn-ghost btn-sm" data-taxc="660000">$6,600.00 (Tramo I)</button>
-              <button class="btn btn-sm" data-taxc="660001">$6,600.01 (Cliff 1!)</button>
+              <button class="btn btn-sm" data-taxc="660001">$6,600.01 (${isEs ? "¡Salto 1!" : "Cliff 1!"})</button>
               <button class="btn-ghost btn-sm" data-taxc="914286">$9,142.86 (Tramo II)</button>
-              <button class="btn btn-sm" data-taxc="914287">$9,142.87 (Cliff 2!)</button>
+              <button class="btn btn-sm" data-taxc="914287">$9,142.87 (${isEs ? "¡Salto 2!" : "Cliff 2!"})</button>
               <button class="btn-ghost btn-sm" data-taxc="15000000">Corp $150,000.00</button>
-              <button class="btn btn-sm" data-taxc="15000001">Corp $150,000.01 (Cliff 3!)</button>
+              <button class="btn btn-sm" data-taxc="15000001">Corp $150,000.01 (${isEs ? "¡Salto 3!" : "Cliff 3!"})</button>
             </div>
             <label class="check-card" style="margin-bottom:10px;">
               <input type="checkbox" id="cb-tax-repaired" ${state.taxRepaired ? "checked" : ""} />
               <div>
-                <div style="font-weight:700;font-size:13.5px;">Apply Lean-Proved Monotone Patch to LIR Art. 37</div>
-                <div style="font-size:12.5px;color:var(--text-secondary);">Sets fixed quotas to ($0.00, $254.28, $2,997.14) — proved monotone in <code>lir_art37_repaired_continuous_monotonic</code>.</div>
+                <div style="font-weight:700;font-size:13.5px;">${esc(t("pgTaxFixTitle"))}</div>
+                <div style="font-size:12.5px;color:var(--text-secondary);">${t("pgTaxFixSub")}</div>
               </div>
             </label>
           </div>
@@ -1055,24 +1099,25 @@
     }
 
     if (state.pgTab === "penal_art66") {
+      const unit = isEs ? "años" : "yr";
       return `
         <div class="pg-grid">
           <div>
-            <h3 class="card-title">Código Penal Art. 66 Sentencing Interval Checker</h3>
-            <p class="card-subtitle">Mirrors <code>EsLawNational/Norms/Penal.lean</code>. Pick a real live Salvadoran crime or drag the penalty bounds:</p>
+            <h3 class="card-title">${esc(t("pgPenalTitle"))}</h3>
+            <p class="card-subtitle">${t("pgPenalSub")}</p>
             <div class="chip-row" style="margin-bottom:12px;">
-              <button class="btn btn-sm" data-penal="12,15,0">Art. 325 Peculado (12–15 yr)</button>
-              <button class="btn btn-sm" data-penal="6,8,0">Art. 207 Hurto (6–8 yr)</button>
-              <button class="btn-ghost btn-sm" data-penal="10,15,0">Art. 161 Agresión Sexual (10–15 yr)</button>
-              <button class="btn-ghost btn-sm" data-penal="10,20,0">Art. 345 Agrupaciones (10–20 yr)</button>
+              <button class="btn btn-sm" data-penal="12,15,0">Art. 325 Peculado (12–15 ${unit})</button>
+              <button class="btn btn-sm" data-penal="6,8,0">Art. 207 Hurto (6–8 ${unit})</button>
+              <button class="btn-ghost btn-sm" data-penal="10,15,0">Art. 161 Agresión Sexual (10–15 ${unit})</button>
+              <button class="btn-ghost btn-sm" data-penal="10,20,0">Art. 345 Agrupaciones (10–20 ${unit})</button>
               <button class="btn btn-sm" data-penal="0,0,1">Art. 128 Homicidio (Perpetua)</button>
             </div>
             <div class="slider-group">
-              <div class="slider-head"><span>Statutory Minimum (years)</span><span id="val-pmin">${state.penalMinYr} yr</span></div>
+              <div class="slider-head"><span>${esc(t("pgPenalMin"))}</span><span id="val-pmin">${state.penalMinYr} ${unit}</span></div>
               <input type="range" id="sl-pmin" min="1" max="30" step="1" value="${state.penalMinYr}" />
             </div>
             <div class="slider-group">
-              <div class="slider-head"><span>Statutory Maximum (years)</span><span id="val-pmax">${state.penalMaxYr} yr</span></div>
+              <div class="slider-head"><span>${esc(t("pgPenalMax"))}</span><span id="val-pmax">${state.penalMaxYr} ${unit}</span></div>
               <input type="range" id="sl-pmax" min="2" max="60" step="1" value="${state.penalMaxYr}" />
             </div>
           </div>
@@ -1086,15 +1131,15 @@
       return `
         <div class="pg-grid">
           <div>
-            <h3 class="card-title">Ley FOSOFAMILIA Art. 2 Credit Bracket Explorer</h3>
-            <p class="card-subtitle">Mirrors <code>fosofamilia_art2_coverage_gap</code>. Drag the credit size across the boundary between 50.0 and 51.0 monthly minimum wages (SM).</p>
+            <h3 class="card-title">${esc(t("pgFosoTitle"))}</h3>
+            <p class="card-subtitle">${t("pgFosoSub")}</p>
             <div class="slider-group">
-              <div class="slider-head"><span>Enterprise Credit Amount</span><span id="val-foso">${sm.toFixed(1)} Minimum Wages (SM)</span></div>
+              <div class="slider-head"><span>${isEs ? "Monto de Crédito Empresarial" : "Enterprise Credit Amount"}</span><span id="val-foso">${sm.toFixed(1)} SM</span></div>
               <input type="range" id="sl-foso" min="45" max="115" step="0.1" value="${sm.toFixed(1)}" />
             </div>
             <div class="chip-row">
               <button class="btn-ghost btn-sm" data-foso="50.0">50.0 SM (Micro)</button>
-              <button class="btn btn-sm" data-foso="50.5">50.5 SM (Dead Zone!)</button>
+              <button class="btn btn-sm" data-foso="50.5">50.5 SM (${isEs ? "¡Zona Muerta!" : "Dead Zone!"})</button>
               <button class="btn-ghost btn-sm" data-foso="51.0">51.0 SM (Pequeña)</button>
               <button class="btn-ghost btn-sm" data-foso="112.0">112.0 SM (Pequeña Max)</button>
             </div>
@@ -1111,67 +1156,67 @@
     return `
       <div class="pg-grid">
         <div>
-          <h3 class="card-title">‘Datos Personales’ Bidirectional Scope Matrix</h3>
-          <p class="card-subtitle">Mirrors <code>datos_personales_scope_conflict</code>. Toggle the subject type and privacy status of an identifiable data item:</p>
+          <h3 class="card-title">${esc(t("pgDatosTitle"))}</h3>
+          <p class="card-subtitle">${t("pgDatosSub")}</p>
           <div style="margin-bottom:12px;">
-            <div style="font-weight:600;font-size:13px;margin-bottom:6px;">Data Subject</div>
+            <div style="font-weight:600;font-size:13px;margin-bottom:6px;">${isEs ? "Sujeto del Dato" : "Data Subject"}</div>
             <div class="chip-row">
-              <button class="${state.datosNatural ? "btn" : "btn-ghost"} btn-sm" id="dp-nat">Natural Person (Individual)</button>
-              <button class="${!state.datosNatural ? "btn" : "btn-ghost"} btn-sm" id="dp-leg">Legal Entity (Corporation)</button>
+              <button class="${state.datosNatural ? "btn" : "btn-ghost"} btn-sm" id="dp-nat">${isEs ? "Persona Natural" : "Natural Person (Individual)"}</button>
+              <button class="${!state.datosNatural ? "btn" : "btn-ghost"} btn-sm" id="dp-leg">${isEs ? "Persona Jurídica (Empresa)" : "Legal Entity (Corporation)"}</button>
             </div>
           </div>
           <div style="margin-bottom:14px;">
-            <div style="font-weight:600;font-size:13px;margin-bottom:6px;">Information Visibility</div>
+            <div style="font-weight:600;font-size:13px;margin-bottom:6px;">${isEs ? "Naturaleza de la Información" : "Information Visibility"}</div>
             <div class="chip-row">
-              <button class="${!state.datosPrivate ? "btn" : "btn-ghost"} btn-sm" id="dp-pub">Public / Accessible Info</button>
-              <button class="${state.datosPrivate ? "btn" : "btn-ghost"} btn-sm" id="dp-priv">Private / Restricted Info</button>
+              <button class="${!state.datosPrivate ? "btn" : "btn-ghost"} btn-sm" id="dp-pub">${isEs ? "Información Pública / Accesible" : "Public / Accessible Info"}</button>
+              <button class="${state.datosPrivate ? "btn" : "btn-ghost"} btn-sm" id="dp-priv">${isEs ? "Información Privada / Restringida" : "Private / Restricted Info"}</button>
             </div>
           </div>
           <div class="drawer-box">
             <div style="font-weight:700;margin-bottom:4px;color:${conflict ? "var(--red)" : "var(--green)"};">
-              ${conflict ? "⚠ STATUTORY SCOPE CONFLICT" : "✓ Statutes Agree on This Case"}
+              ${conflict ? (isEs ? "⚠ CONFLICTO DE ALCANCE LEGAL" : "⚠ STATUTORY SCOPE CONFLICT") : (isEs ? "✓ Ambas Leyes Coinciden" : "✓ Statutes Agree on This Case")}
             </div>
             <div style="font-size:13px;">
-              <strong>LPDP Art. 4 (2024) &amp; Firma Electrónica:</strong> ${lpdp ? "Protected (true)" : "Excluded (false)"}<br/>
-              <strong>Ley de Delitos Informáticos Art. 3(m):</strong> ${cyber ? "Protected (true)" : "Excluded (false)"}
+              <strong>LPDP Art. 4 (2024) &amp; Firma Electrónica:</strong> ${lpdp ? (isEs ? "Protegido (true)" : "Protected (true)") : (isEs ? "Excluido (false)" : "Excluded (false)")}<br/>
+              <strong>Ley de Delitos Informáticos Art. 3(m):</strong> ${cyber ? (isEs ? "Protegido (true)" : "Protected (true)") : (isEs ? "Excluido (false)" : "Excluded (false)")}
             </div>
           </div>
         </div>
         <div>
-          <h3 class="card-title">Complete 2×2 Formal Truth Table</h3>
+          <h3 class="card-title">${esc(t("pgDatosMatrixTitle"))}</h3>
           <table class="matrix-table">
             <thead>
               <tr>
-                <th>Identifiable Data Item</th>
+                <th>${isEs ? "Dato Identificable" : "Identifiable Data Item"}</th>
                 <th>LPDP Art. 4 (2024)</th>
                 <th>Delitos Inf. Art. 3(m)</th>
-                <th>Outcome</th>
+                <th>${isEs ? "Resultado" : "Outcome"}</th>
               </tr>
             </thead>
             <tbody>
               <tr class="matrix-agree">
-                <td>Natural Person · Private</td>
+                <td>${isEs ? "Persona Natural · Privado" : "Natural Person · Private"}</td>
                 <td><strong>true</strong></td>
                 <td><strong>true</strong></td>
-                <td>Agree</td>
+                <td>${isEs ? "Coincide" : "Agree"}</td>
               </tr>
               <tr class="matrix-conflict">
-                <td><strong>Natural Person · Public</strong></td>
+                <td><strong>${isEs ? "Persona Natural · Público" : "Natural Person · Public"}</strong></td>
                 <td><strong>true</strong></td>
                 <td><strong>false</strong></td>
-                <td><strong>Witness 1 Conflict</strong></td>
+                <td><strong>${isEs ? "Conflicto (Testigo 1)" : "Witness 1 Conflict"}</strong></td>
               </tr>
               <tr class="matrix-conflict">
-                <td><strong>Legal Entity · Private</strong></td>
+                <td><strong>${isEs ? "Persona Jurídica · Privado" : "Legal Entity · Private"}</strong></td>
                 <td><strong>false</strong></td>
                 <td><strong>true</strong></td>
-                <td><strong>Witness 2 Conflict</strong></td>
+                <td><strong>${isEs ? "Conflicto (Testigo 2)" : "Witness 2 Conflict"}</strong></td>
               </tr>
               <tr class="matrix-agree">
-                <td>Legal Entity · Public</td>
+                <td>${isEs ? "Persona Jurídica · Público" : "Legal Entity · Public"}</td>
                 <td><strong>false</strong></td>
                 <td><strong>false</strong></td>
-                <td>Agree</td>
+                <td>${isEs ? "Coincide" : "Agree"}</td>
               </tr>
             </tbody>
           </table>
@@ -1196,7 +1241,7 @@
   function syncFosoLive() {
     const elVal = document.getElementById("val-foso");
     const out = document.getElementById("pg-foso-out");
-    if (elVal) elVal.textContent = `${Number(state.fosoSm).toFixed(1)} Minimum Wages (SM)`;
+    if (elVal) elVal.textContent = `${Number(state.fosoSm).toFixed(1)} SM`;
     if (out) out.innerHTML = renderFosoOutputHTML();
   }
 
@@ -1237,11 +1282,12 @@
       });
     } else if (state.pgTab === "penal_art66") {
       const syncPenal = () => {
+        const unit = I18N.getLang() === "es" ? "años" : "yr";
         const elMin = document.getElementById("val-pmin");
         const elMax = document.getElementById("val-pmax");
         const out = document.getElementById("pg-penal-out");
-        if (elMin) elMin.textContent = `${state.penalMinYr} yr`;
-        if (elMax) elMax.textContent = `${state.penalMaxYr} yr`;
+        if (elMin) elMin.textContent = `${state.penalMinYr} ${unit}`;
+        if (elMax) elMax.textContent = `${state.penalMaxYr} ${unit}`;
         if (out) out.innerHTML = renderPenalArt66OutputHTML();
       };
       document.getElementById("sl-pmin")?.addEventListener("input", (e) => {
@@ -1290,30 +1336,28 @@
       : theorems.filter((t) => t.suite === state.semFilter);
 
     const sevBadge = (s) => {
-      if (s === "critical") return `<span class="badge badge-red">Critical</span>`;
-      if (s === "high") return `<span class="badge badge-amber">High</span>`;
-      if (s === "medium") return `<span class="badge badge-purple">Medium</span>`;
-      return `<span class="badge badge-blue">Invariant</span>`;
+      if (s === "critical") return `<span class="badge badge-red">${esc(t("sevCritical"))}</span>`;
+      if (s === "high") return `<span class="badge badge-amber">${esc(t("sevHigh"))}</span>`;
+      if (s === "medium") return `<span class="badge badge-purple">${esc(t("sevMedium"))}</span>`;
+      return `<span class="badge badge-blue">${esc(t("sevInvariant"))}</span>`;
     };
 
     root.innerHTML = `
       <div class="section-header">
         <div>
-          <h1 class="section-title">Formal Semantic Conflicts &amp; Interactive Proof Playgrounds</h1>
-          <p class="section-desc">
-            ${theorems.length} machine-checked Lean 4 theorems — including deep Hohfeldian <code>Norm</code> formalizations of El Salvador's Crypto, Tax, Penal, Labor, and Banking codes with 6 live interactive proof playgrounds.
-          </p>
+          <h1 class="section-title">${esc(t("semTitle"))}</h1>
+          <p class="section-desc">${t("semDesc", { n: theorems.length })}</p>
         </div>
       </div>
 
       <section class="playground-shell">
         <div class="playground-tabs">
-          <button class="pg-tab ${state.pgTab === "tax_cliff" ? "active" : ""}" data-pg="tax_cliff">1. 2025 Tax Cliff (LIR Art. 37)</button>
-          <button class="pg-tab ${state.pgTab === "penal_art66" ? "active" : ""}" data-pg="penal_art66">2. Penal Art. 66 Empty Intervals</button>
-          <button class="pg-tab ${state.pgTab === "bill_lint" ? "active" : ""}" data-pg="bill_lint">3. Live Bill Linter (LB Art. 10)</button>
-          <button class="pg-tab ${state.pgTab === "banking_solvency" ? "active" : ""}" data-pg="banking_solvency">4. LESFGD Art. 18 Solvency</button>
-          <button class="pg-tab ${state.pgTab === "fosofamilia" ? "active" : ""}" data-pg="fosofamilia">5. FOSOFAMILIA Dead Zone</button>
-          <button class="pg-tab ${state.pgTab === "datos_personales" ? "active" : ""}" data-pg="datos_personales">6. Datos Personales Matrix</button>
+          <button class="pg-tab ${state.pgTab === "tax_cliff" ? "active" : ""}" data-pg="tax_cliff">${esc(t("pgTab1"))}</button>
+          <button class="pg-tab ${state.pgTab === "penal_art66" ? "active" : ""}" data-pg="penal_art66">${esc(t("pgTab2"))}</button>
+          <button class="pg-tab ${state.pgTab === "bill_lint" ? "active" : ""}" data-pg="bill_lint">${esc(t("pgTab3"))}</button>
+          <button class="pg-tab ${state.pgTab === "banking_solvency" ? "active" : ""}" data-pg="banking_solvency">${esc(t("pgTab4"))}</button>
+          <button class="pg-tab ${state.pgTab === "fosofamilia" ? "active" : ""}" data-pg="fosofamilia">${esc(t("pgTab5"))}</button>
+          <button class="pg-tab ${state.pgTab === "datos_personales" ? "active" : ""}" data-pg="datos_personales">${esc(t("pgTab6"))}</button>
         </div>
         <div class="playground-body" id="playground-body">
           ${renderPlaygroundHTML()}
@@ -1321,50 +1365,53 @@
       </section>
 
       <div class="scope-tabs">
-        <button class="scope-btn ${state.semFilter === "all" ? "active" : ""}" data-sem="all">All Formal Theorems <span class="scope-count">${theorems.length}</span></button>
-        <button class="scope-btn ${state.semFilter === "crypto" ? "active" : ""}" data-sem="crypto">Crypto / Digital Assets <span class="scope-count">4</span></button>
-        <button class="scope-btn ${state.semFilter === "tax" ? "active" : ""}" data-sem="tax">Tax Law <span class="scope-count">4</span></button>
-        <button class="scope-btn ${state.semFilter === "penal" ? "active" : ""}" data-sem="penal">Penal Law <span class="scope-count">4</span></button>
-        <button class="scope-btn ${state.semFilter === "labor" ? "active" : ""}" data-sem="labor">Labor Law <span class="scope-count">4</span></button>
-        <button class="scope-btn ${state.semFilter === "national" ? "active" : ""}" data-sem="national">Nationwide Conflicts <span class="scope-count">7</span></button>
-        <button class="scope-btn ${state.semFilter === "banking" ? "active" : ""}" data-sem="banking">Banking Logic <span class="scope-count">6</span></button>
-        <button class="scope-btn ${state.semFilter === "bill_lint" ? "active" : ""}" data-sem="bill_lint">Bill Linter <span class="scope-count">1</span></button>
+        <button class="scope-btn ${state.semFilter === "all" ? "active" : ""}" data-sem="all">${esc(t("suiteAll"))} <span class="scope-count">${theorems.length}</span></button>
+        <button class="scope-btn ${state.semFilter === "crypto" ? "active" : ""}" data-sem="crypto">${esc(t("suiteCrypto"))} <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "tax" ? "active" : ""}" data-sem="tax">${esc(t("suiteTax"))} <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "penal" ? "active" : ""}" data-sem="penal">${esc(t("suitePenal"))} <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "labor" ? "active" : ""}" data-sem="labor">${esc(t("suiteLabor"))} <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "national" ? "active" : ""}" data-sem="national">${esc(t("suiteNational"))} <span class="scope-count">7</span></button>
+        <button class="scope-btn ${state.semFilter === "banking" ? "active" : ""}" data-sem="banking">${esc(t("suiteBanking"))} <span class="scope-count">6</span></button>
+        <button class="scope-btn ${state.semFilter === "bill_lint" ? "active" : ""}" data-sem="bill_lint">${esc(t("suiteBill"))} <span class="scope-count">1</span></button>
       </div>
 
       <section class="theorem-list">
-        ${filtered.map((t) => `
-          <article class="theorem-card">
-            <div class="theorem-head">
-              <div>
-                <div class="chip-row" style="margin-bottom:6px;">
-                  ${sevBadge(t.severity)}
-                  <span class="badge badge-slate">${esc(t.category)}</span>
-                  ${t.domains.map((d) => `<span class="badge badge-blue">${esc(d)}</span>`).join("")}
+        ${filtered.map((rawThm) => {
+          const thm = I18N.theoremText(rawThm);
+          return `
+            <article class="theorem-card">
+              <div class="theorem-head">
+                <div>
+                  <div class="chip-row" style="margin-bottom:6px;">
+                    ${sevBadge(thm.severity)}
+                    <span class="badge badge-slate">${esc(thm.category)}</span>
+                    ${thm.domains.map((d) => `<span class="badge badge-blue">${esc(d)}</span>`).join("")}
+                  </div>
+                  <h2 class="theorem-title">${esc(thm.title)}</h2>
+                  <div class="theorem-name">theorem ${esc(thm.name)}</div>
                 </div>
-                <h2 class="theorem-title">${esc(t.title)}</h2>
-                <div class="theorem-name">theorem ${esc(t.name)}</div>
+                <div class="chip-row">
+                  ${thm.playground ? `<button class="btn btn-sm" data-jump-pg="${esc(thm.playground)}">${esc(t("tryPlayground"))}</button>` : ""}
+                  <a class="btn-ghost btn-sm" href="${esc(thm.lean.github_url)}" target="_blank" rel="noopener">${esc(t("githubLeanSrc"))}</a>
+                </div>
               </div>
-              <div class="chip-row">
-                ${t.playground ? `<button class="btn btn-sm" data-jump-pg="${esc(t.playground)}">Try Playground ↑</button>` : ""}
-                <a class="btn-ghost btn-sm" href="${esc(t.lean.github_url)}" target="_blank" rel="noopener">GitHub Lean Source ↗</a>
+              <p style="margin:8px 0 6px;">${esc(thm.summary)}</p>
+              <p style="margin:0;font-size:13px;color:var(--text-secondary);"><strong>${esc(t("legalImpact"))}</strong> ${esc(thm.impact)}</p>
+              <div class="theorem-witness"><strong>${esc(t("formalWitness"))}</strong> ${esc(thm.witness)}</div>
+              <div class="chip-row" style="margin:10px 0 12px;">
+                ${thm.statutes.map((s) => s.pdf_url
+                  ? `<a class="badge badge-slate" href="${esc(s.pdf_url)}" target="_blank" rel="noopener">PDF: ${esc(s.label)} ↗</a>`
+                  : `<span class="badge badge-slate">${esc(s.label)}</span>`).join("")}
               </div>
-            </div>
-            <p style="margin:8px 0 6px;">${esc(t.summary)}</p>
-            <p style="margin:0;font-size:13px;color:var(--text-secondary);"><strong>Legal Impact:</strong> ${esc(t.impact)}</p>
-            <div class="theorem-witness"><strong>Formal Witness:</strong> ${esc(t.witness)}</div>
-            <div class="chip-row" style="margin:10px 0 12px;">
-              ${t.statutes.map((s) => s.pdf_url
-                ? `<a class="badge badge-slate" href="${esc(s.pdf_url)}" target="_blank" rel="noopener">PDF: ${esc(s.label)} ↗</a>`
-                : `<span class="badge badge-slate">${esc(s.label)}</span>`).join("")}
-            </div>
-            <details>
-              <summary style="cursor:pointer;font-weight:600;font-size:13px;color:var(--accent);margin-bottom:8px;">
-                View Verified Lean 4 Proof (${esc(t.lean.file)}:${t.lean.start_line}–${t.lean.end_line})
-              </summary>
-              <pre class="lean-code">${highlightLean(t.lean.snippet)}</pre>
-            </details>
-          </article>
-        `).join("")}
+              <details>
+                <summary style="cursor:pointer;font-weight:600;font-size:13px;color:var(--accent);margin-bottom:8px;">
+                  ${esc(t("viewLeanDetails", { file: thm.lean.file, s: thm.lean.start_line, e: thm.lean.end_line }))}
+                </summary>
+                <pre class="lean-code">${highlightLean(thm.lean.snippet)}</pre>
+              </details>
+            </article>
+          `;
+        }).join("")}
       </section>
     `;
 
@@ -1411,37 +1458,35 @@
     root.innerHTML = `
       <div class="section-header">
         <div>
-          <h1 class="section-title">Multi-Statute Legal Term Overlaps (74 Terms)</h1>
-          <p class="section-desc">
-            Extracted from 1,490 statutory definitions across El Salvador's national corpus. Expand any term to compare verbatim statutory definitions side-by-side across domains.
-          </p>
+          <h1 class="section-title">${esc(t("ovpTitle"))}</h1>
+          <p class="section-desc">${esc(t("ovpDesc"))}</p>
         </div>
       </div>
 
       <div class="filter-bar">
-        <input type="search" id="ov-search" class="input search-input" placeholder="Search legal term, statute, or definition text…" value="${esc(state.overlapSearch)}" />
+        <input type="search" id="ov-search" class="input search-input" placeholder="${esc(t("ovpSearchPh"))}" value="${esc(state.overlapSearch)}" />
         <select id="ov-materia" class="select">
-          <option value="">All Domains (${allMaterias.length})</option>
+          <option value="">${esc(t("allDomains", { n: allMaterias.length }))}</option>
           ${allMaterias.map((m) => `<option value="${esc(m)}" ${state.overlapMateria === m ? "selected" : ""}>${esc(m)}</option>`).join("")}
         </select>
         <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer;">
-          <input type="checkbox" id="ov-featured" ${state.overlapFeaturedOnly ? "checked" : ""} /> High-Priority Conflicts Only
+          <input type="checkbox" id="ov-featured" ${state.overlapFeaturedOnly ? "checked" : ""} /> ${esc(t("ovpFeaturedOnly"))}
         </label>
-        <span style="margin-left:auto;font-size:13px;color:var(--text-muted);"><strong>${list.length}</strong> terms shown</span>
+        <span style="margin-left:auto;font-size:13px;color:var(--text-muted);">${t("ovpTermsShown", { n: list.length })}</span>
       </div>
 
-      ${list.length === 0 ? `<div class="empty-state">No overlapping terms match your filter.</div>` : list.map((o) => {
+      ${list.length === 0 ? `<div class="empty-state">${esc(t("ovpNoMatch"))}</div>` : list.map((o) => {
         const open = state.overlapExpanded.has(o.term);
         return `
           <article class="overlap-card">
             <div class="overlap-summary" data-term="${esc(o.term)}">
               <div>
                 <span class="overlap-term">${esc(o.term)}</span>
-                ${o.featured ? `<span class="badge badge-red" style="margin-left:8px;">Key Conflict Candidate</span>` : ""}
+                ${o.featured ? `<span class="badge badge-red" style="margin-left:8px;">${esc(t("ovpKeyBadge"))}</span>` : ""}
               </div>
               <div class="chip-row">
                 ${o.materias.map((m) => `<span class="badge badge-blue">${esc(m)}</span>`).join("")}
-                <span class="badge badge-slate">${o.statute_count} statutes · ${open ? "▾" : "▸"}</span>
+                <span class="badge badge-slate">${esc(t("ovpStatutesUnit", { n: o.statute_count }))} · ${open ? "▾" : "▸"}</span>
               </div>
             </div>
             ${open ? `
@@ -1455,11 +1500,11 @@
                     <p class="def-item-text">“${esc(d.definition)}”</p>
                     <div style="margin-top:8px;font-size:12px;">
                       <code>${esc(d.law)}</code>
-                      ${d.pdf_url ? ` · <a href="${esc(d.pdf_url)}" target="_blank" rel="noopener">Official PDF ↗</a>` : ""}
+                      ${d.pdf_url ? ` · <a href="${esc(d.pdf_url)}" target="_blank" rel="noopener">${esc(t("ovpOfficialPdf"))}</a>` : ""}
                     </div>
                   </div>
                 `).join("")}
-                ${o.definitions.length > 24 ? `<div style="grid-column:1/-1;font-size:12.5px;color:var(--text-muted);">Showing first 24 of ${o.definitions.length} distinct statute definitions (remaining are municipal tax statutes with identical wording).</div>` : ""}
+                ${o.definitions.length > 24 ? `<div style="grid-column:1/-1;font-size:12.5px;color:var(--text-muted);">${esc(t("ovpTruncated", { n: o.definitions.length }))}</div>` : ""}
               </div>
             ` : ""}
           </article>
@@ -1468,10 +1513,10 @@
     `;
 
     const sInput = document.getElementById("ov-search");
-    let t;
+    let ovTimer;
     sInput.addEventListener("input", () => {
-      clearTimeout(t);
-      t = setTimeout(() => {
+      clearTimeout(ovTimer);
+      ovTimer = setTimeout(() => {
         state.overlapSearch = sInput.value;
         renderOverlaps();
         const el = document.getElementById("ov-search");
@@ -1515,34 +1560,32 @@
     root.innerHTML = `
       <div class="section-header">
         <div>
-          <h1 class="section-title">Official El Salvador Statute Catalog (${fmtNum(statutes.length)} Laws)</h1>
-          <p class="section-desc">
-            Complete corpus of active (<em>Vigente</em>) Salvadoran legislation downloaded from CSJ CENDOC and Asamblea Legislativa across all 33 legal domains. Click a fault badge to jump directly to its verified proofs.
-          </p>
+          <h1 class="section-title">${esc(t("stTitle", { n: fmtNum(statutes.length) }))}</h1>
+          <p class="section-desc">${t("stDesc")}</p>
         </div>
       </div>
 
       <div class="filter-bar">
-        <input type="search" id="st-search" class="input search-input" placeholder="Search statute title, SV_ code, decree number, or date…" value="${esc(state.statuteSearch)}" />
+        <input type="search" id="st-search" class="input search-input" placeholder="${esc(t("stSearchPh"))}" value="${esc(state.statuteSearch)}" />
         <select id="st-materia" class="select">
-          <option value="">All 33 Legal Domains</option>
+          <option value="">${esc(t("stAllDomains"))}</option>
           ${materias.map((m) => `<option value="${esc(m)}" ${state.statuteMateria === m ? "selected" : ""}>${esc(m)}</option>`).join("")}
         </select>
         <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;cursor:pointer;">
-          <input type="checkbox" id="st-faults" ${state.statuteFaultsOnly ? "checked" : ""} /> Only Statutes with Confirmed Faults
+          <input type="checkbox" id="st-faults" ${state.statuteFaultsOnly ? "checked" : ""} /> ${esc(t("stFaultsOnly"))}
         </label>
-        <span style="margin-left:auto;font-size:13px;color:var(--text-muted);"><strong>${fmtNum(list.length)}</strong> statutes</span>
+        <span style="margin-left:auto;font-size:13px;color:var(--text-muted);">${t("stCount", { n: fmtNum(list.length) })}</span>
       </div>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
-              <th>Statute</th>
-              <th>Domain</th>
-              <th>Diario Oficial</th>
-              <th>Verification Status</th>
-              <th>Links</th>
+              <th>${esc(t("colStatute"))}</th>
+              <th>${esc(t("colDomain"))}</th>
+              <th>${esc(t("colDO"))}</th>
+              <th>${esc(t("colStatus"))}</th>
+              <th>${esc(t("colLinks"))}</th>
             </tr>
           </thead>
           <tbody>
@@ -1557,12 +1600,12 @@
                 <td>
                   <div class="chip-row">
                     ${s.genuine_faults > 0
-                      ? `<button class="badge badge-red" style="cursor:pointer;" data-jump-law="${esc(s.code)}" data-jump-scope="genuine">${s.genuine_faults} confirmed genuine →</button>`
+                      ? `<button class="badge badge-red" style="cursor:pointer;" data-jump-law="${esc(s.code)}" data-jump-scope="genuine">${esc(t("stConfirmedChip", { n: s.genuine_faults }))}</button>`
                       : s.proved_faults > 0
-                        ? `<button class="badge badge-amber" style="cursor:pointer;" data-jump-law="${esc(s.code)}" data-jump-scope="proved">${s.proved_faults} proved (triaged) →</button>`
-                        : `<span class="badge badge-green">✓ 0 structural faults</span>`}
+                        ? `<button class="badge badge-amber" style="cursor:pointer;" data-jump-law="${esc(s.code)}" data-jump-scope="proved">${esc(t("stProvedChip", { n: s.proved_faults }))}</button>`
+                        : `<span class="badge badge-green">${esc(t("stZeroChip"))}</span>`}
                     ${s.outdated_faults > 0
-                      ? `<button class="badge badge-slate" style="cursor:pointer;" data-jump-law="${esc(s.code)}" data-jump-scope="outdated">${s.outdated_faults} outdated</button>`
+                      ? `<button class="badge badge-slate" style="cursor:pointer;" data-jump-law="${esc(s.code)}" data-jump-scope="outdated">${esc(t("stOutdatedChip", { n: s.outdated_faults }))}</button>`
                       : ""}
                   </div>
                 </td>
@@ -1577,21 +1620,21 @@
           </tbody>
         </table>
         <div class="pagination">
-          <div>Showing <strong>${startIdx + 1}–${Math.min(startIdx + pageSize, list.length)}</strong> of <strong>${fmtNum(list.length)}</strong> statutes</div>
+          <div>${t("showingStatutes", { a: startIdx + 1, b: Math.min(startIdx + pageSize, list.length), total: fmtNum(list.length) })}</div>
           <div class="chip-row">
-            <button class="btn-ghost btn-sm" id="st-prev" ${state.statutePage <= 1 ? "disabled" : ""}>← Prev</button>
-            <span>Page ${state.statutePage} / ${totalPages}</span>
-            <button class="btn-ghost btn-sm" id="st-next" ${state.statutePage >= totalPages ? "disabled" : ""}>Next →</button>
+            <button class="btn-ghost btn-sm" id="st-prev" ${state.statutePage <= 1 ? "disabled" : ""}>${esc(t("pagePrev"))}</button>
+            <span>${esc(t("pageLabel", { page: state.statutePage, total: totalPages }))}</span>
+            <button class="btn-ghost btn-sm" id="st-next" ${state.statutePage >= totalPages ? "disabled" : ""}>${esc(t("pageNext"))}</button>
           </div>
         </div>
       </div>
     `;
 
     const sInput = document.getElementById("st-search");
-    let t;
+    let stTimer;
     sInput.addEventListener("input", () => {
-      clearTimeout(t);
-      t = setTimeout(() => {
+      clearTimeout(stTimer);
+      stTimer = setTimeout(() => {
         state.statuteSearch = sInput.value; state.statutePage = 1; renderStatutes();
         const el = document.getElementById("st-search");
         if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
@@ -1610,24 +1653,30 @@
   }
 
   /* -------------------- Router & Global Shortcuts -------------------- */
-  async function renderRoute() {
+  async function renderRoute(reopenDrawerIdx = -1) {
     const { openId } = parseHash();
     updateNavHighlight();
     closeFaultDrawer();
-    root.innerHTML = `<div class="loading-state">Loading…</div>`;
+    root.innerHTML = `<div class="loading-state">${esc(t("loadingShort"))}</div>`;
     try {
       if (state.tab === "overview") await renderOverview();
-      else if (state.tab === "faults") await renderFaults(openId);
+      else if (state.tab === "faults") {
+        await renderFaults(openId);
+        if (reopenDrawerIdx >= 0 && reopenDrawerIdx < state.filteredFaults.length) {
+          openFaultDrawer(reopenDrawerIdx);
+        }
+      }
       else if (state.tab === "semantics") await renderSemantics();
       else if (state.tab === "overlaps") await renderOverlaps();
       else if (state.tab === "statutes") await renderStatutes();
     } catch (err) {
-      root.innerHTML = `<div class="empty-state"><strong>Error loading explorer data:</strong> ${esc(err.message)}<br/><small>If opening locally from <code>file://</code>, serve via <code>python3 -m http.server -d docs 8080</code>.</small></div>`;
+      root.innerHTML = `<div class="empty-state"><strong>${esc(t("errorLoad"))}</strong> ${esc(err.message)}<br/><small>${t("errorLocalHint")}</small></div>`;
     }
   }
 
   function init() {
     initTheme();
+    initLang();
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.addEventListener("click", () => navigate(btn.dataset.tab));
     });
@@ -1652,7 +1701,7 @@
       }
     });
 
-    window.addEventListener("hashchange", renderRoute);
+    window.addEventListener("hashchange", () => renderRoute());
     renderRoute();
   }
 

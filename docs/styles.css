@@ -230,6 +230,32 @@ a:hover { text-decoration: underline; }
   text-decoration: none;
 }
 
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--surface-alt);
+}
+.lang-opt {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 9px;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+}
+.lang-opt:hover { color: var(--text); }
+.lang-opt.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+[data-theme="dark"] .lang-opt.active { color: #0b0f17; }
+
 .trust-strip {
   background: var(--surface-alt);
   border-top: 1px solid var(--border);
