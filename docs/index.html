@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Salvador Law — Lean 4 Formal Verification Explorer</title>
+  <meta name="description" content="Interactive formal verification explorer for all 1,055 Vigente statutes of El Salvador: 206 confirmed genuine structural defects, 14 Lean 4 semantic theorems, 74 multi-statute term overlaps, and interactive proof playgrounds." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <a href="#overview" class="brand-link">
+          <span class="brand-mark" aria-hidden="true">SV</span>
+          <div>
+            <div class="brand-title">El Salvador Law · Formal Verification</div>
+            <div class="brand-sub">Lean 4.35.0 Kernel Proofs across 1,055 <em>Vigente</em> Statutes</div>
+          </div>
+        </a>
+      </div>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-btn" data-tab="overview">Overview</button>
+        <button class="nav-btn" data-tab="faults">Fault Explorer <span class="nav-pill" id="nav-fault-count">206</span></button>
+        <button class="nav-btn" data-tab="semantics">Semantic Proofs <span class="nav-pill">14</span></button>
+        <button class="nav-btn" data-tab="overlaps">Term Overlaps <span class="nav-pill">74</span></button>
+        <button class="nav-btn" data-tab="statutes">Statute Catalog <span class="nav-pill">1,066</span></button>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="https://github.com/nicolasburtey/el-salvador-laws" target="_blank" rel="noopener" title="View Lean 4 Repository on GitHub">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="icon-btn" id="theme-toggle" type="button" title="Toggle light/dark theme" aria-label="Toggle light or dark theme">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+    <div class="trust-strip">
+      <div class="trust-inner">
+        <span class="trust-badge ok">✓ Lean 4.35.0 Kernel Verified</span>
+        <span class="trust-item"><strong>213/213</strong> lake build jobs</span>
+        <span class="trust-sep">·</span>
+        <span class="trust-item"><strong>0</strong> sorry</span>
+        <span class="trust-sep">·</span>
+        <span class="trust-item"><strong>0</strong> native_decide</span>
+        <span class="trust-sep">·</span>
+        <span class="trust-item"><strong>0</strong> custom axioms</span>
+        <span class="trust-sep">·</span>
+        <span class="trust-item">Sources: CSJ CENDOC, SSF &amp; Asamblea Legislativa</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="app-root">
+    <div class="loading-state">Loading verified El Salvador statutory data…</div>
+  </main>
+
+  <!-- Slide-over Fault Proof Inspector Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="fault-drawer" aria-hidden="true" role="dialog" aria-label="Fault proof details">
+    <div class="drawer-header">
+      <div class="drawer-header-meta" id="drawer-badges"></div>
+      <div class="drawer-nav-controls">
+        <button class="btn-ghost btn-sm" id="drawer-prev" title="Previous fault (↑)">↑ Prev</button>
+        <button class="btn-ghost btn-sm" id="drawer-next" title="Next fault (↓)">↓ Next</button>
+        <button class="btn-ghost btn-sm" id="drawer-close" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>El Salvador Law · Formal Verification Explorer</strong> — Machine-checked statutory audits inspired by
+        <a href="https://lexifina.com/blog/logical-errors-in-us-law" target="_blank" rel="noopener">Lexifina's Lean 4 methodology</a>.
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/nicolasburtey/el-salvador-laws/blob/main/REPORT.md" target="_blank" rel="noopener">Banking Report</a>
+        <span>·</span>
+        <a href="https://github.com/nicolasburtey/el-salvador-laws/blob/main/NATIONAL_REPORT.md" target="_blank" rel="noopener">National Report</a>
+        <span>·</span>
+        <a href="https://github.com/nicolasburtey/el-salvador-laws" target="_blank" rel="noopener">Source &amp; Proofs</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-.PHONY: download extract parse generate build audit verify fmt clean \
+.PHONY: download extract parse generate build audit verify fmt clean site serve \
         fetch-national download-national extract-national parse-national generate-national triage-national semantics-national build-national verify-national
 
 download:
@@ -49,6 +49,12 @@ verify-national: extract-national parse-national generate-national triage-nation
 
 fmt:
 	alejandra .
+
+site:
+	python3 tools/build_site.py
+
+serve: site
+	python3 -m http.server -d docs 8080
 
 clean:
 	rm -rf build .lake
