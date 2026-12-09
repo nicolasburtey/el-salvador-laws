@@ -1,0 +1,251 @@
+{
+  "statutes_modeled": 1055,
+  "domains": 33,
+  "lean_shards": 49,
+  "articles": 40477,
+  "derogated_articles": 1239,
+  "subdivisions": 39724,
+  "valid_refs_proved": 7467,
+  "mechanical_faults_proved": 532,
+  "outdated_faults_flagged": 769,
+  "proved_by_kind": {
+    "subdivisionGap": 19,
+    "duplicateArticle": 222,
+    "articleGap": 64,
+    "refToDerogated": 89,
+    "danglingRef": 138
+  },
+  "by_family": {
+    "numbering": 305,
+    "reference": 227,
+    "outdated": 769
+  },
+  "by_kind": {
+    "subdivisionGap": 19,
+    "duplicateArticle": 222,
+    "articleGap": 64,
+    "refToDerogated": 89,
+    "danglingRef": 138,
+    "supersededLawRef": 218,
+    "preDollarizationFigure": 502,
+    "staleInstitution": 49
+  },
+  "proved_by_materia": {
+    "Administrativa": 213,
+    "Judiciales": 60,
+    "Tributaria": 33,
+    "Bancaria": 33,
+    "Civil": 25,
+    "Economía": 17,
+    "Agraria": 15,
+    "Salud": 12,
+    "Notarial": 10,
+    "Ambiental": 10,
+    "Tránsito y Seguridad Vial": 10,
+    "Penal": 8,
+    "Registral": 8,
+    "Marítimo": 7,
+    "Seguridad Pública y Privada": 7,
+    "Municipal": 7,
+    "Telecomunicaciones": 7,
+    "Energía": 7,
+    "Electoral": 7,
+    "Educación": 6,
+    "Consular": 6,
+    "Mercantil": 5,
+    "Familia": 4,
+    "Aduanal": 4,
+    "Laboral": 3,
+    "Financiera": 2,
+    "Aeronáutico": 2,
+    "Menores": 2,
+    "Derechos Humanos": 1,
+    "Constitucional": 1
+  },
+  "all_by_materia": {
+    "Administrativa": 358,
+    "Tributaria": 128,
+    "Judiciales": 109,
+    "Bancaria": 75,
+    "Agraria": 69,
+    "Civil": 68,
+    "Economía": 54,
+    "Mercantil": 53,
+    "Salud": 44,
+    "Penal": 35,
+    "Financiera": 31,
+    "Laboral": 29,
+    "Electoral": 26,
+    "Marítimo": 25,
+    "Telecomunicaciones": 21,
+    "Notarial": 19,
+    "Ambiental": 19,
+    "Registral": 19,
+    "Tránsito y Seguridad Vial": 19,
+    "Seguridad Pública y Privada": 16,
+    "Municipal": 13,
+    "Familia": 12,
+    "Educación": 10,
+    "Energía": 10,
+    "Consular": 10,
+    "Aduanal": 9,
+    "Civil y Mercantil": 5,
+    "Constitucional": 4,
+    "Aeronáutico": 4,
+    "Derechos Humanos": 3,
+    "Menores": 3,
+    "Turismo": 1
+  },
+  "top_statutes_proved_faults": [
+    {
+      "code": "SV_559413",
+      "title": "LEY DE LA ADMINISTRACION NACIONAL DE ACUEDUCTOS Y ALCANTARILLADOS",
+      "faults": 96
+    },
+    {
+      "code": "SV_559172",
+      "title": "DISPOSICIONES GENERALES DE PRESUPUESTOS",
+      "faults": 69
+    },
+    {
+      "code": "SV_559674",
+      "title": "LEY ORGANICA JUDICIAL",
+      "faults": 55
+    },
+    {
+      "code": "SV_558804",
+      "title": "CODIGO CIVIL",
+      "faults": 17
+    },
+    {
+      "code": "SV_559232",
+      "title": "LEY DE BANCOS",
+      "faults": 14
+    },
+    {
+      "code": "SV_559346",
+      "title": "LEY DE EXPLORACION Y EXPLOTACION DE YACIMIENTOS DE HIDROCARBUROS",
+      "faults": 9
+    },
+    {
+      "code": "SV_559349",
+      "title": "LEY DE IMPUESTO A LA TRANSFERENCIA DE BIENES MUEBLES Y A LA PRESTACION DE SERVICIOS",
+      "faults": 7
+    },
+    {
+      "code": "SV_559533",
+      "title": "LEY DEL EJERCICIO NOTARIAL DE LA JURISDICCION VOLUNTARIA Y DE OTRAS DILIGENCIAS",
+      "faults": 7
+    },
+    {
+      "code": "SV_558818",
+      "title": "CODIGO MUNICIPAL",
+      "faults": 6
+    },
+    {
+      "code": "SV_559530",
+      "title": "LEY DEL CREDITO RURAL",
+      "faults": 6
+    },
+    {
+      "code": "SV_559631",
+      "title": "LEY GENERAL DE ELECTRICIDAD",
+      "faults": 6
+    },
+    {
+      "code": "SV_558806",
+      "title": "CODIGO DE COMERCIO",
+      "faults": 5
+    },
+    {
+      "code": "SV_559548",
+      "title": "LEY DEL INSTITUTO DE PREVISION SOCIAL DE LA FUERZA ARMADA",
+      "faults": 5
+    },
+    {
+      "code": "SV_559672",
+      "title": "LEY ORGANICA DEL SERVICIO CONSULAR DE LA REPUBLICA DE EL SALVADOR",
+      "faults": 5
+    },
+    {
+      "code": "SV_629621",
+      "title": "LEY REGLAMENTARIA DE MARINA",
+      "faults": 5
+    },
+    {
+      "code": "SV_659862",
+      "title": "CODIGO ELECTORAL",
+      "faults": 5
+    },
+    {
+      "code": "SV_558815",
+      "title": "CODIGO DE SALUD",
+      "faults": 4
+    },
+    {
+      "code": "SV_559271",
+      "title": "LEY DE CREACION DEL CENTRO NACIONAL DE TECNOLOGIA AGROPECUARIA Y FORESTAL",
+      "faults": 4
+    },
+    {
+      "code": "SV_559378",
+      "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NUEVA ESPARTA, DEL DEPARTAMENTO DE LA UNION",
+      "faults": 4
+    },
+    {
+      "code": "SV_559458",
+      "title": "LEY DE PRIVATIZACION DE LA ADMINISTRACION NACIONAL DE TELECOMUNICACIONES",
+      "faults": 4
+    },
+    {
+      "code": "SV_559486",
+      "title": "LEY DE REGISTRO DE COMERCIO",
+      "faults": 4
+    },
+    {
+      "code": "SV_559537",
+      "title": "LEY DEL FONDO DE CONSERVACION VIAL",
+      "faults": 4
+    },
+    {
+      "code": "SV_559588",
+      "title": "LEY DEL SISTEMA NACIONAL DE INVERSIONES PUBLICAS",
+      "faults": 4
+    },
+    {
+      "code": "SV_559666",
+      "title": "LEY ORGANICA DEL BANCO CENTRAL DE RESERVA DE EL SALVADOR",
+      "faults": 4
+    },
+    {
+      "code": "SV_900964",
+      "title": "LEY DE GESTION INTEGRAL DE RESIDUOS Y FOMENTO AL RECICLAJE",
+      "faults": 4
+    },
+    {
+      "code": "SV_558811",
+      "title": "CODIGO DE JUSTICIA MILITAR",
+      "faults": 3
+    },
+    {
+      "code": "SV_559185",
+      "title": "DISPOSICIONES SOBRE EMBARGABILIDAD DE SUELDOS DE LOS EMPLEADOS PUBLICOS (MEDIDAS PROTECTORAS DEL SALARIO DE LOS EMPLEADOS PUBLICOS)",
+      "faults": 3
+    },
+    {
+      "code": "SV_559396",
+      "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ROSA DE LIMA, DEPARTAMENTO DE LA UNION",
+      "faults": 3
+    },
+    {
+      "code": "SV_559501",
+      "title": "LEY DE SIMPLIFICACION ADUANERA",
+      "faults": 3
+    },
+    {
+      "code": "SV_559506",
+      "title": "LEY DE TELECOMUNICACIONES",
+      "faults": 3
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "statutes": 25,
+  "articles": 2316,
+  "derogated_articles": 124,
+  "subdivisions": 2863,
+  "valid_refs_proved": 708,
+  "mechanical_faults_proved": 38,
+  "outdated_faults_flagged": 85,
+  "by_family": {
+    "numbering": 3,
+    "reference": 35,
+    "outdated": 85
+  },
+  "by_kind": {
+    "duplicateArticle": 1,
+    "articleGap": 1,
+    "subdivisionGap": 1,
+    "refToDerogated": 18,
+    "danglingRef": 17,
+    "staleInstitution": 22,
+    "supersededLawRef": 28,
+    "preDollarizationFigure": 35
+  },
+  "by_law": {
+    "LESFGD": 3,
+    "LRSIHC": 1,
+    "LB": 31,
+    "LBCSAC": 10,
+    "LBI": 1,
+    "LFI": 4,
+    "LICOA": 15,
+    "LOBCR": 6,
+    "LAEVC": 1,
+    "LAFT": 1,
+    "LCCME": 2,
+    "LFIF": 2,
+    "LMV": 13,
+    "LSGR": 1,
+    "LSRSF": 21,
+    "LSS": 9,
+    "LSTC": 1,
+    "LTA": 1
+  }
+}
