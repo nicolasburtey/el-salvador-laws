@@ -582,6 +582,7 @@ def main() -> int:
         + [f"import EsLawNational.Laws.{s}" for s in sorted(shards)]
         + [f"import EsLawNational.Refs.{s}" for s in ref_shards]
         + [f"import EsLawNational.Faults.{s}" for s in fault_shards]
+        + ["import EsLawNational.Semantics.NationalConflicts"]
     )
     (ROOT / "EsLawNational.lean").write_text("\n".join(root_lines) + "\n", encoding="utf-8")
 

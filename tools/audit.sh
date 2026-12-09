@@ -44,3 +44,18 @@ import EsLaw
 #print axioms EsLaw.BillLint.LBArt10Repeal.original_bill_fault_count
 #print axioms EsLaw.BillLint.LBArt10Repeal.revised_bill_clean
 EOF
+
+if [ -f EsLawNational.lean ]; then
+  echo "3. Verifying Lean kernel axioms on nationwide Hohfeldian semantic theorems..."
+  lake env lean --stdin <<'EOF'
+import EsLawNational.Semantics.NationalConflicts
+#print axioms EsLawNational.Semantics.doctrina_legal_threshold_conflict
+#print axioms EsLawNational.Semantics.fosofamilia_art2_coverage_gap
+#print axioms EsLawNational.Semantics.mype_vs_fosofamilia_classification_conflict
+#print axioms EsLawNational.Semantics.datos_personales_scope_conflict
+#print axioms EsLawNational.Semantics.consentimiento_informado_ontological_conflict
+#print axioms EsLawNational.Semantics.codigo_penal_ip_safe_harbor_broken
+#print axioms EsLawNational.Semantics.municipal_tax_penal_code_435_nonexistent
+#print axioms EsLawNational.Semantics.nationalSemanticFaults_ok
+EOF
+fi

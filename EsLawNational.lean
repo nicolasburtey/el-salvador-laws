@@ -147,3 +147,4 @@ import EsLawNational.Faults.Tributaria_3
 import EsLawNational.Faults.Tributaria_4
 import EsLawNational.Faults.Tributaria_5
 import EsLawNational.Faults.Turismo
+import EsLawNational.Semantics.NationalConflicts

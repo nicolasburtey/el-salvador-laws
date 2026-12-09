@@ -1,5 +1,5 @@
 .PHONY: download extract parse generate build audit verify fmt clean \
-        fetch-national download-national extract-national parse-national generate-national build-national verify-national
+        fetch-national download-national extract-national parse-national generate-national triage-national semantics-national build-national verify-national
 
 download:
 	python3 tools/download_laws.py
@@ -36,10 +36,16 @@ parse-national:
 generate-national:
 	python3 tools/gen_national_lean.py
 
+triage-national:
+	python3 tools/triage_national.py
+
+semantics-national:
+	python3 tools/analyze_semantics.py
+
 build-national:
 	lake build EsLawNational
 
-verify-national: extract-national parse-national generate-national build-national audit
+verify-national: extract-national parse-national generate-national triage-national semantics-national build-national audit
 
 fmt:
 	alejandra .

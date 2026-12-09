@@ -1,0 +1,4213 @@
+[
+  {
+    "norm_term": "contribuyente",
+    "statute_count": 81,
+    "materias": [
+      "Administrativa",
+      "Economía",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_1079086",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ANTIGUO CUSCATLAN, DEL DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559358",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DE LA ALCALDIA MUNICIPAL DE EREGUAYQUIN, DEL DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559359",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DE LA ALCALDIA MUNICIPAL DE QUELEPA, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559360",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DE LA ALCALDIA MUNICIPAL DE SAN RAFAEL OBRAJUELO, DEL DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559361",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE AGUA CALIENTE, DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559362",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ALEGRIA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559363",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ANAMOROS, DEL DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559364",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE AYUTUXTEPEQUE, DEL DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559365",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHAPELTIQUE, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559366",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHAPELTIQUE, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559367",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHILANGA, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559368",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHINAMECA, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559369",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHIRILAGUA, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559370",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE EL TRANSITO, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559371",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE HUIZUCAR, DEL DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559372",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE LA REINA, DEL DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559373",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE MASAHUAT, DEL DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559374",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE MEJICANOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559375",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE MERCEDES UMAÑA, DEL DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559376",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NAHULINGO, DEL DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559377",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NOMBRE DE JESUS, DEL DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559378",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NUEVA ESPARTA, DEL DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559379",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NUEVA GUADALUPE, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559380",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SACACOYO, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559381",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN BUENAVENTURA, DEL DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559382",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN ILDEFONSO DEL DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559383",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN LUIS LA HERRADURA, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559384",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN MARCOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559386",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CONCEPCION DE ORIENTE, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559387",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CONCHAGUA, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559390",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE NUEVA SAN SALVADOR, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559392",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SAN CAYETANO ISTEPEQUE, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559394",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ANA, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": ", Sujeto Pasivo respecto al cual se verifica el Hecho Generador",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559395",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ELENA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559397",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ROSA GUACHIPILIN, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559398",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE TEJUTEPEQUE, DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559399",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE TEXISTEPEQUE, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_559400",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE ZACATECOLUCA, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_562532",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE LA LIBERTAD, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Economía",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_562581",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN PEDRO PERULAPAN, DEL DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_569014",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SALCOATITAN, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_569015",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SOYAPANGO, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_569078",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SANTA ANA, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_570308",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN LORENZO, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_570425",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE JUTIAPA, DEL DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_576480",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN JOSE VILLANUEVA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Administrativa",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifi ca el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_584372",
+        "title": "LEY DE IMPUESTO A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE APOPA, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_590250",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SANTA TECLA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_590259",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN CARLOS, DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_590429",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE BERLIN, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_592814",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE YUCUAIQUIN, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_594061",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN JORGE, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_644903",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN LUIS TALPA, DEL DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_644930",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE JOCORO, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_644947",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE DOLORES, DEL DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_644956",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE GUATAJIAGUA, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_644972",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SOCIEDAD, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_644977",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHILTIUPAN, DEL DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_645950",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN BARTOLOME PERULAPIA, DEL DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_645951",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE DE CALUCO, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_647165",
+        "title": "LEY DE IMPUESTOS MUNICIPALES A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE TEPETITAN, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_677488",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE JICALAPA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_696283",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE POLOROS, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_751690",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTIAGO DE MARIA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_755729",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TECOLUCA, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_766563",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ORATORIO DE CONCEPCION, DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_770142",
+        "title": "LEY DE IMPUESTOS A LAS ACTIVIDADES ECONOMICAS DEL MUNICIPIO DE SANTIAGO TEXACUANGOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_775652",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SAN JUAN NONUALCO, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_781686",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE ESTANZUELAS, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_801047",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE CUISNAHUAT, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_811194",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE EL ROSARIO, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_811209",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE GUADALUPE, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_852695",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SANTO TOMAS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_860378",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE JUAYUA, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_860383",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE NEJAPA, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_872003",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TONACATEPEQUE, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_876343",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE ILOPANGO, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "10",
+        "definition": "sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_879068",
+        "title": "LEY DE IMPUESTOS A LAS ACTIVIDADES ECONOMICAS DEL MUNICIPIO DE EL DIVISADERO, DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_886146",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE POTONICO, DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_901425",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TENANCINGO, DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "11",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de",
+        "style": "inline"
+      },
+      {
+        "term": "contribuyente",
+        "norm_term": "contribuyente",
+        "law": "SV_921493",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE PUERTO EL TRIUNFO, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "el sujeto pasivo respecto al cual se verifica el hecho generador de la",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "responsable",
+    "statute_count": 56,
+    "materias": [
+      "Administrativa",
+      "Economía",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_1079086",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ANTIGUO CUSCATLAN, DEL DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559358",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DE LA ALCALDIA MUNICIPAL DE EREGUAYQUIN, DEL DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559359",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DE LA ALCALDIA MUNICIPAL DE QUELEPA, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559360",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DE LA ALCALDIA MUNICIPAL DE SAN RAFAEL OBRAJUELO, DEL DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559361",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE AGUA CALIENTE, DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559362",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ALEGRIA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559363",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ANAMOROS, DEL DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559364",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE AYUTUXTEPEQUE, DEL DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559365",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHAPELTIQUE, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559366",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHAPELTIQUE, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559367",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHILANGA, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559368",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHINAMECA, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559369",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHIRILAGUA, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559370",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE EL TRANSITO, DEL DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559371",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE HUIZUCAR, DEL DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559372",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE LA REINA, DEL DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559373",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE MASAHUAT, DEL DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559374",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE MEJICANOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559375",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE MERCEDES UMAÑA, DEL DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559376",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NAHULINGO, DEL DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559377",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NOMBRE DE JESUS, DEL DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559378",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NUEVA ESPARTA, DEL DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559379",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE NUEVA GUADALUPE, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559380",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SACACOYO, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559381",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN BUENAVENTURA, DEL DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559382",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN ILDEFONSO DEL DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559383",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN LUIS LA HERRADURA, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_559384",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN MARCOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_562532",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE LA LIBERTAD, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Economía",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_562581",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN PEDRO PERULAPAN, DEL DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_569014",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SALCOATITAN, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_569015",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SOYAPANGO, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_569078",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SANTA ANA, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_570308",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN LORENZO, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_570325",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CIUDAD DELGADO, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "10",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_570425",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE JUTIAPA, DEL DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_576480",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN JOSE VILLANUEVA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Administrativa",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_584372",
+        "title": "LEY DE IMPUESTO A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE APOPA, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_590250",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SANTA TECLA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_590259",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN CARLOS, DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_590429",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE BERLIN, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_592814",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE YUCUAIQUIN, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_594061",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN JORGE, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_644903",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN LUIS TALPA, DEL DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyentes, por mandato expreso de la Ley",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_644930",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE JOCORO, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_644947",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE DOLORES, DEL DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_644956",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE GUATAJIAGUA, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_644972",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SOCIEDAD, DEL DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_644977",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE CHILTIUPAN, DEL DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_645950",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN BARTOLOME PERULAPIA, DEL DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_645951",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE DE CALUCO, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_677488",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE JICALAPA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_696283",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE POLOROS, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_751690",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTIAGO DE MARIA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_766563",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ORATORIO DE CONCEPCION, DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquel que sin ser contribuyente por mandato expreso de la ley debe",
+        "style": "inline"
+      },
+      {
+        "term": "responsable",
+        "norm_term": "responsable",
+        "law": "SV_921493",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE PUERTO EL TRIUNFO, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "7",
+        "definition": "aquél que sin ser contribuyente por mandato expreso de la Ley debe",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "capital contable",
+    "statute_count": 16,
+    "materias": [
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_751690",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTIAGO DE MARIA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "valor total de los activos que se",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_755729",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TECOLUCA, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_766563",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE ORATORIO DE CONCEPCION, DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_770142",
+        "title": "LEY DE IMPUESTOS A LAS ACTIVIDADES ECONOMICAS DEL MUNICIPIO DE SANTIAGO TEXACUANGOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_775652",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SAN JUAN NONUALCO, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_801047",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE CUISNAHUAT, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_811194",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE EL ROSARIO, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_811209",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE GUADALUPE, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se posee",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_852695",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SANTO TOMAS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_860378",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE JUAYUA, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se posee",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_860383",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE NEJAPA, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_872003",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TONACATEPEQUE, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se posee",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_876343",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE ILOPANGO, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_879068",
+        "title": "LEY DE IMPUESTOS A LAS ACTIVIDADES ECONOMICAS DEL MUNICIPIO DE EL DIVISADERO, DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se poseen",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_886146",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE POTONICO, DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "el valor total de los activos que se posee",
+        "style": "inline"
+      },
+      {
+        "term": "capital contable",
+        "norm_term": "capital contable",
+        "law": "SV_901425",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TENANCINGO, DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "13",
+        "definition": "valor total de los activos que se poseen",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "hecho generador o hecho imponible",
+    "statute_count": 14,
+    "materias": [
+      "Administrativa",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559386",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CONCEPCION DE ORIENTE, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559387",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CONCHAGUA, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559390",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE NUEVA SAN SALVADOR, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559392",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SAN CAYETANO ISTEPEQUE, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559393",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SAN ILDEFONSO, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el suspuesto previsto en la Ley que",
+        "style": "inline"
+      },
+      {
+        "term": "Hecho Generador o Hecho Imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559394",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ANA, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559395",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ELENA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559397",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ROSA GUACHIPILIN, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559398",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE TEJUTEPEQUE, DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559399",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE TEXISTEPEQUE, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559400",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE ZACATECOLUCA, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_559638",
+        "title": "LEY GENERAL TRIBUTARIA MUNICIPAL",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "el supuesto previsto en la ley u ordenanza",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_576480",
+        "title": "LEY DE IMPUESTOS A LA ACTIVIDAD ECONOMICA DEL MUNICIPIO DE SAN JOSE VILLANUEVA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Administrativa",
+        "art_num": "9",
+        "definition": "toda actividad económica que se desarrolla",
+        "style": "inline"
+      },
+      {
+        "term": "hecho generador o hecho imponible",
+        "norm_term": "hecho generador o hecho imponible",
+        "law": "SV_781686",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE ESTANZUELAS, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "2",
+        "definition": "el supuesto previsto en la Ley que cuando",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "responsable de",
+    "statute_count": 14,
+    "materias": [
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_755729",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TECOLUCA, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente,",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_770142",
+        "title": "LEY DE IMPUESTOS A LAS ACTIVIDADES ECONOMICAS DEL MUNICIPIO DE SANTIAGO TEXACUANGOS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal aquel que sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_775652",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SAN JUAN NONUALCO, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquél que sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_801047",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE CUISNAHUAT, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_811194",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE EL ROSARIO, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_811209",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE GUADALUPE, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_852695",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SANTO TOMAS, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_860378",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE JUAYUA, DEPARTAMENTO DE SONSONATE",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que, sin ser contribuyente,",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_860383",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE NEJAPA, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que, sin ser contribuyente,",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_872003",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TONACATEPEQUE, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente,",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_876343",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE ILOPANGO, DEPARTAMENTO DE SAN SALVADOR",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_879068",
+        "title": "LEY DE IMPUESTOS A LAS ACTIVIDADES ECONOMICAS DEL MUNICIPIO DE EL DIVISADERO, DEPARTAMENTO DE MORAZAN",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal aquel que, sin ser contribuyente",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_886146",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE POTONICO, DEPARTAMENTO DE CHALATENANGO",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que sin ser contribuyente,",
+        "style": "inline"
+      },
+      {
+        "term": "responsable de",
+        "norm_term": "responsable de",
+        "law": "SV_901425",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE TENANCINGO, DEPARTAMENTO DE CUSCATLAN",
+        "materia": "Tributaria",
+        "art_num": "12",
+        "definition": "obligación tributaria municipal, aquel que, sin ser contribuyente,",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "empresa comercial",
+    "statute_count": 12,
+    "materias": [
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559385",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CHIRILAGUA, DEPARTAMENTO DE SAN MIGUEL",
+        "materia": "Tributaria",
+        "art_num": "8",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559386",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CONCEPCION DE ORIENTE, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "Empresa Comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559387",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE CONCHAGUA, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedica a la compra y venta de",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559392",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SAN CAYETANO ISTEPEQUE, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559393",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SAN ILDEFONSO, DEPARTAMENTO DE SAN VICENTE",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559395",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ELENA, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559396",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ROSA DE LIMA, DEPARTAMENTO DE LA UNION",
+        "materia": "Tributaria",
+        "art_num": "8",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559397",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE SANTA ROSA GUACHIPILIN, DEPARTAMENTO DE SANTA ANA",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559398",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE TEJUTEPEQUE, DEPARTAMENTO DE CABAÑAS",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559400",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE ZACATECOLUCA, DEPARTAMENTO DE LA PAZ",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_559401",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DEL MUNICIPIO DE SAN JOSE VILLANUEVA, DEPARTAMENTO DE LA LIBERTAD",
+        "materia": "Tributaria",
+        "art_num": "6",
+        "definition": "aquella que se dedique a la compra",
+        "style": "inline"
+      },
+      {
+        "term": "empresa comercial",
+        "norm_term": "empresa comercial",
+        "law": "SV_781686",
+        "title": "LEY DE IMPUESTOS MUNICIPALES DE ESTANZUELAS, DEPARTAMENTO DE USULUTAN",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "aquella que se dedique a la",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "prevencion",
+    "statute_count": 4,
+    "materias": [
+      "Administrativa",
+      "Penal",
+      "Seguridad Pública y Privada"
+    ],
+    "definitions": [
+      {
+        "term": "Prevención",
+        "norm_term": "prevencion",
+        "law": "SV_559477",
+        "title": "LEY DE PROTECCION CIVIL, PREVENCION Y MITIGACION DE DESASTRES",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "Acciones destinadas a suprimir o evitar definitivamente las consecuencias posiblemente",
+        "style": "glossary"
+      },
+      {
+        "term": "Prevención",
+        "norm_term": "prevencion",
+        "law": "SV_570421",
+        "title": "LEY ESPECIAL INTEGRAL PARA UNA VIDA LIBRE DE VIOLENCIA PARA LAS MUJERES",
+        "materia": "Penal",
+        "art_num": "8",
+        "definition": "Son normas y políticas para reducir la violencia contra las mujeres interviniendo desde",
+        "style": "glossary"
+      },
+      {
+        "term": "La prevención",
+        "norm_term": "prevencion",
+        "law": "SV_896848",
+        "title": "LEY ESPECIAL PARA LA ATENCION Y PROTECCION INTEGRAL DE PERSONAS EN CONDICION DE DESPLAZAMIENTO FORZADO INTERNO",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "3",
+        "definition": "es el conjunto de medidas destinadas a eliminar o mitigar las causas del",
+        "style": "glossary"
+      },
+      {
+        "term": "Prevención",
+        "norm_term": "prevencion",
+        "law": "SV_998120",
+        "title": "LEY DEL CUERPO DE BOMBEROS DE EL SALVADOR",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "3",
+        "definition": "acciones dirigidas a mitigar los peligros, evitando o disminuyendo el impacto nocivo y",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "renunciado",
+    "statute_count": 4,
+    "materias": [
+      "Administrativa",
+      "Bancaria"
+    ],
+    "definitions": [
+      {
+        "term": "renunciado",
+        "norm_term": "renunciado",
+        "law": "SV_559521",
+        "title": "LEY DEL BANCO DE FOMENTO AGROPECUARIO",
+        "materia": "Bancaria",
+        "art_num": "65",
+        "definition": "domicilio del deudor y señalados el domicilio o domicilios del",
+        "style": "inline"
+      },
+      {
+        "term": "renunciado",
+        "norm_term": "renunciado",
+        "law": "SV_559530",
+        "title": "LEY DEL CREDITO RURAL",
+        "materia": "Bancaria",
+        "art_num": "107",
+        "definition": "domicilio del deudor y señalados el domicilio o domicilios de las",
+        "style": "inline"
+      },
+      {
+        "term": "renunciado",
+        "norm_term": "renunciado",
+        "law": "SV_559548",
+        "title": "LEY DEL INSTITUTO DE PREVISION SOCIAL DE LA FUERZA ARMADA",
+        "materia": "Administrativa",
+        "art_num": "76",
+        "definition": "domicilio del deudor y señalado el domicilio del Instituto y no se",
+        "style": "inline"
+      },
+      {
+        "term": "renunciado",
+        "norm_term": "renunciado",
+        "law": "SV_715159",
+        "title": "LEY ORGANICA DEL BANCO NACIONAL DE FOMENTO INDUSTRIAL Y DE LA CORPORACION SALVADOREÑA DE INVERSIONES",
+        "materia": "Bancaria",
+        "art_num": "99",
+        "definition": "domicilio del deudor y señalados el domicilio o domicilios del Banco",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "usuario",
+    "statute_count": 4,
+    "materias": [
+      "Agraria",
+      "Economía",
+      "Mercantil",
+      "Salud"
+    ],
+    "definitions": [
+      {
+        "term": "usuario",
+        "norm_term": "usuario",
+        "law": "SV_559489",
+        "title": "LEY DE RIEGO Y AVENAMIENTO",
+        "materia": "Agraria",
+        "art_num": "38",
+        "definition": "toda persona natural o jurídica que a",
+        "style": "inline"
+      },
+      {
+        "term": "Usuario",
+        "norm_term": "usuario",
+        "law": "SV_559519",
+        "title": "LEY DE ZONAS FRANCAS INDUSTRIALES Y DE COMERCIALIZACION",
+        "materia": "Economía",
+        "art_num": "2",
+        "definition": "Es la persona natural o jurídica autorizada para gozar de los beneficios de la presente Ley",
+        "style": "glossary"
+      },
+      {
+        "term": "Usuario",
+        "norm_term": "usuario",
+        "law": "SV_752447",
+        "title": "LEY DE DEBERES Y DERECHOS DE LOS PACIENTES Y PRESTADORES DE SERVICIOS DE SALUD",
+        "materia": "Salud",
+        "art_num": "9",
+        "definition": "toda persona que adquiera el derecho a utilizar bienes o servicios de salud.",
+        "style": "glossary"
+      },
+      {
+        "term": "Usuario",
+        "norm_term": "usuario",
+        "law": "SV_898072",
+        "title": "LEY DE COMERCIO ELECTRONICO",
+        "materia": "Mercantil",
+        "art_num": "6",
+        "definition": "Toda persona natural o jurídica que por medios electrónicos contrate bienes o servicios, o",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "agencia",
+    "statute_count": 3,
+    "materias": [
+      "Bancaria",
+      "Economía"
+    ],
+    "definitions": [
+      {
+        "term": "agencia",
+        "norm_term": "agencia",
+        "law": "SV_1100610",
+        "title": "LEY DE BANCOS DE INVERSION",
+        "materia": "Economía",
+        "art_num": "14",
+        "definition": "oficina separada físicamente de la casa matriz u",
+        "style": "inline"
+      },
+      {
+        "term": "agencia",
+        "norm_term": "agencia",
+        "law": "SV_559232",
+        "title": "LEY DE BANCOS",
+        "materia": "Bancaria",
+        "art_num": "22",
+        "definition": "oficina separada físicamente de la casa matriz u",
+        "style": "inline"
+      },
+      {
+        "term": "agencia",
+        "norm_term": "agencia",
+        "law": "SV_559233",
+        "title": "LEY DE BANCOS COOPERATIVOS Y SOCIEDADES DE AHORRO Y CREDITO",
+        "materia": "Bancaria",
+        "art_num": "11",
+        "definition": "la oficina separada físicamente de la casa matriz u",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "comercializacion",
+    "statute_count": 3,
+    "materias": [
+      "Ambiental",
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Comercialización",
+        "norm_term": "comercializacion",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Toda acción realizada por los desarrolladores parcelarios, sean propietarios o no,",
+        "style": "glossary"
+      },
+      {
+        "term": "Comercialización",
+        "norm_term": "comercializacion",
+        "law": "SV_559254",
+        "title": "LEY DE CONSERVACION DE VIDA SILVESTRE",
+        "materia": "Ambiental",
+        "art_num": "4",
+        "definition": "Actividad de comprar, vender o cambiar una especie silvestre por otras con fines",
+        "style": "glossary"
+      },
+      {
+        "term": "Comercialización",
+        "norm_term": "comercializacion",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Toda acción realizada por los desarrolladores parcelarios, sean propietarios o no, o",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "consentimiento informado",
+    "statute_count": 3,
+    "materias": [
+      "Salud"
+    ],
+    "definitions": [
+      {
+        "term": "Consentimiento informado",
+        "norm_term": "consentimiento informado",
+        "law": "SV_1010410",
+        "title": "LEY ESPECIAL SOBRE TRASPLANTE DE CELULAS, TEJIDOS Y ORGANOS HUMANOS",
+        "materia": "Salud",
+        "art_num": "4",
+        "definition": "Decisión de la persona capaz, otorgado de forma expresa, libre,",
+        "style": "glossary"
+      },
+      {
+        "term": "Consentimiento informado",
+        "norm_term": "consentimiento informado",
+        "law": "SV_752447",
+        "title": "LEY DE DEBERES Y DERECHOS DE LOS PACIENTES Y PRESTADORES DE SERVICIOS DE SALUD",
+        "materia": "Salud",
+        "art_num": "9",
+        "definition": "es el documento que contiene la conformidad expresa del paciente o",
+        "style": "glossary"
+      },
+      {
+        "term": "Consentimiento informado",
+        "norm_term": "consentimiento informado",
+        "law": "SV_956030",
+        "title": "LEY NACER CON CARIÑO PARA UN PARTO RESPETADO Y UN CUIDADO CARIÑOSO Y SENSIBLE PARA EL RECIEN NACIDO",
+        "materia": "Salud",
+        "art_num": "4",
+        "definition": "Proceso continuo y gradual que se da entre el personal de salud y el",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "control",
+    "statute_count": 3,
+    "materias": [
+      "Administrativa",
+      "Economía"
+    ],
+    "definitions": [
+      {
+        "term": "control",
+        "norm_term": "control",
+        "law": "SV_559252",
+        "title": "LEY DE COMPETENCIA",
+        "materia": "Economía",
+        "art_num": "32",
+        "definition": "la capacidad de un agente económico de",
+        "style": "inline"
+      },
+      {
+        "term": "Control",
+        "norm_term": "control",
+        "law": "SV_666787",
+        "title": "LEY DE GARANTIAS MOBILIARIAS",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "Es la facultad que le otorga el deudor garante al acreedor garantizado a limitar la disposición",
+        "style": "glossary"
+      },
+      {
+        "term": "Control",
+        "norm_term": "control",
+        "law": "SV_697728",
+        "title": "LEY ESPECIAL PARA LA REGULACION Y CONTROL DE LAS ACTIVIDADES RELATIVAS A LA PIROTECNIA",
+        "materia": "Administrativa",
+        "art_num": "5",
+        "definition": "acción de verificar y comprobar por medio de los delegados de la Comisión Técnica el",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "datos personales",
+    "statute_count": 3,
+    "materias": [
+      "Administrativa",
+      "Economía",
+      "Penal"
+    ],
+    "definitions": [
+      {
+        "term": "Datos personales",
+        "norm_term": "datos personales",
+        "law": "SV_1074702",
+        "title": "LEY PARA LA PROTECCION DE DATOS PERSONALES",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "información concerniente a una persona natural identificada o identificable. Se",
+        "style": "glossary"
+      },
+      {
+        "term": "Datos Personales",
+        "norm_term": "datos personales",
+        "law": "SV_736766",
+        "title": "LEY DE FIRMA ELECTRONICA",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "Cualquier información numérica, alfabética, gráfica o fotográfica o de cualquier",
+        "style": "glossary"
+      },
+      {
+        "term": "Datos Personales",
+        "norm_term": "datos personales",
+        "law": "SV_748404",
+        "title": "LEY ESPECIAL CONTRA LOS DELITOS INFORMATICOS Y CONEXOS",
+        "materia": "Penal",
+        "art_num": "3",
+        "definition": "es la información privada concerniente a una persona, identificada o identificable,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "doctrina legal",
+    "statute_count": 3,
+    "materias": [
+      "Laboral",
+      "Penal",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "doctrina legal",
+        "norm_term": "doctrina legal",
+        "law": "SV_558816",
+        "title": "CODIGO DE TRABAJO",
+        "materia": "Laboral",
+        "art_num": "588",
+        "definition": "jurisprudencia establecida por los tribunales de casación, en cinco",
+        "style": "inline"
+      },
+      {
+        "term": "doctrina legal",
+        "norm_term": "doctrina legal",
+        "law": "SV_558821",
+        "title": "CODIGO TRIBUTARIO",
+        "materia": "Tributaria",
+        "art_num": "5",
+        "definition": "jurisprudencia establecida por los tribunales antes referidos, en tres",
+        "style": "inline"
+      },
+      {
+        "term": "doctrina legal",
+        "norm_term": "doctrina legal",
+        "law": "SV_563879",
+        "title": "CODIGO PROCESAL PENAL",
+        "materia": "Penal",
+        "art_num": "478",
+        "definition": "jurisprudencia establecida por los tribunales con competencia en casación en tres sentencias",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "documento electronico",
+    "statute_count": 3,
+    "materias": [
+      "Economía",
+      "Mercantil"
+    ],
+    "definitions": [
+      {
+        "term": "Documento Electrónico",
+        "norm_term": "documento electronico",
+        "law": "SV_666787",
+        "title": "LEY DE GARANTIAS MOBILIARIAS",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "Todo mensaje de datos, enviado, recibido o archivado por medios",
+        "style": "glossary"
+      },
+      {
+        "term": "Documento Electrónico",
+        "norm_term": "documento electronico",
+        "law": "SV_736766",
+        "title": "LEY DE FIRMA ELECTRONICA",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "Información de cualquier naturaleza, contenida en soporte electrónico,",
+        "style": "glossary"
+      },
+      {
+        "term": "Documento electrónico",
+        "norm_term": "documento electronico",
+        "law": "SV_931595",
+        "title": "LEY DE TITULOS VALORES ELECTRONICOS",
+        "materia": "Mercantil",
+        "art_num": "2",
+        "definition": "todo mensaje de datos, enviado, recibido o archivado por medios electrónicos,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "ejercicio ilegal de",
+    "statute_count": 3,
+    "materias": [
+      "Laboral",
+      "Salud"
+    ],
+    "definitions": [
+      {
+        "term": "ejercicio ilegal de",
+        "norm_term": "ejercicio ilegal de",
+        "law": "SV_1052492",
+        "title": "LEY DE ESPECIALIDADES DE LAS PROFESIONES MEDICAS",
+        "materia": "Salud",
+        "art_num": "4",
+        "definition": "especialidades, la práctica de las ramas específicas de la",
+        "style": "inline"
+      },
+      {
+        "term": "ejercicio ilegal de",
+        "norm_term": "ejercicio ilegal de",
+        "law": "SV_1081200",
+        "title": "DECRETO POR MEDIO DEL CUAL SE ESTABLECEN DISPOSICIONES ESPECIALES Y TRANSITORIAS PARA LOS EXTRANJEROS QUE LABORAN PARA LA DIRECCION NACIONAL DE OBRAS MUNICIPALES",
+        "materia": "Laboral",
+        "art_num": "3",
+        "definition": "profesión, la práctica privada de la carrera, incluyendo las",
+        "style": "inline"
+      },
+      {
+        "term": "ejercicio ilegal de",
+        "norm_term": "ejercicio ilegal de",
+        "law": "SV_1101466",
+        "title": "LEY DE CREACION DE LA RED NACIONAL DE HOSPITALES",
+        "materia": "Salud",
+        "art_num": "31",
+        "definition": "profesión, la práctica privada de la carrera, incluyendo las",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "licencia",
+    "statute_count": 3,
+    "materias": [
+      "Ambiental",
+      "Energía",
+      "Marítimo"
+    ],
+    "definitions": [
+      {
+        "term": "Licencia",
+        "norm_term": "licencia",
+        "law": "SV_1073502",
+        "title": "LEY DE ENERGIA NUCLEAR",
+        "materia": "Energía",
+        "art_num": "4",
+        "definition": "se entiende como la autorización que emite la Dirección, a través de un permiso escrito para",
+        "style": "glossary"
+      },
+      {
+        "term": "Licencia",
+        "norm_term": "licencia",
+        "law": "SV_559254",
+        "title": "LEY DE CONSERVACION DE VIDA SILVESTRE",
+        "materia": "Ambiental",
+        "art_num": "4",
+        "definition": "Documento que constata la capacidad del portador de ejercer la cacería u otro tipo de uso o",
+        "style": "glossary"
+      },
+      {
+        "term": "LICENCIA",
+        "norm_term": "licencia",
+        "law": "SV_559635",
+        "title": "LEY GENERAL DE ORDENACION Y PROMOCION DE PESCA Y ACUICULTURA",
+        "materia": "Marítimo",
+        "art_num": "6",
+        "definition": "Resolución emitida por la Autoridad competente en la cual se otorga la facultad de operar",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "mora",
+    "statute_count": 3,
+    "materias": [
+      "Administrativa",
+      "Salud",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "mora",
+        "norm_term": "mora",
+        "law": "SV_1010477",
+        "title": "LEY DE COMPRAS PUBLICAS",
+        "materia": "Administrativa",
+        "art_num": "175",
+        "definition": "cumplimiento extemporáneo o tardío de las obligaciones contractuales, por causas",
+        "style": "inline"
+      },
+      {
+        "term": "mora",
+        "norm_term": "mora",
+        "law": "SV_1101466",
+        "title": "LEY DE CREACION DE LA RED NACIONAL DE HOSPITALES",
+        "materia": "Salud",
+        "art_num": "93",
+        "definition": "cumplimiento extemporáneo o tardío de las obligaciones contractuales, por causas",
+        "style": "inline"
+      },
+      {
+        "term": "mora",
+        "norm_term": "mora",
+        "law": "SV_964944",
+        "title": "LEY SIMPLIFICADA DE ADQUISICIONES PARA OBRAS MUNICIPALES",
+        "materia": "Tributaria",
+        "art_num": "116",
+        "definition": "cumplimiento extemporáneo o tardío de las obligaciones contractuales, por causas",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "sistema",
+    "statute_count": 3,
+    "materias": [
+      "Administrativa",
+      "Agraria",
+      "Economía"
+    ],
+    "definitions": [
+      {
+        "term": "Sistema",
+        "norm_term": "sistema",
+        "law": "SV_1034326",
+        "title": "LEY INTEGRAL DE COMERCIALIZACION AGROPECUARIA",
+        "materia": "Agraria",
+        "art_num": "3",
+        "definition": "Sistema Nacional de Abastecimiento Agropecuario.",
+        "style": "glossary"
+      },
+      {
+        "term": "Sistema",
+        "norm_term": "sistema",
+        "law": "SV_559477",
+        "title": "LEY DE PROTECCION CIVIL, PREVENCION Y MITIGACION DE DESASTRES",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "Sistema Nacional de Protección Civil, Prevención y Mitigación de Desastres.",
+        "style": "glossary"
+      },
+      {
+        "term": "SISTEMA",
+        "norm_term": "sistema",
+        "law": "SV_683875",
+        "title": "LEY DE FOMENTO, PROTECCION Y DESARROLLO PARA LA MICRO Y PEQUEÑA EMPRESA",
+        "materia": "Economía",
+        "art_num": "2-A",
+        "definition": "Sistema de Representación y Consulta de las MYPE. (1) (4)",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "sujetos relacionados lo establecido en",
+    "statute_count": 3,
+    "materias": [
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "sujetos relacionados lo establecido en",
+        "norm_term": "sujetos relacionados lo establecido en",
+        "law": "SV_559357",
+        "title": "LEY DE IMPUESTO SOBRE LAS BEBIDAS GASEOSAS, ISOTONICAS, FORTIFICANTES O ENERGIZANTES, JUGOS, NECTARES, REFRESCOS Y PREPARACIONES CONCENTRADAS O EN POLVO PARA LA ELABORACION DE BEBIDAS",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "Código Tributario",
+        "style": "inline"
+      },
+      {
+        "term": "sujetos relacionados lo establecido en",
+        "norm_term": "sujetos relacionados lo establecido en",
+        "law": "SV_559402",
+        "title": "LEY DE IMPUESTOS SOBRE PRODUCTOS DEL TABACO",
+        "materia": "Tributaria",
+        "art_num": "9",
+        "definition": "Código Tributario",
+        "style": "inline"
+      },
+      {
+        "term": "sujetos relacionados lo establecido en",
+        "norm_term": "sujetos relacionados lo establecido en",
+        "law": "SV_559697",
+        "title": "LEY REGULADORA DE LA PRODUCCION Y COMERCIALIZACION DEL ALCOHOL Y DE LAS BEBIDAS ALCOHOLICAS",
+        "materia": "Tributaria",
+        "art_num": "43",
+        "definition": "Código Tributario",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "titular",
+    "statute_count": 3,
+    "materias": [
+      "Administrativa",
+      "Economía",
+      "Registral"
+    ],
+    "definitions": [
+      {
+        "term": "Titular",
+        "norm_term": "titular",
+        "law": "SV_1064283",
+        "title": "LEY DE PROPIEDAD INTELECTUAL",
+        "materia": "Registral",
+        "art_num": "3",
+        "definition": "Persona natural o jurídica a quien corresponde el derecho de propiedad sobre una obra.",
+        "style": "glossary"
+      },
+      {
+        "term": "Titular",
+        "norm_term": "titular",
+        "law": "SV_1074702",
+        "title": "LEY PARA LA PROTECCION DE DATOS PERSONALES",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "toda persona natural cuyos datos sean objeto del tratamiento al que se refiere la presente ley.",
+        "style": "glossary"
+      },
+      {
+        "term": "Titular",
+        "norm_term": "titular",
+        "law": "SV_736766",
+        "title": "LEY DE FIRMA ELECTRONICA",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "Es la persona a cuyo favor le fue expedido un certificado electrónico de firma electrónica",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "abandono del proceso tipificado en",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "abandono del proceso tipificado en",
+        "norm_term": "abandono del proceso tipificado en",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "15",
+        "definition": "artículo 33 y se procederá a aplicar el régimen sancionatorio establecido",
+        "style": "inline"
+      },
+      {
+        "term": "abandono del proceso tipificado en",
+        "norm_term": "abandono del proceso tipificado en",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "47",
+        "definition": "artículo 60 y procederá aplicar",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "acto administrativo",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "acto administrativo",
+        "norm_term": "acto administrativo",
+        "law": "SV_558821",
+        "title": "CODIGO TRIBUTARIO",
+        "materia": "Tributaria",
+        "art_num": "20",
+        "definition": "declaración unilateral,",
+        "style": "inline"
+      },
+      {
+        "term": "acto administrativo",
+        "norm_term": "acto administrativo",
+        "law": "SV_827722",
+        "title": "LEY DE PROCEDIMIENTOS ADMINISTRATIVOS",
+        "materia": "Administrativa",
+        "art_num": "21",
+        "definition": "declaración unilateral de",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "ajustes razonables",
+    "statute_count": 2,
+    "materias": [
+      "Familia",
+      "Laboral"
+    ],
+    "definitions": [
+      {
+        "term": "Ajustes razonables",
+        "norm_term": "ajustes razonables",
+        "law": "SV_916963",
+        "title": "LEY ESPECIAL DE INCLUSION DE LAS PERSONAS CON DISCAPACIDAD",
+        "materia": "Laboral",
+        "art_num": "4",
+        "definition": "las modificaciones y adaptaciones necesarias y adecuadas a las necesidades",
+        "style": "glossary"
+      },
+      {
+        "term": "Ajustes razonables",
+        "norm_term": "ajustes razonables",
+        "law": "SV_944225",
+        "title": "LEY ESPECIAL PARA LA PROTECCION DE LOS DERECHOS DE LA PERSONA ADULTA MAYOR",
+        "materia": "Familia",
+        "art_num": "4",
+        "definition": "Son las modificaciones y adaptaciones necesarias y adecuadas a las",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "alimentos",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Salud"
+    ],
+    "definitions": [
+      {
+        "term": "Alimentos",
+        "norm_term": "alimentos",
+        "law": "SV_559519",
+        "title": "LEY DE ZONAS FRANCAS INDUSTRIALES Y DE COMERCIALIZACION",
+        "materia": "Economía",
+        "art_num": "2",
+        "definition": "producto natural o artificial, procesado, semiprocesado o no procesado, destinado para la",
+        "style": "glossary"
+      },
+      {
+        "term": "Alimentos",
+        "norm_term": "alimentos",
+        "law": "SV_884899",
+        "title": "LEY DE FOMENTO A LA DONACION DE ALIMENTOS",
+        "materia": "Salud",
+        "art_num": "4",
+        "definition": "Todo producto, natural o artificial, procesado o sin procesar, que ingerido aporta al",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "autor",
+    "statute_count": 2,
+    "materias": [
+      "Educación",
+      "Registral"
+    ],
+    "definitions": [
+      {
+        "term": "Autor",
+        "norm_term": "autor",
+        "law": "SV_1064283",
+        "title": "LEY DE PROPIEDAD INTELECTUAL",
+        "materia": "Registral",
+        "art_num": "3",
+        "definition": "Persona natural creador de una obra artística o literaria.",
+        "style": "glossary"
+      },
+      {
+        "term": "Autor",
+        "norm_term": "autor",
+        "law": "SV_559683",
+        "title": "LEY PARA LA ASIGNACION DEL NUMERO INTERNACIONAL NORMALIZADO PARA LIBROS",
+        "materia": "Educación",
+        "art_num": "3",
+        "definition": "Persona natural que realiza la creación intelectual.",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "autorizado",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Energía"
+    ],
+    "definitions": [
+      {
+        "term": "Autorizado",
+        "norm_term": "autorizado",
+        "law": "SV_1104426",
+        "title": "LEY DE ENERGIA GEOTERMICA",
+        "materia": "Energía",
+        "art_num": "2",
+        "definition": "titular de un permiso para la prospección o de una autorización para explorar un área",
+        "style": "glossary"
+      },
+      {
+        "term": "autorizado",
+        "norm_term": "autorizado",
+        "law": "SV_559479",
+        "title": "LEY DE PROTECCION DEL EMBLEMA Y EL NOMBRE DE LA CRUZ ROJA",
+        "materia": "Administrativa",
+        "art_num": "15",
+        "definition": "casos que comprenden la",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "ayudas tecnicas",
+    "statute_count": 2,
+    "materias": [
+      "Familia",
+      "Laboral"
+    ],
+    "definitions": [
+      {
+        "term": "Ayudas técnicas",
+        "norm_term": "ayudas tecnicas",
+        "law": "SV_916963",
+        "title": "LEY ESPECIAL DE INCLUSION DE LAS PERSONAS CON DISCAPACIDAD",
+        "materia": "Laboral",
+        "art_num": "4",
+        "definition": "son productos, instrumentos, equipos, sistemas, dispositivos y tecnologías",
+        "style": "glossary"
+      },
+      {
+        "term": "Ayudas técnicas",
+        "norm_term": "ayudas tecnicas",
+        "law": "SV_944225",
+        "title": "LEY ESPECIAL PARA LA PROTECCION DE LOS DERECHOS DE LA PERSONA ADULTA MAYOR",
+        "materia": "Familia",
+        "art_num": "4",
+        "definition": "Son productos, instrumentos, equipos, sistemas, dispositivos y tecnologías",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "banco central",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Financiera"
+    ],
+    "definitions": [
+      {
+        "term": "Banco Central",
+        "norm_term": "banco central",
+        "law": "SV_1104257",
+        "title": "LEY PARA LA ESTABILIDAD DEL SISTEMA FINANCIERO Y GARANTIA DE DEPOSITOS",
+        "materia": "Financiera",
+        "art_num": "3",
+        "definition": "Banco Central de Reserva de El Salvador.",
+        "style": "glossary"
+      },
+      {
+        "term": "Banco Central",
+        "norm_term": "banco central",
+        "law": "SV_956426",
+        "title": "LEY DE CREACION DEL FIDEICOMISO BITCOIN",
+        "materia": "Economía",
+        "art_num": "2",
+        "definition": "Banco Central de Reserva de El Salvador,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "beneficio neto percibido",
+    "statute_count": 2,
+    "materias": [
+      "Economía"
+    ],
+    "definitions": [
+      {
+        "term": "beneficio neto percibido",
+        "norm_term": "beneficio neto percibido",
+        "law": "SV_1106822",
+        "title": "LEY DE FONDOS DE INVERSION PRIVADOS ALTERNATIVOS",
+        "materia": "Economía",
+        "art_num": "37",
+        "definition": "importe resultante de restar de la suma de utilidades, intereses,",
+        "style": "inline"
+      },
+      {
+        "term": "beneficio neto percibido",
+        "norm_term": "beneficio neto percibido",
+        "law": "SV_695454",
+        "title": "LEY DE FONDOS DE INVERSION",
+        "materia": "Economía",
+        "art_num": "75",
+        "definition": "la cantidad que resulte de restar a la suma de utilidades,",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "compensacion",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Compensación",
+        "norm_term": "compensacion",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Es la retribución en especie o en dinero que deberá pagar el desarrollador parcelario",
+        "style": "glossary"
+      },
+      {
+        "term": "Compensación",
+        "norm_term": "compensacion",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Es la retribución en especie o en dinero que deberá pagar el propietario o desarrollador",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "concesion",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Energía"
+    ],
+    "definitions": [
+      {
+        "term": "Concesión",
+        "norm_term": "concesion",
+        "law": "SV_1104426",
+        "title": "LEY DE ENERGIA GEOTERMICA",
+        "materia": "Energía",
+        "art_num": "2",
+        "definition": "acto mediante el cual la Asamblea Legislativa, en su calidad de concedente y por medio",
+        "style": "glossary"
+      },
+      {
+        "term": "Concesión",
+        "norm_term": "concesion",
+        "law": "SV_828774",
+        "title": "LEY DE CONCESION DE ESPACIOS DE DOMINIO PUBLICO MARITIMO TERRESTRE",
+        "materia": "Administrativa",
+        "art_num": "2",
+        "definition": "es el acto jurídico a través del cual se habilita a un particular, en casos de interés general y por",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "datos personales sensibles",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Penal"
+    ],
+    "definitions": [
+      {
+        "term": "Datos personales sensibles",
+        "norm_term": "datos personales sensibles",
+        "law": "SV_1074702",
+        "title": "LEY PARA LA PROTECCION DE DATOS PERSONALES",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "son los datos personales que se refieren a las características físicas o",
+        "style": "glossary"
+      },
+      {
+        "term": "Datos Personales Sensibles",
+        "norm_term": "datos personales sensibles",
+        "law": "SV_748404",
+        "title": "LEY ESPECIAL CONTRA LOS DELITOS INFORMATICOS Y CONEXOS",
+        "materia": "Penal",
+        "art_num": "3",
+        "definition": "son los que corresponden a una persona en lo referente al credo,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "denegacion de justicia",
+    "statute_count": 2,
+    "materias": [
+      "Constitucional"
+    ],
+    "definitions": [
+      {
+        "term": "denegación de justicia",
+        "norm_term": "denegacion de justicia",
+        "law": "CN",
+        "title": "CONSTITUCION DE LA REPUBLICA DE EL SALVADOR",
+        "materia": "Constitucional",
+        "art_num": "99",
+        "definition": "que un fallo ejecutoriado sea desfavorable al",
+        "style": "inline"
+      },
+      {
+        "term": "denegación de justicia",
+        "norm_term": "denegacion de justicia",
+        "law": "SV_558831",
+        "title": "CONSTITUCION DE LA REPUBLICA DE EL SALVADOR (1983)",
+        "materia": "Constitucional",
+        "art_num": "99",
+        "definition": "que un fallo ejecutoriado sea desfavorable al reclamante",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "derechos humanos",
+    "statute_count": 2,
+    "materias": [
+      "Derechos Humanos",
+      "Laboral"
+    ],
+    "definitions": [
+      {
+        "term": "derechos humanos",
+        "norm_term": "derechos humanos",
+        "law": "SV_559431",
+        "title": "LEY DE LA PROCURADURIA PARA LA DEFENSA DE LOS DERECHOS HUMANOS",
+        "materia": "Derechos Humanos",
+        "art_num": "2",
+        "definition": "civiles y políticos, económicos,",
+        "style": "inline"
+      },
+      {
+        "term": "Derechos Humanos",
+        "norm_term": "derechos humanos",
+        "law": "SV_916963",
+        "title": "LEY ESPECIAL DE INCLUSION DE LAS PERSONAS CON DISCAPACIDAD",
+        "materia": "Laboral",
+        "art_num": "4",
+        "definition": "las libertades, derechos y atributos inherentes a la dignidad de toda persona",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "desarrollador parcelario",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Desarrollador Parcelario",
+        "norm_term": "desarrollador parcelario",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Indistintamente, son todas aquellas personas incluidas en las definiciones",
+        "style": "glossary"
+      },
+      {
+        "term": "Desarrollador Parcelario",
+        "norm_term": "desarrollador parcelario",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Indistintamente, son todas aquellas personas incluidas en las definiciones",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "desarrollo de una parcelacion o lotificacion",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Desarrollo de una parcelación o lotificación",
+        "norm_term": "desarrollo de una parcelacion o lotificacion",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Toda transformación física que recaiga sobre",
+        "style": "glossary"
+      },
+      {
+        "term": "Desarrollo de una parcelación o lotificación",
+        "norm_term": "desarrollo de una parcelacion o lotificacion",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Toda transformación física, que recaiga sobre inmuebles, y que",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "disposicion final",
+    "statute_count": 2,
+    "materias": [
+      "Ambiental",
+      "Energía"
+    ],
+    "definitions": [
+      {
+        "term": "Disposición final",
+        "norm_term": "disposicion final",
+        "law": "SV_1073502",
+        "title": "LEY DE ENERGIA NUCLEAR",
+        "materia": "Energía",
+        "art_num": "4",
+        "definition": "se entiende como la colocación de desechos en una instalación apropiada sin",
+        "style": "glossary"
+      },
+      {
+        "term": "Disposición final",
+        "norm_term": "disposicion final",
+        "law": "SV_1077709",
+        "title": "LEY ESPECIAL DE RECOLECCION, APROVECHAMIENTO Y DISPOSICION FINAL DE RESIDUOS",
+        "materia": "Ambiental",
+        "art_num": "7",
+        "definition": "Eliminación de residuos de manera segura y ambientalmente responsable,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "emergencia",
+    "statute_count": 2,
+    "materias": [
+      "Salud",
+      "Seguridad Pública y Privada"
+    ],
+    "definitions": [
+      {
+        "term": "Emergencia",
+        "norm_term": "emergencia",
+        "law": "SV_752447",
+        "title": "LEY DE DEBERES Y DERECHOS DE LOS PACIENTES Y PRESTADORES DE SERVICIOS DE SALUD",
+        "materia": "Salud",
+        "art_num": "9",
+        "definition": "es toda situación urgente en la que está en peligro la vida de la persona o la función de",
+        "style": "glossary"
+      },
+      {
+        "term": "Emergencia",
+        "norm_term": "emergencia",
+        "law": "SV_998120",
+        "title": "LEY DEL CUERPO DE BOMBEROS DE EL SALVADOR",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "3",
+        "definition": "situación caracterizada por la alteración o interrupción intensa y grave de las condiciones",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "exploracion",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Energía"
+    ],
+    "definitions": [
+      {
+        "term": "Exploración",
+        "norm_term": "exploracion",
+        "law": "SV_1077818",
+        "title": "LEY GENERAL DE MINERIA METALICA",
+        "materia": "Economía",
+        "art_num": "4",
+        "definition": "las obras y trabajos realizados en el terreno con el objeto de identificar depósitos de",
+        "style": "glossary"
+      },
+      {
+        "term": "Exploración",
+        "norm_term": "exploracion",
+        "law": "SV_1104426",
+        "title": "LEY DE ENERGIA GEOTERMICA",
+        "materia": "Energía",
+        "art_num": "2",
+        "definition": "conjunto de actividades que contribuyen al conocimiento geológico, geofísico y",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "explotacion",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Energía"
+    ],
+    "definitions": [
+      {
+        "term": "Explotación",
+        "norm_term": "explotacion",
+        "law": "SV_1077818",
+        "title": "LEY GENERAL DE MINERIA METALICA",
+        "materia": "Economía",
+        "art_num": "4",
+        "definition": "conjunto de actividades socioeconómicas que se llevan a cabo para obtener recursos de",
+        "style": "glossary"
+      },
+      {
+        "term": "Explotación",
+        "norm_term": "explotacion",
+        "law": "SV_1104426",
+        "title": "LEY DE ENERGIA GEOTERMICA",
+        "materia": "Energía",
+        "art_num": "2",
+        "definition": "conjunto de actividades, con fines comerciales, que permiten obtener energía eléctrica y",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "extraccion",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Marítimo"
+    ],
+    "definitions": [
+      {
+        "term": "Extracción",
+        "norm_term": "extraccion",
+        "law": "SV_1077818",
+        "title": "LEY GENERAL DE MINERIA METALICA",
+        "materia": "Economía",
+        "art_num": "4",
+        "definition": "las obras y trabajos destinados a la preparación y desarrollo del área que comprende el",
+        "style": "glossary"
+      },
+      {
+        "term": "EXTRACCIÓN",
+        "norm_term": "extraccion",
+        "law": "SV_559635",
+        "title": "LEY GENERAL DE ORDENACION Y PROMOCION DE PESCA Y ACUICULTURA",
+        "materia": "Marítimo",
+        "art_num": "6",
+        "definition": "Fase que contempla el aprovechamiento de los recursos hidrobiológicos mediante la",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "fondo patrimonial o patrimonio neto",
+    "statute_count": 2,
+    "materias": [
+      "Bancaria"
+    ],
+    "definitions": [
+      {
+        "term": "Fondo Patrimonial o Patrimonio Neto",
+        "norm_term": "fondo patrimonial o patrimonio neto",
+        "law": "SV_559232",
+        "title": "LEY DE BANCOS",
+        "materia": "Bancaria",
+        "art_num": "42",
+        "definition": "suma del Capital Primario y el Capital Complementario, menos el valor de los recursos invertidos en las",
+        "style": "inline"
+      },
+      {
+        "term": "Fondo Patrimonial o Patrimonio Neto",
+        "norm_term": "fondo patrimonial o patrimonio neto",
+        "law": "SV_559233",
+        "title": "LEY DE BANCOS COOPERATIVOS Y SOCIEDADES DE AHORRO Y CREDITO",
+        "materia": "Bancaria",
+        "art_num": "26",
+        "definition": "suma del Capital Primario y el Capital Complementario, menos el valor de los recursos invertidos en las",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "fondos",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Penal"
+    ],
+    "definitions": [
+      {
+        "term": "Fondos",
+        "norm_term": "fondos",
+        "law": "SV_1004943",
+        "title": "LEY DE EMISION DE ACTIVOS DIGITALES",
+        "materia": "Economía",
+        "art_num": "5",
+        "definition": "Son los recursos económicos que se obtienen de billetes y monedas, dinero escritural, dinero",
+        "style": "glossary"
+      },
+      {
+        "term": "Fondos",
+        "norm_term": "fondos",
+        "law": "SV_559590",
+        "title": "LEY ESPECIAL CONTRA ACTOS DE TERRORISMO",
+        "materia": "Penal",
+        "art_num": "4",
+        "definition": "Se entenderán los bienes de cualquier tipo, tangibles o intangibles, muebles o inmuebles,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "fonograma",
+    "statute_count": 2,
+    "materias": [
+      "Educación",
+      "Registral"
+    ],
+    "definitions": [
+      {
+        "term": "Fonograma",
+        "norm_term": "fonograma",
+        "law": "SV_1064283",
+        "title": "LEY DE PROPIEDAD INTELECTUAL",
+        "materia": "Registral",
+        "art_num": "3",
+        "definition": "Toda fijación de los sonidos de una ejecución o interpretación o de otros sonidos, o de",
+        "style": "glossary"
+      },
+      {
+        "term": "Fonograma",
+        "norm_term": "fonograma",
+        "law": "SV_559683",
+        "title": "LEY PARA LA ASIGNACION DEL NUMERO INTERNACIONAL NORMALIZADO PARA LIBROS",
+        "materia": "Educación",
+        "art_num": "3",
+        "definition": "Toda fijación, exclusivamente, de una representación, ejecución o de otros sonidos, en",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "formacion profesional",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Salud"
+    ],
+    "definitions": [
+      {
+        "term": "formación profesional",
+        "norm_term": "formacion profesional",
+        "law": "SV_1038089",
+        "title": "LEY DEL INSTITUTO NACIONAL DE CAPACITACION Y FORMACION",
+        "materia": "Economía",
+        "art_num": "5",
+        "definition": "acción, programa o política, pública",
+        "style": "inline"
+      },
+      {
+        "term": "Formación Profesional",
+        "norm_term": "formacion profesional",
+        "law": "SV_1052492",
+        "title": "LEY DE ESPECIALIDADES DE LAS PROFESIONES MEDICAS",
+        "materia": "Salud",
+        "art_num": "3",
+        "definition": "las acciones de formación particular superior o de capacitación especializada",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "incidente",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Seguridad Pública y Privada"
+    ],
+    "definitions": [
+      {
+        "term": "Incidente",
+        "norm_term": "incidente",
+        "law": "SV_1074688",
+        "title": "LEY DE CIBERSEGURIDAD Y SEGURIDAD DE LA INFORMACION",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "4",
+        "definition": "toda acción, comportamiento o evento que perjudique o comprometa la confidencialidad o",
+        "style": "glossary"
+      },
+      {
+        "term": "Incidente",
+        "norm_term": "incidente",
+        "law": "SV_1097817",
+        "title": "LEY DE TECNOLOGIAS ROBOTICAS",
+        "materia": "Administrativa",
+        "art_num": "3",
+        "definition": "evento repentino que surge por causa o con ocasión del uso de una tecnología robótica y",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "instituto",
+    "statute_count": 2,
+    "materias": [
+      "Financiera",
+      "Registral"
+    ],
+    "definitions": [
+      {
+        "term": "Instituto",
+        "norm_term": "instituto",
+        "law": "SV_1064283",
+        "title": "LEY DE PROPIEDAD INTELECTUAL",
+        "materia": "Registral",
+        "art_num": "3",
+        "definition": "Instituto Salvadoreño de la Propiedad Intelectual.",
+        "style": "glossary"
+      },
+      {
+        "term": "Instituto",
+        "norm_term": "instituto",
+        "law": "SV_1104257",
+        "title": "LEY PARA LA ESTABILIDAD DEL SISTEMA FINANCIERO Y GARANTIA DE DEPOSITOS",
+        "materia": "Financiera",
+        "art_num": "3",
+        "definition": "Instituto de Garantía de Depósitos, responsable de garantizar los depósitos del público ya",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "interes superior de",
+    "statute_count": 2,
+    "materias": [
+      "Familia",
+      "Menores"
+    ],
+    "definitions": [
+      {
+        "term": "interés superior de",
+        "norm_term": "interes superior de",
+        "law": "SV_774909",
+        "title": "LEY ESPECIAL DE ADOPCIONES",
+        "materia": "Familia",
+        "art_num": "3",
+        "definition": "niña, niño o adolescente",
+        "style": "inline"
+      },
+      {
+        "term": "interés superior de",
+        "norm_term": "interes superior de",
+        "law": "SV_986711",
+        "title": "LEY CRECER JUNTOS PARA LA PROTECCION INTEGRAL DE LA PRIMERA INFANCIA, NIÑEZ Y ADOLESCENCIA",
+        "materia": "Menores",
+        "art_num": "12",
+        "definition": "niña, niño y adolescente que en toda situación se favorezca su",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "lote habiente",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Lote-habiente",
+        "norm_term": "lote habiente",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Persona que posee materialmente y a título oneroso un inmueble con el ánimo de",
+        "style": "glossary"
+      },
+      {
+        "term": "Lote-habiente",
+        "norm_term": "lote habiente",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Persona que posee materialmente y a título oneroso un inmueble con el ánimo de adquirir",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "lotificacion",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Lotificación",
+        "norm_term": "lotificacion",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "División simultánea o sucesiva con fines comerciales, de un inmueble cuando pueda dar",
+        "style": "glossary"
+      },
+      {
+        "term": "Lotificación",
+        "norm_term": "lotificacion",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "División simultánea o sucesiva con fines comerciales, de un inmueble cuando pueda dar lugar a",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "lotificador",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Lotificador",
+        "norm_term": "lotificador",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Persona natural o jurídica que a nombre propio o por cuenta de terceros, e incluso",
+        "style": "glossary"
+      },
+      {
+        "term": "Lotificador",
+        "norm_term": "lotificador",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Persona natural o jurídica que a nombre propio o por cuenta de terceros, e incluso actuando como",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "mejor oferta",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa"
+    ],
+    "definitions": [
+      {
+        "term": "mejor oferta",
+        "norm_term": "mejor oferta",
+        "law": "SV_559172",
+        "title": "DISPOSICIONES GENERALES DE PRESUPUESTOS",
+        "materia": "Administrativa",
+        "art_num": "3",
+        "definition": "no siempre la de más bajo precio, sino la que más convenga a los intereses del",
+        "style": "inline"
+      },
+      {
+        "term": "mejor oferta",
+        "norm_term": "mejor oferta",
+        "law": "SV_559548",
+        "title": "LEY DEL INSTITUTO DE PREVISION SOCIAL DE LA FUERZA ARMADA",
+        "materia": "Administrativa",
+        "art_num": "106",
+        "definition": "demás bajo precio, sino la más conveniente a los intereses",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "menaje de casa",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Aduanal"
+    ],
+    "definitions": [
+      {
+        "term": "menaje de casa",
+        "norm_term": "menaje de casa",
+        "law": "SV_1100574",
+        "title": "LEY ESPECIAL DE BENEFICIOS Y PROTECCION PARA LA DIASPORA Y PERSONAS EN MOVILIDAD HUMANA",
+        "materia": "Administrativa",
+        "art_num": "9",
+        "definition": "al conjunto de bienes muebles propiedad",
+        "style": "inline"
+      },
+      {
+        "term": "menaje de casa",
+        "norm_term": "menaje de casa",
+        "law": "SV_559320",
+        "title": "LEY DE EQUIPAJES DE VIAJEROS PROCEDENTES DEL EXTERIOR",
+        "materia": "Aduanal",
+        "art_num": "29",
+        "definition": "enseres y artículos del hogar, sean",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "mensaje de datos",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Mercantil"
+    ],
+    "definitions": [
+      {
+        "term": "Mensaje de Datos",
+        "norm_term": "mensaje de datos",
+        "law": "SV_736766",
+        "title": "LEY DE FIRMA ELECTRONICA",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "La información generada, enviada, recibida o archivada a través de medios",
+        "style": "glossary"
+      },
+      {
+        "term": "Mensaje de datos",
+        "norm_term": "mensaje de datos",
+        "law": "SV_931595",
+        "title": "LEY DE TITULOS VALORES ELECTRONICOS",
+        "materia": "Mercantil",
+        "art_num": "2",
+        "definition": "la información generada, enviada, recibida, archivada o comunicada a través de",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "microempresa",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa"
+    ],
+    "definitions": [
+      {
+        "term": "microempresa",
+        "norm_term": "microempresa",
+        "law": "SV_559284",
+        "title": "LEY DE CREACION DEL FONDO SOLIDARIO PARA LA FAMILIA MICROEMPRESARIA",
+        "materia": "Administrativa",
+        "art_num": "2",
+        "definition": "aquella cuyo monto de inversión del crédito sea hasta CINCUENTA SALARIOS MÍNIMOS",
+        "style": "inline"
+      },
+      {
+        "term": "Microempresa",
+        "norm_term": "microempresa",
+        "law": "SV_697728",
+        "title": "LEY ESPECIAL PARA LA REGULACION Y CONTROL DE LAS ACTIVIDADES RELATIVAS A LA PIROTECNIA",
+        "materia": "Administrativa",
+        "art_num": "37",
+        "definition": "personas naturales o jurídicas que operan en los diversos sectores de la economía, a",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "minec",
+    "statute_count": 2,
+    "materias": [
+      "Agraria",
+      "Economía"
+    ],
+    "definitions": [
+      {
+        "term": "MINEC",
+        "norm_term": "minec",
+        "law": "SV_559432",
+        "title": "LEY DE LA PRODUCCION, INDUSTRIALIZACION Y COMERCIALIZACION DE LA AGROINDUSTRIA AZUCARERA DE EL SALVADOR",
+        "materia": "Agraria",
+        "art_num": "3",
+        "definition": "Ministerio de Economía.",
+        "style": "glossary"
+      },
+      {
+        "term": "MINEC",
+        "norm_term": "minec",
+        "law": "SV_704734",
+        "title": "LEY DE ESTABILIDAD JURIDICA PARA LAS INVERSIONES",
+        "materia": "Economía",
+        "art_num": "3",
+        "definition": "Ministerio de Economía.",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "nuevas inversiones",
+    "statute_count": 2,
+    "materias": [
+      "Energía",
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "nuevas inversiones",
+        "norm_term": "nuevas inversiones",
+        "law": "SV_1104426",
+        "title": "LEY DE ENERGIA GEOTERMICA",
+        "materia": "Energía",
+        "art_num": "69",
+        "definition": "que representen una adquisición a cualquier título, de activos",
+        "style": "inline"
+      },
+      {
+        "term": "nuevas inversiones",
+        "norm_term": "nuevas inversiones",
+        "law": "SV_559405",
+        "title": "LEY DE INCENTIVOS FISCALES PARA EL FOMENTO DE LAS ENERGIAS RENOVABLES EN LA GENERACION DE ELECTRICIDAD",
+        "materia": "Tributaria",
+        "art_num": "3",
+        "definition": "aquellas que representen una",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "parcela o lote",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Parcela o lote",
+        "norm_term": "parcela o lote",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Porción en la que se divide uno o varios inmuebles, jurídicamente o, de hecho; y,",
+        "style": "glossary"
+      },
+      {
+        "term": "Parcela o lote",
+        "norm_term": "parcela o lote",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Porción en la que se divide uno o varios inmuebles, jurídicamente o de hecho;",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "personas con discapacidad",
+    "statute_count": 2,
+    "materias": [
+      "Laboral",
+      "Penal"
+    ],
+    "definitions": [
+      {
+        "term": "Personas con Discapacidad",
+        "norm_term": "personas con discapacidad",
+        "law": "SV_748404",
+        "title": "LEY ESPECIAL CONTRA LOS DELITOS INFORMATICOS Y CONEXOS",
+        "materia": "Penal",
+        "art_num": "3",
+        "definition": "Son todas aquellas personas que tengan deficiencias físicas,",
+        "style": "glossary"
+      },
+      {
+        "term": "Personas con Discapacidad",
+        "norm_term": "personas con discapacidad",
+        "law": "SV_916963",
+        "title": "LEY ESPECIAL DE INCLUSION DE LAS PERSONAS CON DISCAPACIDAD",
+        "materia": "Laboral",
+        "art_num": "4",
+        "definition": "incluye a aquellas que tengan deficiencias físicas, psicosociales,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "pnc",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Tránsito y Seguridad Vial"
+    ],
+    "definitions": [
+      {
+        "term": "PNC",
+        "norm_term": "pnc",
+        "law": "SV_654773",
+        "title": "LEY ESPECIAL DE TRANSPORTE DE CARGA POR CARRETERA",
+        "materia": "Tránsito y Seguridad Vial",
+        "art_num": "5",
+        "definition": "Policía Nacional Civil.",
+        "style": "glossary"
+      },
+      {
+        "term": "PNC",
+        "norm_term": "pnc",
+        "law": "SV_697728",
+        "title": "LEY ESPECIAL PARA LA REGULACION Y CONTROL DE LAS ACTIVIDADES RELATIVAS A LA PIROTECNIA",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "para referirse a la Policía Nacional Civil.",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "precio de venta sugerido",
+    "statute_count": 2,
+    "materias": [
+      "Tributaria"
+    ],
+    "definitions": [
+      {
+        "term": "precio de venta sugerido",
+        "norm_term": "precio de venta sugerido",
+        "law": "SV_559357",
+        "title": "LEY DE IMPUESTO SOBRE LAS BEBIDAS GASEOSAS, ISOTONICAS, FORTIFICANTES O ENERGIZANTES, JUGOS, NECTARES, REFRESCOS Y PREPARACIONES CONCENTRADAS O EN POLVO PARA LA ELABORACION DE BEBIDAS",
+        "materia": "Tributaria",
+        "art_num": "4",
+        "definition": "público en general, el precio de",
+        "style": "inline"
+      },
+      {
+        "term": "precio de venta sugerido",
+        "norm_term": "precio de venta sugerido",
+        "law": "SV_559697",
+        "title": "LEY REGULADORA DE LA PRODUCCION Y COMERCIALIZACION DEL ALCOHOL Y DE LAS BEBIDAS ALCOHOLICAS",
+        "materia": "Tributaria",
+        "art_num": "43",
+        "definition": "público, el precio de venta sugerido al consumidor final de las",
+        "style": "inline"
+      }
+    ]
+  },
+  {
+    "norm_term": "procesamiento",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Marítimo"
+    ],
+    "definitions": [
+      {
+        "term": "Procesamiento",
+        "norm_term": "procesamiento",
+        "law": "SV_1077818",
+        "title": "LEY GENERAL DE MINERIA METALICA",
+        "materia": "Economía",
+        "art_num": "4",
+        "definition": "los trabajos para preparación, tratamiento, fundición de primera mano y refinación de",
+        "style": "glossary"
+      },
+      {
+        "term": "PROCESAMIENTO",
+        "norm_term": "procesamiento",
+        "law": "SV_559635",
+        "title": "LEY GENERAL DE ORDENACION Y PROMOCION DE PESCA Y ACUICULTURA",
+        "materia": "Marítimo",
+        "art_num": "6",
+        "definition": "Fase de las actividades de la pesca y la acuicultura en donde el producto extraído",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "productor",
+    "statute_count": 2,
+    "materias": [
+      "Agraria",
+      "Economía"
+    ],
+    "definitions": [
+      {
+        "term": "Productor",
+        "norm_term": "productor",
+        "law": "SV_559432",
+        "title": "LEY DE LA PRODUCCION, INDUSTRIALIZACION Y COMERCIALIZACION DE LA AGROINDUSTRIA AZUCARERA DE EL SALVADOR",
+        "materia": "Agraria",
+        "art_num": "3",
+        "definition": "persona natural o jurídica que se dedica al cultivo de la caña de azúcar.",
+        "style": "glossary"
+      },
+      {
+        "term": "Productor",
+        "norm_term": "productor",
+        "law": "SV_559519",
+        "title": "LEY DE ZONAS FRANCAS INDUSTRIALES Y DE COMERCIALIZACION",
+        "materia": "Economía",
+        "art_num": "2",
+        "definition": "Es el beneficiario que se dedica a las actividades permitidas por la Ley en la fabricación,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "programa de ordenador",
+    "statute_count": 2,
+    "materias": [
+      "Educación",
+      "Registral"
+    ],
+    "definitions": [
+      {
+        "term": "Programa de ordenador",
+        "norm_term": "programa de ordenador",
+        "law": "SV_1064283",
+        "title": "LEY DE PROPIEDAD INTELECTUAL",
+        "materia": "Registral",
+        "art_num": "3",
+        "definition": "Obra literaria constituida por un conjunto de instrucciones expresadas",
+        "style": "glossary"
+      },
+      {
+        "term": "Programa de ordenador",
+        "norm_term": "programa de ordenador",
+        "law": "SV_559683",
+        "title": "LEY PARA LA ASIGNACION DEL NUMERO INTERNACIONAL NORMALIZADO PARA LIBROS",
+        "materia": "Educación",
+        "art_num": "3",
+        "definition": "Conjunto de instrucciones expresadas mediante palabras, códigos, planes o",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "propietario de la parcelacion o lotificacion",
+    "statute_count": 2,
+    "materias": [
+      "Civil"
+    ],
+    "definitions": [
+      {
+        "term": "Propietario de la parcelación o lotificación",
+        "norm_term": "propietario de la parcelacion o lotificacion",
+        "law": "SV_1029063",
+        "title": "LEY ESPECIAL PARA LA REGULARIZACION DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Persona natural o jurídica que ejerce conforme a la Ley,",
+        "style": "glossary"
+      },
+      {
+        "term": "Propietario de la parcelación o lotificación",
+        "norm_term": "propietario de la parcelacion o lotificacion",
+        "law": "SV_612167",
+        "title": "LEY ESPECIAL DE LOTIFICACIONES Y PARCELACIONES PARA USO HABITACIONAL",
+        "materia": "Civil",
+        "art_num": "3",
+        "definition": "Persona natural o jurídica, que ejerce conforme a la Ley, el derecho",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "prospeccion",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Energía"
+    ],
+    "definitions": [
+      {
+        "term": "Prospección",
+        "norm_term": "prospeccion",
+        "law": "SV_1077818",
+        "title": "LEY GENERAL DE MINERIA METALICA",
+        "materia": "Economía",
+        "art_num": "4",
+        "definition": "es la actividad minera a través de la cual se realiza una investigación conducente a",
+        "style": "glossary"
+      },
+      {
+        "term": "Prospección",
+        "norm_term": "prospeccion",
+        "law": "SV_1104426",
+        "title": "LEY DE ENERGIA GEOTERMICA",
+        "materia": "Energía",
+        "art_num": "2",
+        "definition": "actividad que permite determinar, por medio de la observación y la exploración a través",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "proveedor",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Mercantil"
+    ],
+    "definitions": [
+      {
+        "term": "Proveedor",
+        "norm_term": "proveedor",
+        "law": "SV_559476",
+        "title": "LEY DE PROTECCION AL CONSUMIDOR",
+        "materia": "Administrativa",
+        "art_num": "3",
+        "definition": "Toda persona natural o jurídica, de carácter público o privado, que desarrolle actividades",
+        "style": "glossary"
+      },
+      {
+        "term": "Proveedor",
+        "norm_term": "proveedor",
+        "law": "SV_898072",
+        "title": "LEY DE COMERCIO ELECTRONICO",
+        "materia": "Mercantil",
+        "art_num": "6",
+        "definition": "Persona natural o jurídica que desarrolle actividades de producción, fabricación,",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "rehabilitacion",
+    "statute_count": 2,
+    "materias": [
+      "Ambiental",
+      "Laboral"
+    ],
+    "definitions": [
+      {
+        "term": "Rehabilitación",
+        "norm_term": "rehabilitacion",
+        "law": "SV_916963",
+        "title": "LEY ESPECIAL DE INCLUSION DE LAS PERSONAS CON DISCAPACIDAD",
+        "materia": "Laboral",
+        "art_num": "4",
+        "definition": "proceso que incluye acciones y medidas con la finalidad de restituir la máxima",
+        "style": "glossary"
+      },
+      {
+        "term": "Rehabilitación",
+        "norm_term": "rehabilitacion",
+        "law": "SV_974885",
+        "title": "LEY ESPECIAL DE PROTECCION Y BIENESTAR ANIMAL",
+        "materia": "Ambiental",
+        "art_num": "4",
+        "definition": "Acción de recuperar, sanitaria, física, etológica y conductualmente a un animal de",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "restitucion de derechos",
+    "statute_count": 2,
+    "materias": [
+      "Penal",
+      "Seguridad Pública y Privada"
+    ],
+    "definitions": [
+      {
+        "term": "Restitución de derechos",
+        "norm_term": "restitucion de derechos",
+        "law": "SV_700276",
+        "title": "LEY ESPECIAL CONTRA LA TRATA DE PERSONAS",
+        "materia": "Penal",
+        "art_num": "3",
+        "definition": "comprende el retorno de la persona víctima al disfrute de sus derechos",
+        "style": "glossary"
+      },
+      {
+        "term": "Restitución de derechos",
+        "norm_term": "restitucion de derechos",
+        "law": "SV_896848",
+        "title": "LEY ESPECIAL PARA LA ATENCION Y PROTECCION INTEGRAL DE PERSONAS EN CONDICION DE DESPLAZAMIENTO FORZADO INTERNO",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "3",
+        "definition": "comprende el retorno de las personas en condición de desplazamiento",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "sistema informatico",
+    "statute_count": 2,
+    "materias": [
+      "Penal",
+      "Seguridad Pública y Privada"
+    ],
+    "definitions": [
+      {
+        "term": "Sistema Informático",
+        "norm_term": "sistema informatico",
+        "law": "SV_1074688",
+        "title": "LEY DE CIBERSEGURIDAD Y SEGURIDAD DE LA INFORMACION",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "4",
+        "definition": "es un elemento o grupo de elementos interconectados o relacionados, pudiendo",
+        "style": "glossary"
+      },
+      {
+        "term": "Sistema Informático",
+        "norm_term": "sistema informatico",
+        "law": "SV_748404",
+        "title": "LEY ESPECIAL CONTRA LOS DELITOS INFORMATICOS Y CONEXOS",
+        "materia": "Penal",
+        "art_num": "3",
+        "definition": "es un elemento o grupo de elementos interconectados o relacionados, pudiendo",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "superintendencia",
+    "statute_count": 2,
+    "materias": [
+      "Economía",
+      "Financiera"
+    ],
+    "definitions": [
+      {
+        "term": "Superintendencia",
+        "norm_term": "superintendencia",
+        "law": "SV_1104257",
+        "title": "LEY PARA LA ESTABILIDAD DEL SISTEMA FINANCIERO Y GARANTIA DE DEPOSITOS",
+        "materia": "Financiera",
+        "art_num": "3",
+        "definition": "Superintendencia del Sistema Financiero, institución de derecho público",
+        "style": "glossary"
+      },
+      {
+        "term": "Superintendencia",
+        "norm_term": "superintendencia",
+        "law": "SV_956426",
+        "title": "LEY DE CREACION DEL FIDEICOMISO BITCOIN",
+        "materia": "Economía",
+        "art_num": "2",
+        "definition": "Superintendencia del Sistema Financiero.",
+        "style": "glossary"
+      }
+    ]
+  },
+  {
+    "norm_term": "vulnerabilidad",
+    "statute_count": 2,
+    "materias": [
+      "Administrativa",
+      "Seguridad Pública y Privada"
+    ],
+    "definitions": [
+      {
+        "term": "Vulnerabilidad",
+        "norm_term": "vulnerabilidad",
+        "law": "SV_1074688",
+        "title": "LEY DE CIBERSEGURIDAD Y SEGURIDAD DE LA INFORMACION",
+        "materia": "Seguridad Pública y Privada",
+        "art_num": "4",
+        "definition": "cualquier debilidad de un sistema informático, equipo, red o infraestructura o en las",
+        "style": "glossary"
+      },
+      {
+        "term": "Vulnerabilidad",
+        "norm_term": "vulnerabilidad",
+        "law": "SV_559477",
+        "title": "LEY DE PROTECCION CIVIL, PREVENCION Y MITIGACION DE DESASTRES",
+        "materia": "Administrativa",
+        "art_num": "4",
+        "definition": "Condiciones específicas de una sociedad que la hacen susceptible de ser afectada por",
+        "style": "glossary"
+      }
+    ]
+  }
+]

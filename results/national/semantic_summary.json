@@ -1,0 +1,213 @@
+{
+  "total_definitions_extracted": 1490,
+  "unique_terms_defined": 1204,
+  "terms_defined_in_multiple_statutes": 74,
+  "potential_circular_definitions": 29,
+  "top_25_most_redefined_terms": [
+    {
+      "term": "contribuyente",
+      "statutes": 81,
+      "materias": [
+        "Administrativa",
+        "Economía",
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "responsable",
+      "statutes": 56,
+      "materias": [
+        "Administrativa",
+        "Economía",
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "capital contable",
+      "statutes": 16,
+      "materias": [
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "hecho generador o hecho imponible",
+      "statutes": 14,
+      "materias": [
+        "Administrativa",
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "responsable de",
+      "statutes": 14,
+      "materias": [
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "empresa comercial",
+      "statutes": 12,
+      "materias": [
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "prevencion",
+      "statutes": 4,
+      "materias": [
+        "Administrativa",
+        "Penal",
+        "Seguridad Pública y Privada"
+      ]
+    },
+    {
+      "term": "renunciado",
+      "statutes": 4,
+      "materias": [
+        "Administrativa",
+        "Bancaria"
+      ]
+    },
+    {
+      "term": "usuario",
+      "statutes": 4,
+      "materias": [
+        "Agraria",
+        "Economía",
+        "Mercantil",
+        "Salud"
+      ]
+    },
+    {
+      "term": "agencia",
+      "statutes": 3,
+      "materias": [
+        "Bancaria",
+        "Economía"
+      ]
+    },
+    {
+      "term": "comercializacion",
+      "statutes": 3,
+      "materias": [
+        "Ambiental",
+        "Civil"
+      ]
+    },
+    {
+      "term": "consentimiento informado",
+      "statutes": 3,
+      "materias": [
+        "Salud"
+      ]
+    },
+    {
+      "term": "control",
+      "statutes": 3,
+      "materias": [
+        "Administrativa",
+        "Economía"
+      ]
+    },
+    {
+      "term": "datos personales",
+      "statutes": 3,
+      "materias": [
+        "Administrativa",
+        "Economía",
+        "Penal"
+      ]
+    },
+    {
+      "term": "doctrina legal",
+      "statutes": 3,
+      "materias": [
+        "Laboral",
+        "Penal",
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "documento electronico",
+      "statutes": 3,
+      "materias": [
+        "Economía",
+        "Mercantil"
+      ]
+    },
+    {
+      "term": "ejercicio ilegal de",
+      "statutes": 3,
+      "materias": [
+        "Laboral",
+        "Salud"
+      ]
+    },
+    {
+      "term": "licencia",
+      "statutes": 3,
+      "materias": [
+        "Ambiental",
+        "Energía",
+        "Marítimo"
+      ]
+    },
+    {
+      "term": "mora",
+      "statutes": 3,
+      "materias": [
+        "Administrativa",
+        "Salud",
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "sistema",
+      "statutes": 3,
+      "materias": [
+        "Administrativa",
+        "Agraria",
+        "Economía"
+      ]
+    },
+    {
+      "term": "sujetos relacionados lo establecido en",
+      "statutes": 3,
+      "materias": [
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "titular",
+      "statutes": 3,
+      "materias": [
+        "Administrativa",
+        "Economía",
+        "Registral"
+      ]
+    },
+    {
+      "term": "abandono del proceso tipificado en",
+      "statutes": 2,
+      "materias": [
+        "Civil"
+      ]
+    },
+    {
+      "term": "acto administrativo",
+      "statutes": 2,
+      "materias": [
+        "Administrativa",
+        "Tributaria"
+      ]
+    },
+    {
+      "term": "ajustes razonables",
+      "statutes": 2,
+      "materias": [
+        "Familia",
+        "Laboral"
+      ]
+    }
+  ]
+}
