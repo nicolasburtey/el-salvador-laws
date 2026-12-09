@@ -52,7 +52,7 @@
     filteredFaults: [],
     activeFaultIdx: -1,
     semFilter: "all",
-    pgTab: "bill_lint",
+    pgTab: "tax_cliff",
     // Playground states
     billFixes: { lb13: false, lb189_1: false, lb189_2: false, lbcsac157: false },
     fosoSm: 50.5,
@@ -62,6 +62,11 @@
     bankRwa: 500,
     bankPasivos: 600,
     bankMinCap: 50,
+    taxCents: 660001,
+    taxRepaired: false,
+    penalMinYr: 12,
+    penalMaxYr: 15,
+    penalPerpetual: false,
     // Overlaps states
     overlapSearch: "",
     overlapFeaturedOnly: false,
@@ -232,6 +237,27 @@
 
     const spotlights = [
       {
+        badge: `<span class="badge badge-red">Critical · 2025 Tax Cliff (D.L. 293)</span>`,
+        title: "Earning $0.01 More in LIR Art. 37 Costs $212.12–$253.60 in Tax!",
+        desc: "April 2025 D.L. 293 raised the personal exemption to $6,600 but forgot to adjust Tramo II & III fixed quotas — proved non-monotonic in exact USD cents (plus a Lean-proved fix!).",
+        foot: "Try live 2025 Tax Cliff simulator →",
+        action: () => navigate("semantics", { pg: "tax_cliff" }),
+      },
+      {
+        badge: `<span class="badge badge-red">Critical · Penal Code Art. 66</span>`,
+        title: "Empty Sentencing Intervals [min, max/2] on 68 Live Crimes (+10 Even for Necessary Accomplices!)",
+        desc: "For Peculado (12–15 yr), Hurto (6–8 yr), and 66 other live offenses, Código Penal Art. 66 mandates impossible empty intervals like [12 yr, 10 yr] = ∅ — plus 2026 Reform (90) perpetual gaps.",
+        foot: "Test Penal Art. 66 interval checker →",
+        action: () => navigate("semantics", { pg: "penal_art66" }),
+      },
+      {
+        badge: `<span class="badge badge-red">Hohfeldian · Crypto (Jan 2025 Reform)</span>`,
+        title: "Internal Hohfeldian Contradiction in Reformed Ley Bitcoin Art. 1 & Broken Art. 14 → Art. 8",
+        desc: "D.L. 199 (Jan 2025) pairs 'poder liberatorio ilimitado' (Power) with 'aceptación voluntaria' (Immunity) in one sentence, leaves Art. 13 contradicting Art. 7, and leaves Art. 14 citing repealed Art. 8.",
+        foot: "Inspect 4 Crypto Hohfeld proofs →",
+        action: () => navigate("semantics", { suite: "crypto" }),
+      },
+      {
         badge: `<span class="badge badge-red">Critical · Banking Logic</span>`,
         title: "Mathematically Vacuous Bank Recovery Trigger (LESFGD Art. 18)",
         desc: "Compares REQUIRED capital (instead of ACTUAL capital) against the legal minimum — proved impossible to trigger for every bank in the universe.",
@@ -246,37 +272,11 @@
         action: () => navigate("semantics", { pg: "bill_lint" }),
       },
       {
-        badge: `<span class="badge badge-red">Criminal Law · Kernel Proved</span>`,
-        title: "Broken IP Safe-Harbors in Código Penal Arts. 227-A & 227-B",
-        desc: "Felony circumvention defenses still cite Arts. 85-D & 85-E, proved nonexistent in El Salvador's live 2024 Ley de Propiedad Intelectual.",
-        foot: "Inspect theorem & witness →",
-        action: () => navigate("semantics", { suite: "national" }),
-      },
-      {
-        badge: `<span class="badge badge-amber">Numeric Void · Economía</span>`,
-        title: "Literal (50, 51) Minimum-Wage Dead Zone in Ley FOSOFAMILIA Art. 2",
-        desc: "Microempresa caps at ≤ 50 SM and pequeña empresa starts at 51 SM — leaving credits like 50.5 minimum wages outside every statutory bracket.",
-        foot: "Explore dead-zone slider →",
-        action: () => navigate("semantics", { pg: "fosofamilia" }),
-      },
-      {
-        badge: `<span class="badge badge-purple">Hohfeldian Conflict · 3 Domains</span>`,
-        title: "Bidirectional Scope Conflict on 'Datos Personales' (2024 LPDP vs. Cybercrime)",
-        desc: "LPDP covers public/private data of natural persons only; Cybercrime Law covers private data of natural OR legal entities.",
-        foot: "Test truth-table matrix →",
-        action: () => navigate("semantics", { pg: "datos_personales" }),
-      },
-      {
-        badge: `<span class="badge badge-amber">Official CENDOC PDF Defect</span>`,
-        title: "Ley de ANDA Printed Twice Back-to-Back in Official Consolidated PDF",
-        desc: "Second-reading triage separated 206 genuine legislative faults from 115 official compilation defects — including 81 duplicated articles in ANDA's official PDF.",
-        foot: "Browse 115 official PDF defects →",
-        action: () => {
-          state.faultMateria = "";
-          state.faultKind = "";
-          state.faultSearch = "";
-          navigate("faults", { scope: "compilation" });
-        },
+        badge: `<span class="badge badge-purple">Hohfeldian · Labor & Constitution</span>`,
+        title: "Constitución Art. 38(6) vs. Código de Trabajo Art. 169 (Fuerza Mayor Overtime)",
+        desc: "Formal Hohfeldian ClaimRight-vs-Privilege proof showing Art. 169 strips the constitutionally guaranteed overtime surcharge — plus Labor × Crypto BTC wage immunity.",
+        foot: "Inspect 4 Labor Hohfeld proofs →",
+        action: () => navigate("semantics", { suite: "labor" }),
       },
     ];
 
@@ -313,7 +313,7 @@
         <div class="kpi-card" data-go="semantics">
           <div class="kpi-label">Formal Semantic Theorems</div>
           <div class="kpi-value accent">${fmtNum(k.formal_theorems)}</div>
-          <div class="kpi-sub">7 nationwide + 6 banking + 1 bill linter</div>
+          <div class="kpi-sub">Crypto, Tax, Penal, Labor, Banking &amp; National</div>
         </div>
         <div class="kpi-card" data-go="overlaps">
           <div class="kpi-label">Overlapping Legal Terms</div>
@@ -791,6 +791,123 @@
     `;
   }
 
+  function fmtUsd(cents) {
+    return "$" + (cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function calcLirArt37(cents, repaired) {
+    if (cents <= 660000) return 0;
+    if (cents <= 914286) return Math.floor((10 * (cents - 660000)) / 100) + (repaired ? 0 : 21212);
+    if (cents <= 2285714) return Math.floor((20 * (cents - 914286)) / 100) + (repaired ? 25428 : 72000);
+    return Math.floor((30 * (cents - 2285714)) / 100) + (repaired ? 299714 : 346286);
+  }
+
+  function renderTaxCliffOutputHTML() {
+    const c = state.taxCents;
+    const isCorp = c >= 14900000;
+    if (isCorp) {
+      const tax = c <= 15000000 ? Math.floor(25 * c / 100) : Math.floor(30 * c / 100);
+      const net = c - tax;
+      const baseTax = Math.floor(25 * 15000000 / 100);
+      const baseNet = 15000000 - baseTax;
+      const worse = c > 15000000 && net < baseNet;
+      return `
+        <h3 class="card-title">LIR Art. 41 Corporate Income Tax Result</h3>
+        <div class="drawer-box" style="margin-bottom:10px;">
+          <div class="drawer-box-title"><span>Taxable Profit: ${fmtUsd(c)} (${c <= 15000000 ? "25% flat" : "30% flat on ENTIRE income"})</span></div>
+          <div style="font-size:14px;">
+            Tax Due: <strong>${fmtUsd(tax)}</strong> · Net After-Tax Profit: <strong style="color:${worse ? "var(--red)" : "var(--green)"};">${fmtUsd(net)}</strong>
+          </div>
+          ${worse ? `<div style="margin-top:6px;color:var(--red);font-weight:700;">⚠ NON-MONOTONIC CLIFF: Earning ${fmtUsd(c - 15000000)} above $150,000.00 leaves you ${fmtUsd(baseNet - net)} WORSE OFF in net profit!</div>` : ""}
+        </div>
+      `;
+    }
+    const taxEnacted = calcLirArt37(c, false);
+    const netEnacted = c - taxEnacted;
+    const taxRepaired = calcLirArt37(c, true);
+    const netRepaired = c - taxRepaired;
+    const prevEnactedNet = (c > 0) ? ((c - 1) - calcLirArt37(c - 1, false)) : 0;
+    const cliffDrop = (!state.taxRepaired && c > 0 && netEnacted < prevEnactedNet);
+    const activeTax = state.taxRepaired ? taxRepaired : taxEnacted;
+    const activeNet = state.taxRepaired ? netRepaired : netEnacted;
+    return `
+      <h3 class="card-title">${state.taxRepaired ? "Lean-Proved Monotone Fix (Repaired LIR Art. 37)" : "Enacted LIR Art. 37 (D.L. 293, April 30, 2025)"}</h3>
+      <div class="drawer-box" style="margin-bottom:10px;">
+        <div class="drawer-box-title"><span>Annual Taxable Income: ${fmtUsd(c)}</span></div>
+        <div style="font-size:15px;">
+          Tax Due: <strong>${fmtUsd(activeTax)}</strong> · Net Take-Home: <strong style="color:${cliffDrop ? "var(--red)" : "var(--green)"};">${fmtUsd(activeNet)}</strong>
+        </div>
+        ${cliffDrop ? `
+          <div style="margin-top:8px;color:var(--red);font-weight:700;font-size:13.5px;">
+            ⚠ NON-MONOTONIC TAX CLIFF DETECTED! Earning +$0.01 (${fmtUsd(c - 1)} → ${fmtUsd(c)}) slashes net take-home pay by ${fmtUsd(prevEnactedNet - netEnacted)}!
+          </div>
+        ` : state.taxRepaired ? `
+          <div style="margin-top:8px;color:var(--green);font-weight:700;font-size:13px;">
+            ✓ Proved globally monotone in Lean 4 (<code>lir_art37_repaired_continuous_monotonic</code>) — tax savings vs. enacted cliff: ${fmtUsd(Math.max(0, taxEnacted - taxRepaired))}.
+          </div>
+        ` : `
+          <div style="margin-top:6px;font-size:12.5px;color:var(--text-secondary);">
+            Compare at exact cliff boundaries: <code>$6,600.00 → $6,600.01</code> (-$212.11 net) and <code>$9,142.86 → $9,142.87</code> (-$253.59 net).
+          </div>
+        `}
+      </div>
+      <div class="drawer-box">
+        <div class="drawer-box-title"><span>Side-by-Side Comparison</span></div>
+        <div style="font-size:12.8px;">
+          Enacted D.L. 293 Tax: <strong>${fmtUsd(taxEnacted)}</strong> (Net ${fmtUsd(netEnacted)})<br/>
+          Repaired Continuous Tax: <strong>${fmtUsd(taxRepaired)}</strong> (Net ${fmtUsd(netRepaired)})
+        </div>
+      </div>
+    `;
+  }
+
+  function renderPenalArt66OutputHTML() {
+    if (state.penalPerpetual) {
+      return `
+        <h3 class="card-title">2026 Reform (90) Life-Imprisonment Audit</h3>
+        <div class="drawer-box" style="margin-bottom:8px;">
+          <span class="badge badge-green">✓ Art. 68 Attempt</span> → Resolved via Art. 92-B: <strong>15–30 years</strong> (for 30-yr review)
+        </div>
+        <div class="drawer-box" style="margin-bottom:8px;">
+          <span class="badge badge-green">✓ Art. 66 Necessary Accomplice</span> → Patched by Reform (90): <strong>Prisión perpetua</strong>
+        </div>
+        <div class="drawer-box" style="margin-bottom:8px;border-color:var(--red-border);background:var(--red-bg);">
+          <span class="badge badge-red">⚠ Art. 66 Non-Necessary Accomplice (Art. 36(2))</span> → <strong>UNDEFINED (<code>none</code>)</strong> — omitted by Reform (90)!
+        </div>
+        <div class="drawer-box" style="border-color:var(--red-border);background:var(--red-bg);">
+          <span class="badge badge-red">⚠ Art. 69 Avoidable Mistake (Error Vencible)</span> → <strong>UNDEFINED (<code>none</code>)</strong> — still asks for 1/3 of finite min &amp; max!
+        </div>
+      `;
+    }
+    const lo = state.penalMinYr;
+    const hi = Math.max(lo, state.penalMaxYr);
+    const necHi = (2 * hi / 3);
+    const nonNecHi = (hi / 2);
+    const necEmpty = 2 * hi < 3 * lo;
+    const nonNecEmpty = hi < 2 * lo;
+    return `
+      <h3 class="card-title">Art. 66 Accomplice Intervals for [${lo} yr, ${hi} yr]</h3>
+      <div class="drawer-box" style="margin-bottom:10px;${necEmpty ? "border-color:var(--red-border);background:var(--red-bg);" : ""}">
+        <div class="drawer-box-title"><span>Necessary Accomplice (Art. 36(1)): [min, 2/3 · max]</span></div>
+        <div style="font-size:14px;">
+          Computed interval: <strong>[${lo} yr, ${necHi.toFixed(2)} yr]</strong> →
+          ${necEmpty
+            ? `<span class="badge badge-red">⚠ EMPTY SET (∅) — IMPOSSIBLE!</span>`
+            : `<span class="badge badge-green">✓ Non-empty</span>`}
+        </div>
+      </div>
+      <div class="drawer-box" style="${nonNecEmpty ? "border-color:var(--red-border);background:var(--red-bg);" : ""}">
+        <div class="drawer-box-title"><span>Non-Necessary Accomplice (Art. 36(2)): [min, max / 2]</span></div>
+        <div style="font-size:14px;">
+          Computed interval: <strong>[${lo} yr, ${nonNecHi.toFixed(2)} yr]</strong> →
+          ${nonNecEmpty
+            ? `<span class="badge badge-red">⚠ EMPTY SET (∅) — IMPOSSIBLE!</span>`
+            : `<span class="badge badge-green">✓ Non-empty</span>`}
+        </div>
+      </div>
+    `;
+  }
+
   function renderFosoOutputHTML() {
     const sm = Number(state.fosoSm);
     const isMicro = sm <= 50.0;
@@ -906,6 +1023,60 @@
             </div>
           </div>
           <div id="pg-solvency-out">${renderBankingOutputHTML()}</div>
+        </div>
+      `;
+    }
+
+    if (state.pgTab === "tax_cliff") {
+      return `
+        <div class="pg-grid">
+          <div>
+            <h3 class="card-title">2025 Income Tax Cliff Simulator (<code>LIR Arts. 37 &amp; 41</code>)</h3>
+            <p class="card-subtitle">Mirrors exact cent-level Lean 4 proofs in <code>EsLawNational/Norms/Tax.lean</code> (D.L. No. 293, April 30, 2025).</p>
+            <div class="chip-row" style="margin-bottom:12px;">
+              <button class="btn-ghost btn-sm" data-taxc="660000">$6,600.00 (Tramo I)</button>
+              <button class="btn btn-sm" data-taxc="660001">$6,600.01 (Cliff 1!)</button>
+              <button class="btn-ghost btn-sm" data-taxc="914286">$9,142.86 (Tramo II)</button>
+              <button class="btn btn-sm" data-taxc="914287">$9,142.87 (Cliff 2!)</button>
+              <button class="btn-ghost btn-sm" data-taxc="15000000">Corp $150,000.00</button>
+              <button class="btn btn-sm" data-taxc="15000001">Corp $150,000.01 (Cliff 3!)</button>
+            </div>
+            <label class="check-card" style="margin-bottom:10px;">
+              <input type="checkbox" id="cb-tax-repaired" ${state.taxRepaired ? "checked" : ""} />
+              <div>
+                <div style="font-weight:700;font-size:13.5px;">Apply Lean-Proved Monotone Patch to LIR Art. 37</div>
+                <div style="font-size:12.5px;color:var(--text-secondary);">Sets fixed quotas to ($0.00, $254.28, $2,997.14) — proved monotone in <code>lir_art37_repaired_continuous_monotonic</code>.</div>
+              </div>
+            </label>
+          </div>
+          <div id="pg-tax-out">${renderTaxCliffOutputHTML()}</div>
+        </div>
+      `;
+    }
+
+    if (state.pgTab === "penal_art66") {
+      return `
+        <div class="pg-grid">
+          <div>
+            <h3 class="card-title">Código Penal Art. 66 Sentencing Interval Checker</h3>
+            <p class="card-subtitle">Mirrors <code>EsLawNational/Norms/Penal.lean</code>. Pick a real live Salvadoran crime or drag the penalty bounds:</p>
+            <div class="chip-row" style="margin-bottom:12px;">
+              <button class="btn btn-sm" data-penal="12,15,0">Art. 325 Peculado (12–15 yr)</button>
+              <button class="btn btn-sm" data-penal="6,8,0">Art. 207 Hurto (6–8 yr)</button>
+              <button class="btn-ghost btn-sm" data-penal="10,15,0">Art. 161 Agresión Sexual (10–15 yr)</button>
+              <button class="btn-ghost btn-sm" data-penal="10,20,0">Art. 345 Agrupaciones (10–20 yr)</button>
+              <button class="btn btn-sm" data-penal="0,0,1">Art. 128 Homicidio (Perpetua)</button>
+            </div>
+            <div class="slider-group">
+              <div class="slider-head"><span>Statutory Minimum (years)</span><span id="val-pmin">${state.penalMinYr} yr</span></div>
+              <input type="range" id="sl-pmin" min="1" max="30" step="1" value="${state.penalMinYr}" />
+            </div>
+            <div class="slider-group">
+              <div class="slider-head"><span>Statutory Maximum (years)</span><span id="val-pmax">${state.penalMaxYr} yr</span></div>
+              <input type="range" id="sl-pmax" min="2" max="60" step="1" value="${state.penalMaxYr}" />
+            </div>
+          </div>
+          <div id="pg-penal-out">${renderPenalArt66OutputHTML()}</div>
         </div>
       `;
     }
@@ -1051,6 +1222,47 @@
       document.getElementById("sl-pas")?.addEventListener("input", (e) => { state.bankPasivos = Number(e.target.value); syncBankingLive(); });
       document.getElementById("preset-lbi")?.addEventListener("click", () => { state.bankFp = 50; state.bankRwa = 500; state.bankPasivos = 600; updatePlaygroundBody(); });
       document.getElementById("preset-crisis")?.addEventListener("click", () => { state.bankFp = 15; state.bankRwa = 500; state.bankPasivos = 600; updatePlaygroundBody(); });
+    } else if (state.pgTab === "tax_cliff") {
+      root.querySelectorAll("[data-taxc]").forEach((b) => {
+        b.addEventListener("click", () => {
+          state.taxCents = Number(b.dataset.taxc);
+          const out = document.getElementById("pg-tax-out");
+          if (out) out.innerHTML = renderTaxCliffOutputHTML();
+        });
+      });
+      document.getElementById("cb-tax-repaired")?.addEventListener("change", (e) => {
+        state.taxRepaired = e.target.checked;
+        const out = document.getElementById("pg-tax-out");
+        if (out) out.innerHTML = renderTaxCliffOutputHTML();
+      });
+    } else if (state.pgTab === "penal_art66") {
+      const syncPenal = () => {
+        const elMin = document.getElementById("val-pmin");
+        const elMax = document.getElementById("val-pmax");
+        const out = document.getElementById("pg-penal-out");
+        if (elMin) elMin.textContent = `${state.penalMinYr} yr`;
+        if (elMax) elMax.textContent = `${state.penalMaxYr} yr`;
+        if (out) out.innerHTML = renderPenalArt66OutputHTML();
+      };
+      document.getElementById("sl-pmin")?.addEventListener("input", (e) => {
+        state.penalPerpetual = false;
+        state.penalMinYr = Number(e.target.value);
+        if (state.penalMaxYr < state.penalMinYr) state.penalMaxYr = state.penalMinYr;
+        syncPenal();
+      });
+      document.getElementById("sl-pmax")?.addEventListener("input", (e) => {
+        state.penalPerpetual = false;
+        state.penalMaxYr = Number(e.target.value);
+        syncPenal();
+      });
+      root.querySelectorAll("[data-penal]").forEach((b) => {
+        b.addEventListener("click", () => {
+          const [lo, hi, perp] = b.dataset.penal.split(",").map(Number);
+          state.penalPerpetual = perp === 1;
+          if (!state.penalPerpetual) { state.penalMinYr = lo; state.penalMaxYr = hi; }
+          updatePlaygroundBody();
+        });
+      });
     } else if (state.pgTab === "fosofamilia") {
       document.getElementById("sl-foso")?.addEventListener("input", (e) => { state.fosoSm = Number(e.target.value); syncFosoLive(); });
       root.querySelectorAll("[data-foso]").forEach((b) => {
@@ -1089,17 +1301,19 @@
         <div>
           <h1 class="section-title">Formal Semantic Conflicts &amp; Interactive Proof Playgrounds</h1>
           <p class="section-desc">
-            14 machine-checked Lean 4 theorems proving Hohfeldian scope conflicts, coverage gaps, vacuous prudential triggers, broken criminal safe-harbors, and live bill-linting outcomes.
+            ${theorems.length} machine-checked Lean 4 theorems — including deep Hohfeldian <code>Norm</code> formalizations of El Salvador's Crypto, Tax, Penal, Labor, and Banking codes with 6 live interactive proof playgrounds.
           </p>
         </div>
       </div>
 
       <section class="playground-shell">
         <div class="playground-tabs">
-          <button class="pg-tab ${state.pgTab === "bill_lint" ? "active" : ""}" data-pg="bill_lint">1. Live Bill Linter (LB Art. 10)</button>
-          <button class="pg-tab ${state.pgTab === "banking_solvency" ? "active" : ""}" data-pg="banking_solvency">2. LESFGD Art. 18 Vacuous Trigger</button>
-          <button class="pg-tab ${state.pgTab === "fosofamilia" ? "active" : ""}" data-pg="fosofamilia">3. FOSOFAMILIA (50, 51) Dead Zone</button>
-          <button class="pg-tab ${state.pgTab === "datos_personales" ? "active" : ""}" data-pg="datos_personales">4. Datos Personales Conflict Matrix</button>
+          <button class="pg-tab ${state.pgTab === "tax_cliff" ? "active" : ""}" data-pg="tax_cliff">1. 2025 Tax Cliff (LIR Art. 37)</button>
+          <button class="pg-tab ${state.pgTab === "penal_art66" ? "active" : ""}" data-pg="penal_art66">2. Penal Art. 66 Empty Intervals</button>
+          <button class="pg-tab ${state.pgTab === "bill_lint" ? "active" : ""}" data-pg="bill_lint">3. Live Bill Linter (LB Art. 10)</button>
+          <button class="pg-tab ${state.pgTab === "banking_solvency" ? "active" : ""}" data-pg="banking_solvency">4. LESFGD Art. 18 Solvency</button>
+          <button class="pg-tab ${state.pgTab === "fosofamilia" ? "active" : ""}" data-pg="fosofamilia">5. FOSOFAMILIA Dead Zone</button>
+          <button class="pg-tab ${state.pgTab === "datos_personales" ? "active" : ""}" data-pg="datos_personales">6. Datos Personales Matrix</button>
         </div>
         <div class="playground-body" id="playground-body">
           ${renderPlaygroundHTML()}
@@ -1108,8 +1322,12 @@
 
       <div class="scope-tabs">
         <button class="scope-btn ${state.semFilter === "all" ? "active" : ""}" data-sem="all">All Formal Theorems <span class="scope-count">${theorems.length}</span></button>
+        <button class="scope-btn ${state.semFilter === "crypto" ? "active" : ""}" data-sem="crypto">Crypto / Digital Assets <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "tax" ? "active" : ""}" data-sem="tax">Tax Law <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "penal" ? "active" : ""}" data-sem="penal">Penal Law <span class="scope-count">4</span></button>
+        <button class="scope-btn ${state.semFilter === "labor" ? "active" : ""}" data-sem="labor">Labor Law <span class="scope-count">4</span></button>
         <button class="scope-btn ${state.semFilter === "national" ? "active" : ""}" data-sem="national">Nationwide Conflicts <span class="scope-count">7</span></button>
-        <button class="scope-btn ${state.semFilter === "banking" ? "active" : ""}" data-sem="banking">Banking Logic &amp; Prudential <span class="scope-count">6</span></button>
+        <button class="scope-btn ${state.semFilter === "banking" ? "active" : ""}" data-sem="banking">Banking Logic <span class="scope-count">6</span></button>
         <button class="scope-btn ${state.semFilter === "bill_lint" ? "active" : ""}" data-sem="bill_lint">Bill Linter <span class="scope-count">1</span></button>
       </div>
 

@@ -148,3 +148,7 @@ import EsLawNational.Faults.Tributaria_4
 import EsLawNational.Faults.Tributaria_5
 import EsLawNational.Faults.Turismo
 import EsLawNational.Semantics.NationalConflicts
+import EsLawNational.Norms.Crypto
+import EsLawNational.Norms.Tax
+import EsLawNational.Norms.Penal
+import EsLawNational.Norms.Labor

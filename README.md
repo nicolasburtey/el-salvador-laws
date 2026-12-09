@@ -9,12 +9,14 @@ Applying the formal statutory verification methodology of [Lexifina (`lexifina/l
    - **1,055 statutes** modeled across **49 balanced Lean 4 shards** (`40,477` articles, `1,239` derogated, `39,724` subdivisions)
    - **7,467 cross-references formally proved sound** in Lean 4's kernel
    - **532 kernel-proved structural faults** (triaged into **206 confirmed genuine** across 30 domains, 115 official PDF compilation defects, 135 multi-section/bundle, 76 parser artifacts) + **769 outdated institutional/repealed-law/colones findings**
-   - **7 nationwide Hohfeldian semantic conflict theorems** (`EsLawNational/Semantics/NationalConflicts.lean`) + **74 multi-statute overlapping legal terms** mined from 1,490 statutory definitions
-   - Full `lake build` (213 jobs) compiles in ~15–25s with **0 `sorry`, 0 `native_decide`, 0 custom axioms**. See [NATIONAL_REPORT.md](NATIONAL_REPORT.md).
+   - **7 nationwide Hohfeldian semantic conflict theorems** (`EsLawNational/Semantics/NationalConflicts.lean`) + **16 deep domain Hohfeldian `Norm` theorems** (`EsLaw/Kernel/Hohfeld.lean` + `EsLawNational/Norms/{Crypto,Tax,Penal,Labor}.lean`) + **74 multi-statute overlapping legal terms** mined from 1,490 statutory definitions
+   - Full `lake build` (218 jobs) compiles in ~15–25s with **0 `sorry`, 0 `native_decide`, 0 custom axioms**. See [NATIONAL_REPORT.md](NATIONAL_REPORT.md).
 
 ## Interactive Web Explorer (`docs/`)
 
-Browse all 206 confirmed genuine faults (with verbatim PDF quotes, second-reading triage reasons, official PDF links, and inline syntax-highlighted Lean 4 proofs), all 14 formal semantic theorems with **4 live interactive proof playgrounds** (March 2026 `LB Art. 10` Bill Linter, `LESFGD Art. 18` Vacuous Solvency Simulator, `FOSOFAMILIA Art. 2` `(50, 51)` Dead-Zone Slider, and `Datos Personales` Scope Matrix), 74 multi-statute term overlaps, and the full 1,066-statute catalog:
+Live on GitHub Pages: **https://nicolasburtey.github.io/el-salvador-laws/**
+
+Browse all 206 confirmed genuine faults (with verbatim PDF quotes, second-reading triage reasons, official PDF links, and inline syntax-highlighted Lean 4 proofs), all **30 formal semantic & Hohfeldian theorems** with **6 live interactive proof playgrounds** (2025 `LIR Art. 37/41` Tax Cliff Simulator, `Código Penal Art. 66` Empty Interval Checker, March 2026 `LB Art. 10` Bill Linter, `LESFGD Art. 18` Vacuous Solvency Simulator, `FOSOFAMILIA Art. 2` `(50, 51)` Dead-Zone Slider, and `Datos Personales` Scope Matrix), 74 multi-statute term overlaps, and the full 1,066-statute catalog:
 
 ```bash
 # Rebuild docs/data/*.json from Lean & triage outputs and serve locally at http://localhost:8080

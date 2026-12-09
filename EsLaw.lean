@@ -1,6 +1,7 @@
 import EsLaw.Kernel.Basic
 import EsLaw.Kernel.Fault
 import EsLaw.Kernel.Norm
+import EsLaw.Kernel.Hohfeld
 import EsLaw.Structure
 import EsLaw.Refs
 import EsLaw.Faults

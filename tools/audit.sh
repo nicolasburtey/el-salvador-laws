@@ -46,9 +46,15 @@ import EsLaw
 EOF
 
 if [ -f EsLawNational.lean ]; then
-  echo "3. Verifying Lean kernel axioms on nationwide Hohfeldian semantic theorems..."
+  echo "3. Verifying Lean kernel axioms on nationwide & domain Hohfeldian semantic theorems..."
   lake env lean --stdin <<'EOF'
 import EsLawNational.Semantics.NationalConflicts
+import EsLawNational.Norms.Crypto
+import EsLawNational.Norms.Tax
+import EsLawNational.Norms.Penal
+import EsLawNational.Norms.Labor
+#print axioms EsLaw.Hohfeld.correlative_involutive
+#print axioms EsLaw.Hohfeld.juralConflict_symm
 #print axioms EsLawNational.Semantics.doctrina_legal_threshold_conflict
 #print axioms EsLawNational.Semantics.fosofamilia_art2_coverage_gap
 #print axioms EsLawNational.Semantics.mype_vs_fosofamilia_classification_conflict
@@ -57,5 +63,25 @@ import EsLawNational.Semantics.NationalConflicts
 #print axioms EsLawNational.Semantics.codigo_penal_ip_safe_harbor_broken
 #print axioms EsLawNational.Semantics.municipal_tax_penal_code_435_nonexistent
 #print axioms EsLawNational.Semantics.nationalSemanticFaults_ok
+#print axioms EsLawNational.Norms.Crypto.cryptoNorms_ok
+#print axioms EsLawNational.Norms.Crypto.ley_bitcoin_art1_hohfeld_contradiction
+#print axioms EsLawNational.Norms.Crypto.ley_bitcoin_art13_contradicts_art7_and_art12
+#print axioms EsLawNational.Norms.Crypto.ley_bitcoin_art14_cites_derogated_art8
+#print axioms EsLawNational.Norms.Crypto.lead_vs_bitcoin_tax_asymmetry
+#print axioms EsLawNational.Norms.Tax.taxNorms_ok
+#print axioms EsLawNational.Norms.Tax.lir_art37_tramo2_cliff_nonmonotonic
+#print axioms EsLawNational.Norms.Tax.lir_art37_tramo3_cliff_nonmonotonic
+#print axioms EsLawNational.Norms.Tax.lir_art41_corporate_cliff_nonmonotonic
+#print axioms EsLawNational.Norms.Tax.lir_art37_repaired_continuous_monotonic
+#print axioms EsLawNational.Norms.Penal.penalNorms_ok
+#print axioms EsLawNational.Norms.Penal.cp_art66_non_necessary_accomplice_empty_interval
+#print axioms EsLawNational.Norms.Penal.cp_art66_necessary_accomplice_empty_interval
+#print axioms EsLawNational.Norms.Penal.cp_reform90_perpetual_sentencing_gaps
+#print axioms EsLawNational.Norms.Penal.cpp_art32_prescription_bounded
+#print axioms EsLawNational.Norms.Labor.laborNorms_ok
+#print axioms EsLawNational.Norms.Labor.ct_art169_fuerza_mayor_conflicts_cn_art38_6
+#print axioms EsLawNational.Norms.Labor.ct_art198_aguinaldo_partition_monotone
+#print axioms EsLawNational.Norms.Labor.ct_art58_severance_cap_dominates_high_earners
+#print axioms EsLawNational.Norms.Labor.labor_wage_bitcoin_refusal_hohfeld
 EOF
 fi
